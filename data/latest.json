@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "collected_at_utc": "2026-12-27T11:50:51.515269+00:00",
+  "date": "2026-12-28",
+  "collected_at_utc": "2026-12-28T14:22:56.496947+00:00",
   "schema_version": 2,
   "status": "PARTIAL",
   "source_health": [
@@ -56,14 +56,13 @@
     },
     {
       "source": "eurlex_law",
-      "status": "FORMAT_ERROR",
-      "documents": 0,
+      "status": "OK",
+      "documents": 9,
       "access": "OPEN",
       "poll_cadence": "DAILY",
       "publication_cadence": "EVENT_DRIVEN",
       "sampling": "OFFICIAL_RELEASES",
-      "rights_review_status": "PENDING_REVIEW",
-      "error": "ParseError"
+      "rights_review_status": "PENDING_REVIEW"
     },
     {
       "source": "fed_press",
@@ -88,7 +87,7 @@
     {
       "source": "geek_anime",
       "status": "OK",
-      "documents": 76,
+      "documents": 75,
       "access": "OPEN",
       "poll_cadence": "DAILY",
       "publication_cadence": "EVENT_DRIVEN",
@@ -98,7 +97,7 @@
     {
       "source": "geek_gaming",
       "status": "OK",
-      "documents": 75,
+      "documents": 78,
       "access": "OPEN",
       "poll_cadence": "DAILY",
       "publication_cadence": "EVENT_DRIVEN",
@@ -138,7 +137,7 @@
     {
       "source": "google_news_fr",
       "status": "OK",
-      "documents": 34,
+      "documents": 33,
       "access": "OPEN",
       "poll_cadence": "DAILY",
       "publication_cadence": "EVENT_DRIVEN",
@@ -148,7 +147,7 @@
     {
       "source": "google_news_health",
       "status": "OK",
-      "documents": 47,
+      "documents": 58,
       "access": "OPEN",
       "poll_cadence": "DAILY",
       "publication_cadence": "EVENT_DRIVEN",
@@ -158,7 +157,7 @@
     {
       "source": "google_news_us",
       "status": "OK",
-      "documents": 36,
+      "documents": 38,
       "access": "OPEN",
       "poll_cadence": "DAILY",
       "publication_cadence": "EVENT_DRIVEN",
@@ -178,7 +177,7 @@
     {
       "source": "hackernews",
       "status": "OK",
-      "documents": 42,
+      "documents": 44,
       "access": "OPEN",
       "poll_cadence": "DAILY",
       "publication_cadence": "DAILY",
@@ -187,8 +186,8 @@
     },
     {
       "source": "mit_environment",
-      "status": "OK",
-      "documents": 1,
+      "status": "EMPTY",
+      "documents": 0,
       "access": "OPEN",
       "poll_cadence": "DAILY",
       "publication_cadence": "EVENT_DRIVEN",
@@ -323,9 +322,18 @@
       "state": "INSUFFICIENT_HISTORY",
       "observed_days": 20,
       "required_days": 21,
-      "documents_today": 42,
+      "documents_today": 44,
       "top5": [],
-      "preview_unranked": []
+      "preview_unranked": [
+        {
+          "term": "anthropic engineer",
+          "mentions_today": 2,
+          "evidence_urls": [
+            "https://twitter.com/addyosmani/status/2137276318526148657",
+            "https://twitter.com/nicodalporto/status/2137242152950452287"
+          ]
+        }
+      ]
     },
     "wikipedia_en": {
       "source_id": "wikipedia_en",
@@ -338,8 +346,17 @@
       "top5": [],
       "preview_unranked": [
         {
+          "term": "harry potter",
+          "mentions_today": 5,
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29",
+            "https://en.wikipedia.org/wiki/Harry_Potter_%28film_series%29",
+            "https://en.wikipedia.org/wiki/Harry_Potter"
+          ]
+        },
+        {
           "term": "home alone",
-          "mentions_today": 6,
+          "mentions_today": 4,
           "evidence_urls": [
             "https://en.wikipedia.org/wiki/Home_Alone",
             "https://en.wikipedia.org/wiki/Home_Alone_2%3A_Lost_in_New_York",
@@ -347,37 +364,30 @@
           ]
         },
         {
-          "term": "harry potter",
-          "mentions_today": 5,
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29",
-            "https://en.wikipedia.org/wiki/Harry_Potter",
-            "https://en.wikipedia.org/wiki/Harry_Potter_%28film_series%29"
-          ]
-        },
-        {
-          "term": "clint eastwood",
+          "term": "chandigarh municipal",
           "mentions_today": 3,
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Clint_Eastwood",
-            "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography",
-            "https://en.wikipedia.org/wiki/Personal_life_of_Clint_Eastwood"
+            "https://en.wikipedia.org/wiki/2026_Chandigarh_Municipal_Corporation_election",
+            "https://en.wikipedia.org/wiki/2021_Chandigarh_Municipal_Corporation_election",
+            "https://en.wikipedia.org/wiki/Chandigarh_Municipal_Corporation"
           ]
         },
         {
-          "term": "air force",
-          "mentions_today": 2,
+          "term": "chandigarh municipal corporation",
+          "mentions_today": 3,
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Cape_Cod_Air_Force_Station",
-            "https://en.wikipedia.org/wiki/Royal_Canadian_Air_Force"
+            "https://en.wikipedia.org/wiki/2026_Chandigarh_Municipal_Corporation_election",
+            "https://en.wikipedia.org/wiki/2021_Chandigarh_Municipal_Corporation_election",
+            "https://en.wikipedia.org/wiki/Chandigarh_Municipal_Corporation"
           ]
         },
         {
-          "term": "christmas carol",
-          "mentions_today": 2,
+          "term": "cinematic universe",
+          "mentions_today": 3,
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/A_Christmas_Carol",
-            "https://en.wikipedia.org/wiki/The_Muppet_Christmas_Carol"
+            "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+            "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe",
+            "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe%3A_Phase_Six"
           ]
         }
       ]
@@ -411,15 +421,6 @@
           ]
         },
         {
-          "term": "série films",
-          "mentions_today": 4,
-          "evidence_urls": [
-            "https://fr.wikipedia.org/wiki/Harry_Potter_%28s%C3%A9rie_de_films%29",
-            "https://fr.wikipedia.org/wiki/Hunger_Games_%28s%C3%A9rie_de_films%29",
-            "https://fr.wikipedia.org/wiki/Spider-Man_%28s%C3%A9rie_de_films%29"
-          ]
-        },
-        {
           "term": "élection présidentielle",
           "mentions_today": 4,
           "evidence_urls": [
@@ -436,6 +437,15 @@
             "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
             "https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027"
           ]
+        },
+        {
+          "term": "star academy",
+          "mentions_today": 3,
+          "evidence_urls": [
+            "https://fr.wikipedia.org/wiki/Saison_14_de_Star_Academy",
+            "https://fr.wikipedia.org/wiki/Star_Academy_%28France%29",
+            "https://fr.wikipedia.org/wiki/Saison_13_de_Star_Academy"
+          ]
         }
       ]
     },
@@ -446,26 +456,9 @@
       "state": "INSUFFICIENT_HISTORY",
       "observed_days": 18,
       "required_days": 21,
-      "documents_today": 36,
+      "documents_today": 38,
       "top5": [],
-      "preview_unranked": [
-        {
-          "term": "christmas eve",
-          "mentions_today": 2,
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGtMTlNSQ1lUOGcxRzV1YVhFLXJhMlVHNTdzeGtYZ3hSVGpWbU95SC1KTTY0Mm0ybjQzcDlVbHVYOHgyTDJ4Vm5PRTdlcVEwYkR0aWEzUmlDUHlFMVYxZ2gtU3NQVDhmZDhSaXRGcDJQSnNuQ3NnX2VWZ2Q1OTNHdjI1WDVIRGxIQ2JMSi1DVlVDV1NFUFRIMEQ1ZVhzSXBFbEhUTl9wQ2kzbTdITmw4U0IxNUI?oc=5",
-            "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVY0bGgzekVuYnZWcXVXUHcyV2FpVXBXY0taMmo2eklScXptWVRGd3A1aU5rV2J0QTMxSHZtY1hPbDJDRUVhRjV0Y3MtOHpkSTFzOHQ2Z0oyaXlnRndwcVZYMFN3M2RsNFl3TVdpNG9UUWYteS1qMUV0OE1mcHZJeERCUjZQSWpIREJjb3RYa2RlUko0SlMxclpYakgtclRCNjdtOG4waw?oc=5"
-          ]
-        },
-        {
-          "term": "heavy rain",
-          "mentions_today": 2,
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkVTYTZQdkdsMzR5RjdOcEl5Q2lheG85Y3Fodkw5Y0hvcDZpbS1GaUdUSE9ZdVRiNnRzNkNBU3ZKMVBJX1FJN28zRkxnbDJnWU9lZUlONDNzWTR2Ui1tV1U2d1hJZVRsM29ESXQxVkVzRXVnZ0YwMFBfa2VxRmdsYUY3ZmFNWjRKZE9DTU9tM05EOWY5Qk93Rk9MM1FzNHlqeF85bnJpZEhKX09TaHc0?oc=5",
-            "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNldvVTBkUThxdk9GN01lZ3MyOWpQRUVuZV83SjNFWFltc1M5ME9NbXViMU5ZcGFtbmlHeUpDRWhza1JiZW1Id2liYmF5aE9SMlZNNkRnNi1PTWNHZmVsSXNrY01OSXkwRkdZSkhTb3dmZFppb3NLUFJZUEs3OXJsSnkybFNnTHJ2cHVJbFRqRTdNenhoYnM1RkRwejBwckpPN0xKNlEySXhRQQ?oc=5"
-          ]
-        }
-      ]
+      "preview_unranked": []
     },
     "google_news_fr": {
       "source_id": "google_news_fr",
@@ -474,9 +467,18 @@
       "state": "INSUFFICIENT_HISTORY",
       "observed_days": 19,
       "required_days": 21,
-      "documents_today": 34,
+      "documents_today": 33,
       "top5": [],
-      "preview_unranked": []
+      "preview_unranked": [
+        {
+          "term": "guerre ukraine",
+          "mentions_today": 2,
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZXFJREV3bXAzX2FMdFVOandGeVdmRW42Z1hGSnVteXd1YUNhWWxhaEswaHJxUXdncUtnbGs5Mk5fYjZoeUNIQmpLN1ppVk8ySjYwZi0xeVhJNXZHanB4M0RNbmhYRHVxNUpoRUROV1dhR3VrYmNDbG9IU2dGQ2VPaTFaLXg1cHUtX2ozTDdILXpvb2NSQ1JwTFNHajJfNXhIRDhaT2ZIQkxMRVF6azcya01aRC05dlROZzMyZlQ0S3g4MWhCV3pSa3dvTWNmTTc2MnoxZUJYLWk3TVJIZl9FbXVFdUdXemJnbmt5X01UWlFTQktIdlZjbXhoRlVNOWVuc3c?oc=5",
+            "https://news.google.com/rss/articles/CBMirwJBVV95cUxPNUNiZTRnaW8tdEpsY3JUN1piNWJxT3Y5bmJsd1ZsbGx0ZlM4WWNXU1hzVHlUUzFnMmxBcHdxMUpkNlVWakUzeDZ5OG5udlJ1ckwtaGpiSVpERGZHekVYeGZJb1dral9RdC1iRU13VjBmV0dnOHptb3FxZHhDbEdoNDNKZ1FZOUZ5VnlWZV9DWGRYeUpMTThuQ29STW40ZC1tdElCN2tPckFRVW9wUElWRTJRVnluWnE3Nk9fYjBqQmRlTmF4cF9HcFFCdjg3LTVzd3QyRXotR3pPV2Y4NjRoYUtCenY4cW50NTY0SlpocDFaQ2NkM3RLaHRuS2pGNE5VeVkxaHZFQmI0aExDa2tZaE1DRzFKNXItN1FYbjR2aGtRQmtRVGhocE1qUGtoNVU?oc=5"
+          ]
+        }
+      ]
     },
     "google_news_health": {
       "source_id": "google_news_health",
@@ -485,40 +487,39 @@
       "state": "INSUFFICIENT_HISTORY",
       "observed_days": 18,
       "required_days": 21,
-      "documents_today": 47,
+      "documents_today": 58,
       "top5": [],
       "preview_unranked": [
         {
+          "term": "experts warn",
+          "mentions_today": 2,
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNzFnbGdlbm5CdmpmNTdkVFNKelpWRDhxTEhleGxFazVuZGlTanRjMzJBSGxMb3l6S0R4c0dHcDF1aGduaW9lbzZnQjNoaF8xSkdvRWE5R0p4b3VBVEhTeXBxemZXQ0NlNVQ5bl9PUjh4VzVCOWZNWU95WXZ4T0k3LWZ0amRmU2Q5UnZIb0RrbEdSVmV0bTMzQWZBb05tNHYxczNlQmFSYjV6Z01ENnJlbGJLU3d1d9IBuwFBVV95cUxORXJrMkxfTm9DX3dTUGFOaWRIcTdSY1JUbWJsUWo2RUtMdU1WV01MNnNPUXRDbjVxYzlKSk1uamdReXl6T3V0X29yOGVDeEs0c1NGSDNfX3o0eUNQaTdreWczZWR1cXdQWUxZY093bU5uV1hvZmVtbFpmcWs2QVB4VFZ1Y2liMjR4bGJEV0R1R2VHWW5tVWdvMklwN3M2WnZ4NGpmS3IzeHlGXzVMakt5S2ZEVGFCcFJEOVVF?oc=5",
+            "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzEwVEl4czRpZkNmbFFnSjBZQjJuXzBHcFVJRWF0X3VHMkpfYnFfeEp2alBKWW9ldVJpcENnWWNmZmxTMUJKNUJfbnh2em5aa2ZKRm1CWERmRk5iWWlIUUVOZlpSSWgzemZwRGlkMXRVcFV6Yy0yZEo2WDZMY2FoYjhiS1d3RGx2OHc?oc=5"
+          ]
+        },
+        {
+          "term": "mental health",
+          "mentions_today": 2,
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWlhbXpFdF9yWGIwdVA5Z2ZGNzR2azNwVXU0ZGc4QnhQaEhEZXp5NHJ0cUlPX1hLZi1rY3BCQTNsOEx3Q0ttSXN0VUd4c1B2MGhsUFY4Qmp1aWF0N09zQzNHeGhFNFNpNWQ4SlJ1UElFYm1BTExoc25HSGhzN21rTEY3OFhCN0QtUmEzbG1PYw?oc=5",
+            "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5"
+          ]
+        },
+        {
           "term": "study finds",
-          "mentions_today": 3,
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXNiYXJfNU13bms4cFZxMzd4RGFDd0tMNmdJZm16dlBwVUl0OTVyaGNMbUY1Y0tiZGdlNGhFLUpwcU10UjRjazdWOVJ1X1ZnVzRJS1ZyWnF4OFZEbnYtZWdzdlIxeEtFUHlTVWpjcTdvamdfTzNQMTZxQS1rRklQTzU1VnF5RDRHX0xTSHpzaUVFM1JxdWt1WmpBRWR5Qk9GTEhzdTUxRXBXd3M?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDJITkRveE9iOHZ6ekt5QUtma2k0WlB0X1VhTlZGTno2eTEyQXZiWTRBcHBxRkVvTFpnLXktODE0RjVXTkRHOUFWTUF4LVlRaUlQaFpMdkdQWjdBM2VMR3BRZzhwVWxSOGxTVEJsMlZjTGNSVTZLaW5HdFgzYnozdDM0c0xZWHdlTHhDNXRkdE9IRUprZHJlMGwzcmdLb1g4?oc=5",
-            "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmJaREZwOUdiQm5SRHBtaTRFcXdYVlRobXh0eTJqTzIwdnhmZzZLc0syWXgtWHoyYmtDeGZkd1ptX21XZzFFZmJrcjRLZmtwNWZCWEQxb1EtTkJPVTB1ckVzRzF2S2otOHY1UkgtSjBFQk5uZXYzb29sZnRIRnRGSU9FUWF0Wm9UejlyYjZmQ0ZNVlloejJxWEM4Z0pxT3VCNWZjNEUxVllua1BMRG5petIBtgFBVV95cUxQSDZtUTZNWGhUTXlMeTVabjFURU1EcDI1YkhTbHFKbTRfajdOQjctelYxU2hnc041bkl1WEEtNHp0T054alU2VU5DUnViLURsd0cwNnVXNHdGelJ0NnlKSlBKYzlHcU5Bc2s3Rm9tLUFvWDdSLWdFRzB0bVNwaEc0ZWFWSW54T0FoaWJva2NOZDZkR2VxTV9laW0wM0Izdm0tLW82dzA1Nk1fYlltb1otUGs1LTA2QQ?oc=5"
-          ]
-        },
-        {
-          "term": "lab tests",
           "mentions_today": 2,
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0xjdDRFUmUxU1Q4QjZ5allua0JfN2hvYWZOeHEtT1Vhc1RTc1ZPWkZNandfRG9XWDVFcGFiWW5hMGVrMGwwSWRiXzVqNTgxeVpHU1ZzcW5YNURzYmJFN2p6VHRuNk5sQVM2bk9hSkZBaTlKaHFKQW5jQ1RzNG5tYW91VzJjczRxblNnV1dib2ltNXRQWWtqeXJjUzJaaVZlMzd3Y0lyMXYzb3VkcnJQeGxMZkpJZF9r?oc=5",
-            "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOY2xPZk1Yc2FrOFhJbHZhcFRjbzB3bm9pdkRPazFQdW4yRHBpbmFLcnRkTzRnLWVkcy1TXzFMMjJDZXA3bjFydVBHdW1lZGJuWW1YSDVjaVNSUjRiaWpfajRjTlU4Rk8yRVI5TmpxaUpXWTlmV1d5NDQ3SW1FaVVCMDR3a054SkJzNFBtNlM1ZEh4QnpPS1BNZkJKV0NaX2ptdkJ0Y3ZZc1daWk95V2pmbUwwZzdrQVd6b0dGYWg0Wml1VEUzVnA1S0JZRVdqSVB6ZjRSYUxqQ1B1WTFYdS1rZzB4LVNPTF81SnZKRjNUMmpmNjZ6SUtxUm0zdw?oc=5"
-          ]
-        },
-        {
-          "term": "tell you",
-          "mentions_today": 2,
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0xjdDRFUmUxU1Q4QjZ5allua0JfN2hvYWZOeHEtT1Vhc1RTc1ZPWkZNandfRG9XWDVFcGFiWW5hMGVrMGwwSWRiXzVqNTgxeVpHU1ZzcW5YNURzYmJFN2p6VHRuNk5sQVM2bk9hSkZBaTlKaHFKQW5jQ1RzNG5tYW91VzJjczRxblNnV1dib2ltNXRQWWtqeXJjUzJaaVZlMzd3Y0lyMXYzb3VkcnJQeGxMZkpJZF9r?oc=5",
-            "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkNQUFZjb1JUNTQ0d3ROb2tscVd4dXlKeGFpUDZXY3pxcDNYLVRLNHc4UkNxSUlsb2VJbnN5WmJfMlBWT0VnbEdwa2E3STZQUmpEWjdRTl9uWDdEYWdQREwwY3VpV2ZJdi05QjB1N2EtVW84R0hJaS1Fc2dXMEVwR00tcG5ONkFyZEE?oc=5"
+            "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmJaREZwOUdiQm5SRHBtaTRFcXdYVlRobXh0eTJqTzIwdnhmZzZLc0syWXgtWHoyYmtDeGZkd1ptX21XZzFFZmJrcjRLZmtwNWZCWEQxb1EtTkJPVTB1ckVzRzF2S2otOHY1UkgtSjBFQk5uZXYzb29sZnRIRnRGSU9FUWF0Wm9UejlyYjZmQ0ZNVlloejJxWEM4Z0pxT3VCNWZjNEUxVllua1BMRG5petIBtgFBVV95cUxQSDZtUTZNWGhUTXlMeTVabjFURU1EcDI1YkhTbHFKbTRfajdOQjctelYxU2hnc041bkl1WEEtNHp0T054alU2VU5DUnViLURsd0cwNnVXNHdGelJ0NnlKSlBKYzlHcU5Bc2s3Rm9tLUFvWDdSLWdFRzB0bVNwaEc0ZWFWSW54T0FoaWJva2NOZDZkR2VxTV9laW0wM0Izdm0tLW82dzA1Nk1fYlltb1otUGs1LTA2QQ?oc=5",
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDJITkRveE9iOHZ6ekt5QUtma2k0WlB0X1VhTlZGTno2eTEyQXZiWTRBcHBxRkVvTFpnLXktODE0RjVXTkRHOUFWTUF4LVlRaUlQaFpMdkdQWjdBM2VMR3BRZzhwVWxSOGxTVEJsMlZjTGNSVTZLaW5HdFgzYnozdDM0c0xZWHdlTHhDNXRkdE9IRUprZHJlMGwzcmdLb1g4?oc=5"
           ]
         },
         {
           "term": "your health",
           "mentions_today": 2,
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGZ1Z1ZfVHNXWlhoRHNsRUF5LTZ4Q3dVd1lpQmFoUmp1c1NCRWxtS3hJYURKaHpYamZvdFk2VTF5TkJhRExUTmYtYXVIS2l5d3M5aWtyVmplbHA1SWVvRXZyTTRCTzNBYlhEVmlMdVA2a1o4REFrNXBEbVFvdXFzVlFILV8zU0VXdWF0V0tMR2RLTTBjUENSTUlYNC1oeVBCdkd0dDJ4YTVnRE1CdFNoWnhfVVozSnp1M3lXUNIBwgFBVV95cUxOeVBwVmlqX3RTaFNJY3VYSV9zTWtnRm1ZOU9IZ2YxTzZ0RGtLa1RrMXB4NTZNZlMxWWpxT3V4SmJVaV9KbnpVbHQ2aE1QNnlUd3k0WjBsS3IxUmpxUllTZGtpQVZBU01YdHRHeGFTSi0tNF9qZ0ZnU0d3d3lWQ1pWT0VSLVhzdVd0Z2ZmeUh6Q04zdkN4U1FmdC1VYjJaNWM1SUx5SmdNdVd0ZTZBQXY0X09xYjFnUDh4dDBBdEF3SVJPUQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkNQUFZjb1JUNTQ0d3ROb2tscVd4dXlKeGFpUDZXY3pxcDNYLVRLNHc4UkNxSUlsb2VJbnN5WmJfMlBWT0VnbEdwa2E3STZQUmpEWjdRTl9uWDdEYWdQREwwY3VpV2ZJdi05QjB1N2EtVW84R0hJaS1Fc2dXMEVwR00tcG5ONkFyZEE?oc=5"
+            "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU3BBNmlUVHZLclVVem1McUVrNGlUU0NFaTh4a1Z0WnctNllITWtZcDdpT0dCbnBOR1dhMGdCVl9hdWY2VmNYcG5PS3VzY28yZkJUUnM4Z3Mxcl8zMXRLOWMzSEUwbGVENEdkM3B0U195MFZoeVR6LWh0eVBBUzM2VlFXMDU3S0RHZVN1M2p3TmxEN25BbW1GZjhxRnUyOGpxcTRfdnpRMHRlbzk2YXd2WnBZRHFpbFnSAbwBQVVfeXFMUGtWWVc2RERTRWVDQk1ES1JyaFFIRnEzekN3bXhNVmVZeFcwZFd1VEU4dEZLSVVYTl9uWkNqeTdaM0xDb0V0RlVESmMxc1NhVE56emFtMDdZZnRTQnB2dVMwdDUxOThCMWNEakNoRUVwdmN1TGktazJRT3JYVVlEbFlWajhfcm56Q1ctTFl1X0ZxLUpqS3pkUW0zZGJRdmZ6b3hmZGNETDhtV09aX0tXZDhjMEdZNUNjaDZSbHM?oc=5",
+            "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGZ1Z1ZfVHNXWlhoRHNsRUF5LTZ4Q3dVd1lpQmFoUmp1c1NCRWxtS3hJYURKaHpYamZvdFk2VTF5TkJhRExUTmYtYXVIS2l5d3M5aWtyVmplbHA1SWVvRXZyTTRCTzNBYlhEVmlMdVA2a1o4REFrNXBEbVFvdXFzVlFILV8zU0VXdWF0V0tMR2RLTTBjUENSTUlYNC1oeVBCdkd0dDJ4YTVnRE1CdFNoWnhfVVozSnp1M3lXUNIBwgFBVV95cUxOeVBwVmlqX3RTaFNJY3VYSV9zTWtnRm1ZOU9IZ2YxTzZ0RGtLa1RrMXB4NTZNZlMxWWpxT3V4SmJVaV9KbnpVbHQ2aE1QNnlUd3k0WjBsS3IxUmpxUllTZGtpQVZBU01YdHRHeGFTSi0tNF9qZ0ZnU0d3d3lWQ1pWT0VSLVhzdVd0Z2ZmeUh6Q04zdkN4U1FmdC1VYjJaNWM1SUx5SmdNdVd0ZTZBQXY0X09xYjFnUDh4dDBBdEF3SVJPUQ?oc=5"
           ]
         }
       ]
@@ -530,52 +531,52 @@
       "state": "INSUFFICIENT_HISTORY",
       "observed_days": 19,
       "required_days": 21,
-      "documents_today": 75,
+      "documents_today": 78,
       "top5": [],
       "preview_unranked": [
         {
           "term": "nintendo switch",
           "mentions_today": 14,
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LWXZQWEpoRWI4dUVsSXNRUFpVVFNYMndmTmxIc3NKZk04TW5nSVN5akNXV1RhTWxYaURzMGdZVHdmVlBNMHF2RkZXUExPdjBxeU1tRkoyWk94Vnl1ZmJaTTZyRmNta09DYV9RcFhPemsyMkpUZ1YwbXJ3?oc=5",
-            "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzZVhFQXdlSTZQUWNxeW9WX3NNN0FGYmZUV0szVXQwZVlNVnUzOFFxOWxWU2lsTHFjSkowOFhMLU1SLTY2YWZpa1BGcEpYSjFUWHJyTUsxZkRBRWxHLXgzcklKMzNZdEdmX19IZ1FZN3FtYk84eVVRVw?oc=5",
-            "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYm9hODc2dzM1OXRNTjFKRFpGaGJhNmV2dXNIQU55OXBuZTI0SFh2TlVrd2RwR2loNHlieW9DMjVZMEhUWnpoNVA0MzNESTdIUGktLS03OTNFeHN4TXBOUld2dmxyZUtBeUFySF82RHMteEZaUVVEOHk4OGg4TWIwYnFNM1hIRVZTSU1rUzlmX2ltZWplQ0dwS0duZWloeTNEMldnODJxZlBWTmxKTTRlZEkxZDc?oc=5"
-          ]
-        },
-        {
-          "term": "gaming monitor",
-          "mentions_today": 6,
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUjE1WElqZEhDUjhURERzcWtIYUZwRHdveG5ocXh0aGZhdkZaOEhsVTd2T1ozS2hKMzlFTDZibEt6Xzg2LUVJY0xsMHRJeG8xUHJyMVhoc0p1N0g5U2VxV1k4WHQ4VkNiTF9hZkV4TW5fUmswYmt2b0dpWUlYLUlHRGthX0I4dlNhRTJfbTFHUTNhaVBjNDd5cldENXU5VXBNakw3RGtzbkpIRjQ0cm04TF9GUEFId3BlalB5N19uTG94c28?oc=5",
-            "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnJaOGh3cXJqYjQzR19nZFNHR2RlRFpCa0d1dTVoeWNDRWRwWXd2c2xOYS0xdzM1YThSeVZHLWJ6eXlKdXZUOVpIZTdjalRrMUkyRUpiR1k0Vjk2dzV2TjNQbVhvOTNQbmhNZmQ2bjFhUmhwcFYzT3dHV09KWjNGUG9PTkxwaVVsZFhMM2o2MXBLQkNqX3FyTDN0Z0M0enpTd2hLR2pBZWJXbzJWYUR0WkZjYW1qdw?oc=5",
-            "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUFFBXzcyOVFkZ2RtTDdBY2pHWmxSSnMtNGtIZF9kR2NSWkdZLU1EVFBwRTE5SG9YMTBQeDN5bmEwNHU0MmdfWXJneHMtMENCV1kxcm9uU0NlODJVTWVCMkpNNFhlcFhKS2RRSEpJV3Qtd2VsdDYtN19ialJ6eWZUUFhjOW9uRjlMOWlIUHVHTC1tVnVjOVJZWmp4Y0l0WW9jMDFyZ2JtLTQ2TW1UX3JMX2Vwa0M0TS12UTV1Mw?oc=5"
+            "https://news.google.com/rss/articles/CBMic0FVX3lxTE43cDB1b2hRRzNZTkdBQmd3RXJSZmtCVlR0V0U0aTAxdEdJUmVUTTUzcjVYNVZ2cnVDRUNEa0FTb0ZHcFlXa2MwUjRfV2pPTWN4VlJTbWFOOXJROXY3SXcyUFRfUW9GRmdJU1NvYzQtTERGU2M?oc=5",
+            "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR1RwUFNWYWpHdENyQnpqaERpZF9aMi1lZmp3dFE1MkJsZkc0UnFjcW5VMFR5ME9jcXp1S21lOUdnNHNsY0FpTUpKQ3lMeFZ4VTVOMnRYTDNfaGtpczdrWXFpZlZZV2xwMmMycHoyQjNYbHhnZU5HaUVTMTZjdllhZ2hmTFZkZXJYZnZhUW16Uk9rQzNka1lFenpXQm1PamFfWFc0dkk2RVlqQzgzelRQaE9qeWhnZmJCdTZWeXZtblZ1dw?oc=5",
+            "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUGwyV2JlR05KRTFMbm1tVkRJZFM5SEhya0h4enNlUHk1b01nX2hMZ25BRUdwMmxUS2J1eFpsenJWTEQ3bElSYVVLZW1QbmpYZHNmQXc0ZDlpQmxBS01ldWI2NkZEYThGOE54ai1vRVpDUWQwZmJIUmdVTzZJRHltQWY2ZHZDVWFScmxzbUtxVVN0QVE?oc=5"
           ]
         },
         {
           "term": "video games",
-          "mentions_today": 6,
+          "mentions_today": 11,
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSZnYxZU1qalcyV1JZcThwUDJmNzgtbEZXdnY2R3VSZHhqWllUOVU2RlRRWU1ZOHBzaE9aX3NFVDFiQ0FPNlJTTWI0UkdlZ29WdFU0UVNCdXhfUzFDS1NOR2pURkdld0FwQ282NU5LUkdTSVpwTkFlUDI1MDczQTg?oc=5",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUVZRUTlVTHU2RUlSeUNfT2NPbGVFR0tjUUZNVGRaWmpXeXA3LTQwdjlKVVB3YjQ0S2t6OXBTaHRENjZkX3locEMxUVR3WXRXM1NUY2htN0FLd1VmUFl5OURrQlBWNWFqOElXYlpDenFpWUljUHBXbG5JckhaVGVIVQ?oc=5",
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5WjgzeHdMT3VpY0puN1NOaHh5aVRVamNOVC1odjdZNHE0a21yS1hxT05SMlVCOGRvU2VCS1psallEYWIwMFhuLUxaTTcxaFVQeGdSOVJoSlZ2NTlYZmlXdjE3bW9keEpCNm8yQlZNaw?oc=5"
+            "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmdabW4wdjQ3eGl1aDAyM0JBaWMxREFLQ2VidFFsaTZoOUsyUkx5U0RYeWpoVGpzeTJWZGpYVzVPYTlnNFVINnRjR0t4QmRoSUxSTFlueHlKNTZ1bnFVNENqTEVjV3dXSExvWHNMNHB3NkpDWGdBQ2VNWlVBZExkWnY1dloxTVg0TmdzUGtYeVY4b1E?oc=5",
+            "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlUFdmSlNRN3JvTzNEOHlqZ3pvdUt2d2tWUkp4c1hZRXotVjBiVXJNbFM0Z1Q4UVREczlZM18xM2RjZHZNdVJRS1l5VTVpMDdMUFFkNzJSbTZYWGlrLVVMeTc1VURwUzlwOUxqaXVpakhneklFWWRPTktESQ?oc=5",
+            "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjh5ZGs4MFdBc1dVQlo0WnliMDh1WXJreVRFclp5VzJac00ya09Ec1dKT2RJMk5mVXUwcjk2WmdiQlEwWE5jVFY0UF9aLWFRaTdaYjBfZWMzdWlLZVJDeHRwd1lPWEtWSFpRVWItREJtbG1EbDZuZ0pJYmZnU3ZySVV3Vk8xLUJlT0tUZlJYX1RNM0Zx?oc=5"
           ]
         },
         {
-          "term": "gaming machines",
+          "term": "gaming monitor",
+          "mentions_today": 7,
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSE5rT0tIUThWTUxnN0YyRHdMT0Y0anVQZTIxWE1PaTFhZEEtV00wUWw4QzdGTnRrYXNablpFb3RobVN1Zk5PVGExZ3NnN3oxckc4Tm5hT3A1UXFUakRzY0dUYzEwZ21DcTZjZEpSMEw2SERBZEhHcWl1YnVTTm83R3V1enJHTXQwM2RibEVNdkpveUludjBxVzZhU2RWc0VMdlJWM2FkS1g0VXQyVkpGamNxYw?oc=5",
+            "https://news.google.com/rss/articles/CBMixgFBVV95cUxNODNPeEpWTVZmSHhIR0JtZE5zaldhX2VISUU2dnVUNExST25MSExrWE1zLTRMX0VqbFFhVmhXdnp6RU9vLTJkVmRBYUQ2ZU05TzVPcE1DNXRoXzJ5VHNSOEE4VzZ1bll4c2ljSmhxNVRIdFBBeUVDb2FKYUUtMGtUV0d5S2lMbUxDTnpqdFNiMjZsT2FtYTV1VW5rVVV4RlpOS1dTT096aXlhYWt3ek81RkszMkpyTFdjR0RpdEpYbWxFaThmVWc?oc=5",
+            "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWjlwXzVhLW4tYm11ZWdEamdWNTc2b0RqMXF1Q0hBakJvYkpNX2ZwOWxFaWQ0RFllTmR4SzhFdkVzYXFCV19NanJkTnJhdlJZeURvQ0l2UENJR3pUNGsxaURFaWk0ejFIT3ZWOW5oOWFtSXM2WDEzZ29VNWI4NkFrdV9aNy0tanFxR19kVl9VdjZSel9XWWVkZFZIbUZ2dmlNMU56dzU3UmxEbGk2VW5EaVFudU5lUQ?oc=5"
+          ]
+        },
+        {
+          "term": "best video",
           "mentions_today": 5,
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTl5b0hLSFh4S3owVWNLcUtsOXRLOFVINUdNVUN1YTRHS1RjMy02M3hsd1JWSUxEWHRENGFDR01ZYkdlYmM4MWUxUUFLWVgwTGNTakhfMm1DWTh2aGxJLWtoaldTQWVHcXEtZVFBaE84ZzF3UDdCVlg1MWVOTWNwcDg3d2otN1I4cC1ON2c5Q2JTbDNwemtnR2pISTAzeWdvd2toOW5teXBNWC0wNGhqWDBjWFZ2RDRHYm90TlJRb0hYLUN6bEHSAc4BQVVfeXFMTzBNVWJQZEsxaWxiQkhyN1VQTXBGU2I0VUV4MDItLVRJdGRSSW04WmUzbXYyOEpNZDIxZHdCRVNsNFc3dmdFRzV5LWZNR3RyZ2dmZGNiRndUNlE2N2cxcUpjWkpTc3VNNEJTaUhHdzRSZzFyblk3SVA1SmVUanVPNDNOM3g3R01pRTVMTWpDdTQ5YzNYYW5ob0Y3ZlM5TjhSS2RRVVNhLW9OUkRpZU1mckdKeEU3U2JtNTVYa1NreEZRc2hEOVZoaWE0QjBWVGc?oc=5",
-            "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdUtmcnFVcVhpb0lEa2lfVGlfLXYtd0pvT1dNVXA4ZEZEYjJuZUl4aUpETDI1SHlLaGhDNVdWRVV1TU5Pa0JRV1piM3N5VUpsWURzVmg5dWs5Z0xDMW5zeUxWQXlVeXMycGRXQlZoQUhXMG9xd0trdmg5d3Vtcmg4SUNEem1ZTkpzbWdvTS1EdzV5R1lzQ24wT193Z05QZEMwQVJXdl9WN2JFMmdBWGVfNGxleF96M0o0N0FPTkNVOHp0eXV6eFBmeVBMNnJKenRJY25MV2pkdkk5V2diMUJzYkNtMktfUlRGbGVrN2xScUtlYWpxWXI1OHFsUVlpdDY3?oc=5",
-            "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbTFoanBneEQ0Ylk0TWI5LTVtMlBxQmhCWThOVmZJeV9neTh2dGFoT1NIWlhPNnpWSmRUQjdTeHZDcV9VTURWN0d3QlNGQXVMTll0QzNWX2R5N0dLTXVBMUxLRXFGNnJiRjNFbWRTdW4tNXlUSlRTTm5lS0c0dTA2TWtpZW0ybTVqQ2c4bHF1WGE1VXF6aDdkckFzaUdqMHhZOXBraW9Zd2ptN2V4cHVEa2Zn?oc=5"
+            "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlUFdmSlNRN3JvTzNEOHlqZ3pvdUt2d2tWUkp4c1hZRXotVjBiVXJNbFM0Z1Q4UVREczlZM18xM2RjZHZNdVJRS1l5VTVpMDdMUFFkNzJSbTZYWGlrLVVMeTc1VURwUzlwOUxqaXVpakhneklFWWRPTktESQ?oc=5",
+            "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjh5ZGs4MFdBc1dVQlo0WnliMDh1WXJreVRFclp5VzJac00ya09Ec1dKT2RJMk5mVXUwcjk2WmdiQlEwWE5jVFY0UF9aLWFRaTdaYjBfZWMzdWlLZVJDeHRwd1lPWEtWSFpRVWItREJtbG1EbDZuZ0pJYmZnU3ZySVV3Vk8xLUJlT0tUZlJYX1RNM0Zx?oc=5",
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VU3VTX2dQYTcwWi1qOVZfbU1zTjZSOFE0SnRzVlRNUjk3b2ZsMDFsX2lTczh3MTRsa3Bad3I4eHdGOU9CM0NLVjNKOGVYZTNid2g0UjlmenpjTkF4MUwxbjkxanVGWHdZakY0OHh4SjdNWUVZakZZU3JuSEZTWjg?oc=5"
           ]
         },
         {
-          "term": "buffalo grove",
-          "mentions_today": 4,
+          "term": "best video games",
+          "mentions_today": 5,
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdUtmcnFVcVhpb0lEa2lfVGlfLXYtd0pvT1dNVXA4ZEZEYjJuZUl4aUpETDI1SHlLaGhDNVdWRVV1TU5Pa0JRV1piM3N5VUpsWURzVmg5dWs5Z0xDMW5zeUxWQXlVeXMycGRXQlZoQUhXMG9xd0trdmg5d3Vtcmg4SUNEem1ZTkpzbWdvTS1EdzV5R1lzQ24wT193Z05QZEMwQVJXdl9WN2JFMmdBWGVfNGxleF96M0o0N0FPTkNVOHp0eXV6eFBmeVBMNnJKenRJY25MV2pkdkk5V2diMUJzYkNtMktfUlRGbGVrN2xScUtlYWpxWXI1OHFsUVlpdDY3?oc=5",
-            "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbTFoanBneEQ0Ylk0TWI5LTVtMlBxQmhCWThOVmZJeV9neTh2dGFoT1NIWlhPNnpWSmRUQjdTeHZDcV9VTURWN0d3QlNGQXVMTll0QzNWX2R5N0dLTXVBMUxLRXFGNnJiRjNFbWRTdW4tNXlUSlRTTm5lS0c0dTA2TWtpZW0ybTVqQ2c4bHF1WGE1VXF6aDdkckFzaUdqMHhZOXBraW9Zd2ptN2V4cHVEa2Zn?oc=5",
-            "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY1BKRUl6Y2R4MzMwZmNVZURlTl9DMEloVm4tODNwX2gxS1MyVVkxNlliRWh2Nks2NnhzalRkS3lCWExMLVJqS2xWOHJNNXhFY3NFVTktZGtxbXdZVWdRSlpoV1ltUUR5TTY1SEZ4VmFIVFgwNHFBOHlBaFlxODJpWTJaU3d4V1FFQWg1b05rSXU0LVhOTWJoTzlBZ203U3V1UHc?oc=5"
+            "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlUFdmSlNRN3JvTzNEOHlqZ3pvdUt2d2tWUkp4c1hZRXotVjBiVXJNbFM0Z1Q4UVREczlZM18xM2RjZHZNdVJRS1l5VTVpMDdMUFFkNzJSbTZYWGlrLVVMeTc1VURwUzlwOUxqaXVpakhneklFWWRPTktESQ?oc=5",
+            "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjh5ZGs4MFdBc1dVQlo0WnliMDh1WXJreVRFclp5VzJac00ya09Ec1dKT2RJMk5mVXUwcjk2WmdiQlEwWE5jVFY0UF9aLWFRaTdaYjBfZWMzdWlLZVJDeHRwd1lPWEtWSFpRVWItREJtbG1EbDZuZ0pJYmZnU3ZySVV3Vk8xLUJlT0tUZlJYX1RNM0Zx?oc=5",
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VU3VTX2dQYTcwWi1qOVZfbU1zTjZSOFE0SnRzVlRNUjk3b2ZsMDFsX2lTczh3MTRsa3Bad3I4eHdGOU9CM0NLVjNKOGVYZTNid2g0UjlmenpjTkF4MUwxbjkxanVGWHdZakY0OHh4SjdNWUVZakZZU3JuSEZTWjg?oc=5"
           ]
         }
       ]
@@ -587,39 +588,12 @@
       "state": "INSUFFICIENT_HISTORY",
       "observed_days": 19,
       "required_days": 21,
-      "documents_today": 76,
+      "documents_today": 75,
       "top5": [],
       "preview_unranked": [
         {
           "term": "season anime",
-          "mentions_today": 9,
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWVRVTE2OTNYOW9BOHJTT01KdFVaQ0JEUjZ0QjB3UGVNU0czZjk3ckJ0OHUwODByWFhwdDJQQURlektTNGRtemNYeU4zOFhMSGlvY1ZYQ0c4SlBnOFZWbWwxbkgwaHZwanR1LTdwMlVRUXA3TDBRdDVfT3RvX1o1ZThrYzh0WmotT1pJZg?oc=5",
-            "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEVRaDdEVEs0UGV0RUI1NjJWR3NZT19hajlkWV8tRmVMbmJSelFuNDR6bUtyMnhKeEMtaGRVSEhFdHBzU1VzNDJEdGlkM2JYaFFqejdCanVSanpZcExfM1dFSGhuZXRIM1NQdWdURHlBY00tSWpZZzFQcWt3TjhObWRYRVlBQTJYVF9TWUIzQ1E3WFNJMmF2b1oxbGJicmtGN0duQg?oc=5",
-            "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1Wc0J3YTM3MU5PRUIxS2JMUk9tVTNYMWhTZFhnWk9pMDdmZS1hTVVPR0wtVGtwcjJiU1I3QmRQVHdXWHpiMHIwdk41YW83RjhuT0hjc3lUc3ZSUk9CQ0RFeE83NTJuZHA0VmFrTjNBbzRXd0pWY2VwRXBUX1otN0RWVFlPOTEtQ0lxOFM3VXFJNC1VVUs4aUFHVnc5Zw?oc=5"
-          ]
-        },
-        {
-          "term": "anime series",
-          "mentions_today": 5,
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2Qwb1VWNy01LUluLURzWUI4RU4xQ0JEcHMyLUU2SXdDTmsySDVDRGZ2Qk9sWk9vTGs2UVNrdVdNZW9jX3FOUnB2dlZDN2Q2VFBYOFlGVnRHNEN5cDZQZHNwZ3FjcXM3OFpZV0JXTkpiRlJ0U0p5dW91NjlrSU5Rb1Jmdw?oc=5",
-            "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OdFJXOUFiOWhHRDN2R0hjRnlTZ3dzOXJwS2g0R3JfODdOSi1mTEd4c21Td2xrY0JzRHFpaGF0VUlJbHdxY1ZjUnlkaWplOFlicV8yWjlPbUpNZ0pXSGJ4Y1ZDRXVmaHJFUVZaX3hqMnVSSnhTQi13?oc=5",
-            "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oMEpBUXFqZTJEVExiMGVVTnV3djdFcUJ0ZVBzU1dFWjFEUEdhVHpScWVtYS0zMkdzVFNjUDFNMXpOaURVUWoxUUVHU3lHQnJfSGFrWDdKUU56QzNad3RNeDNEYV8zTEpTelhGUC05eFUwNk5JVHdlVGt3?oc=5"
-          ]
-        },
-        {
-          "term": "all time",
-          "mentions_today": 4,
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGdkJEc3U1TmhjQ21IWDZCREJaTzJUNlJTU1NCOXVzUVJhZzhBXzFiNURVa2RLUm83VFJQWEF6YVpxSzZaMWNSbVp3MXkxM18wWkhpeEFKWjFfdUpaREdIUGpzWDY0TEVKX2NISnZkbFNFOVh3SEE2dnN4Yw?oc=5",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JVVpRWHA1LVVWZVpXc1dmZTVLakl0cUhJOWYyMEwzZUJHSW1GNVcwamlQa3E2a0FhVnhpUjF3UTZHTXFkaDVuZkNyYXZLLUpBMGNhYWE4ekxlZll5eEVub2Zfd1Q3Rk5NMmlj?oc=5",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE56elZSWXc2ajI1WG1lV2EwOVpWTHFvNnUycy1yS0pGdk1BREN6TUhLdDA3QktWUnRPenpIN1FTdnZyS1N4cmxZU0k1RzRzM0NIM1Q4NGh6WS1XVnB3QkVPUy14X3phUU53WmdHbmMzOXYzQQ?oc=5"
-          ]
-        },
-        {
-          "term": "anime announced",
-          "mentions_today": 4,
+          "mentions_today": 7,
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWVRVTE2OTNYOW9BOHJTT01KdFVaQ0JEUjZ0QjB3UGVNU0czZjk3ckJ0OHUwODByWFhwdDJQQURlektTNGRtemNYeU4zOFhMSGlvY1ZYQ0c4SlBnOFZWbWwxbkgwaHZwanR1LTdwMlVRUXA3TDBRdDVfT3RvX1o1ZThrYzh0WmotT1pJZg?oc=5",
             "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEVRaDdEVEs0UGV0RUI1NjJWR3NZT19hajlkWV8tRmVMbmJSelFuNDR6bUtyMnhKeEMtaGRVSEhFdHBzU1VzNDJEdGlkM2JYaFFqejdCanVSanpZcExfM1dFSGhuZXRIM1NQdWdURHlBY00tSWpZZzFQcWt3TjhObWRYRVlBQTJYVF9TWUIzQ1E3WFNJMmF2b1oxbGJicmtGN0duQg?oc=5",
@@ -627,12 +601,39 @@
           ]
         },
         {
-          "term": "anime gets",
+          "term": "anime announced",
+          "mentions_today": 5,
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZVhkM19NYWlDU1NZQUY1WU9US001M2lySjlPWVplQnBYM1V4aVVmdjhqbjNIS2RyQjNtOGl5aUdReXBoaWluNzJQcVRiaXRyOElQZTBYR1FCSU9BOFFmdGpGcFdDaVg4N0Y2Z3BIdFpkbXk4VWdKdXlyQUZzN1NBdmM2N2l3VENnSHZOd0hIYUw?oc=5",
+            "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWVRVTE2OTNYOW9BOHJTT01KdFVaQ0JEUjZ0QjB3UGVNU0czZjk3ckJ0OHUwODByWFhwdDJQQURlektTNGRtemNYeU4zOFhMSGlvY1ZYQ0c4SlBnOFZWbWwxbkgwaHZwanR1LTdwMlVRUXA3TDBRdDVfT3RvX1o1ZThrYzh0WmotT1pJZg?oc=5",
+            "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEVRaDdEVEs0UGV0RUI1NjJWR3NZT19hajlkWV8tRmVMbmJSelFuNDR6bUtyMnhKeEMtaGRVSEhFdHBzU1VzNDJEdGlkM2JYaFFqejdCanVSanpZcExfM1dFSGhuZXRIM1NQdWdURHlBY00tSWpZZzFQcWt3TjhObWRYRVlBQTJYVF9TWUIzQ1E3WFNJMmF2b1oxbGJicmtGN0duQg?oc=5"
+          ]
+        },
+        {
+          "term": "anime series",
+          "mentions_today": 5,
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qYW5ZWUVYeW16SVIxYUU5eWRmMkUzdzBWU3J4cXI3VWFUSEEyaEh6Wjd6eDQtc1cwTnRHS0NkZU4zQ3Y1bFNpQ0VfOFZpVjNlZmRUOFh1WVNJcHhPYTlncWlZMmFhRXZmSHVJ?oc=5",
+            "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oVWJubG9IcVFHdmNQVko0ek1BUFo0enIxeVdjU0U5MjJMbHZEYko1M29OVUhjSksyamliVXpkZjQ5RVlwYVhxeHlGZEF6Z1dCcVA2QlNhS25FLW0zOFV6Zm1BbTYyZU15bTlFdVE4LVdKZU1sVDJpTVVPd0oyZw?oc=5",
+            "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oMEpBUXFqZTJEVExiMGVVTnV3djdFcUJ0ZVBzU1dFWjFEUEdhVHpScWVtYS0zMkdzVFNjUDFNMXpOaURVUWoxUUVHU3lHQnJfSGFrWDdKUU56QzNad3RNeDNEYV8zTEpTelhGUC05eFUwNk5JVHdlVGt3?oc=5"
+          ]
+        },
+        {
+          "term": "anime shares",
+          "mentions_today": 5,
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcmhkcERhaHVwbHpybmRfSktneXluUjdnem5MZVJiQ3U1LW9JUFYzNkJuODk1VTE5NUY0NEhRZ0Fqb1hlSEw4WXVpV3ZMNlMydlB6QVRuOWpaajRaYlR5SWY2U2hfdDU1eEZUZE1SQXh4RHZScWNtYkZxRlhILTc1RlBDY21hLXZkUDZWZmJmNFhFOXZ2RWZ1ZV9ERWxwMktPVlRydll4Wk4tVWJVdDk4bWJoSkJ2T2l3LWp6Y2lR?oc=5",
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUjVCRTUtaldEZlFVUTBFUW1RbjA2TVRwTlYwVnExSFVwOTF0Y1JXcnhhclRUbm12WktGMWNXYmQyU3RhU2lxaXVNR05sOUJNbzU5MlI5cHItZDVudk11RURqRENvVlgtUmFCWmNPMU9YSGowMGJNbGNXRkpjRmI4eDI4d3VIb21iTlp1N3V2Y0lKM3NCZE5EWE5rajUtM3Z6WnhwbUdfSk5waVRvZ293V3RaSQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmhmYTdUUV9oM3dlMUlmYkhKTGdpOHVoOXNtVWw0WTl0MC1semFLWE1nNmFLRncyaGRZb19lT0FTeUpJM3RsdlZOaVUxQ1pzZEVFT1pVRmp2UEt1cDQ2TDEwWUJtSF83NjdCaHl4UkVlbTBPY2lmeDhGaGNHU1NHN2dpZ1M0U3BVemdNSS1FSktPUmM3ZnNUNXlIWW9fNkc2S0k3R1ZiR29uUQ?oc=5"
+          ]
+        },
+        {
+          "term": "all time",
           "mentions_today": 4,
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMEs4VmN5c3pqOWRSMk9Eekw2cmxCdjZhdWMzaU5PUjFEeHRCUkZkR0JiemhCMHRjX0Z6cFFMdzlHY1Q1cmhQem9MRnBYUTNKVVhVUnpVWUoyOVE0Zk9BYWlrRzVuckROQkNPcFE1VzRhWm9MSHBlTEhKR0hHdkRONFdmT1diSmlsLTZSZ3ljZURGT245ZzNCczNLRmxTY1l2aHZoZHdXUndvakVTdDN2SFpURUpOZw?oc=5",
-            "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTRKNGFOcm8tVFBtakMzMGx0UmdxcnFjd2FVMll5WU1tU1FZWDNxbWJrSGlYYWpaY2M4UmFWNGJ2bFVpU2ZndE8xams3QmFYcG1HdEx6cGk5TjFhWXdvblBKZURVT3FOQUx3MzQtMnljNVM0cmpCSzBhUDUwbzBVNTdEekEtVzYwbXhONzgzOXQ3bk1PQlVhTw?oc=5",
-            "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdXljb3BtUHI4MVMzYVVBVDNYaS1sMGlYazU5d2I2T2pDZ3RPVGs1MXhjMkJveUpZaW42VzJCZTVuQUFsSDFPLTg5UkNHZldfWE9Bb1hxdzlJZm43VUJicGJJZFRKUlBLb1lLNVBkcnBmRS1GdG1OeFdkaXppZm8tT1R5Vy1XZjVkMjZ4OGpXZHM2RnV4U3RocHI0NkJkUFhYNDBjMw?oc=5"
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0cHBjTDQyQ21JcWFRaHRiTEFVX0JyTmgyMXluMHcycFd2cjVtbllhMlNJendnVWhlMGZXYUxPbzhoWk8tZ0theGhKcHl0dnhyR0VrUUZfUFFnWUdlb0xhandtLVh4dTdTc2c?oc=5",
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE55Snl2UTRCYjhFaFZZcmhvUXZwZl9DdklId0VIc3lVdy1NeTdncWFva0QyZnVld0o5MGF1RU5PdzRmYjJFUG5aUk1ubmg3RlFMSTVQOWNoRC1id0prT1dIbkxUb2U2SFgxeHoyLTNnR21nZw?oc=5",
+            "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGdkJEc3U1TmhjQ21IWDZCREJaTzJUNlJTU1NCOXVzUVJhZzhBXzFiNURVa2RLUm83VFJQWEF6YVpxSzZaMWNSbVp3MXkxM18wWkhpeEFKWjFfdUpaREdIUGpzWDY0TEVKX2NISnZkbFNFOVh3SEE2dnN4Yw?oc=5"
           ]
         }
       ]
@@ -641,10 +642,10 @@
       "source_id": "mit_environment",
       "source_name": "MIT Environment",
       "domain": "geography",
-      "state": "INSUFFICIENT_HISTORY",
+      "state": "NO_DATA",
       "observed_days": 20,
       "required_days": 21,
-      "documents_today": 1,
+      "documents_today": 0,
       "top5": [],
       "preview_unranked": []
     },
@@ -663,12 +664,54 @@
       "source_id": "eurlex_law",
       "source_name": "EUR-Lex Acts",
       "domain": "geopolitics",
-      "state": "NO_DATA",
+      "state": "INSUFFICIENT_HISTORY",
       "observed_days": 17,
       "required_days": 21,
-      "documents_today": 0,
+      "documents_today": 9,
       "top5": [],
-      "preview_unranked": []
+      "preview_unranked": [
+        {
+          "term": "decision december",
+          "mentions_today": 3,
+          "evidence_urls": [
+            "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2834",
+            "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2833",
+            "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2806"
+          ]
+        },
+        {
+          "term": "abl vom",
+          "mentions_today": 2,
+          "evidence_urls": [
+            "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32022R0576R(14)",
+            "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32022R1904R(10)"
+          ]
+        },
+        {
+          "term": "angesichts der",
+          "mentions_today": 2,
+          "evidence_urls": [
+            "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32022R0576R(14)",
+            "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32022R1904R(10)"
+          ]
+        },
+        {
+          "term": "angesichts der handlungen",
+          "mentions_today": 2,
+          "evidence_urls": [
+            "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32022R0576R(14)",
+            "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32022R1904R(10)"
+          ]
+        },
+        {
+          "term": "annual solidarity",
+          "mentions_today": 2,
+          "evidence_urls": [
+            "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2834",
+            "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2833"
+          ]
+        }
+      ]
     },
     "federal_register": {
       "source_id": "federal_register",
@@ -736,22 +779,22 @@
       "theme_id": "geek",
       "state": "PREVIEW",
       "comparison_available": false,
-      "week_end": "2026-12-27",
+      "week_end": "2026-12-28",
       "sources_compared": 0,
       "window": "TODAY_ONLY",
       "top20": [
         {
           "term": "nintendo switch",
-          "score": 903.226,
+          "score": 886.076,
           "mentions": 14,
           "source_count": 1,
           "source_ids": [
             "geek_gaming"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LWXZQWEpoRWI4dUVsSXNRUFpVVFNYMndmTmxIc3NKZk04TW5nSVN5akNXV1RhTWxYaURzMGdZVHdmVlBNMHF2RkZXUExPdjBxeU1tRkoyWk94Vnl1ZmJaTTZyRmNta09DYV9RcFhPemsyMkpUZ1YwbXJ3?oc=5",
-            "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzZVhFQXdlSTZQUWNxeW9WX3NNN0FGYmZUV0szVXQwZVlNVnUzOFFxOWxWU2lsTHFjSkowOFhMLU1SLTY2YWZpa1BGcEpYSjFUWHJyTUsxZkRBRWxHLXgzcklKMzNZdEdmX19IZ1FZN3FtYk84eVVRVw?oc=5",
-            "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYm9hODc2dzM1OXRNTjFKRFpGaGJhNmV2dXNIQU55OXBuZTI0SFh2TlVrd2RwR2loNHlieW9DMjVZMEhUWnpoNVA0MzNESTdIUGktLS03OTNFeHN4TXBOUld2dmxyZUtBeUFySF82RHMteEZaUVVEOHk4OGg4TWIwYnFNM1hIRVZTSU1rUzlmX2ltZWplQ0dwS0duZWloeTNEMldnODJxZlBWTmxKTTRlZEkxZDc?oc=5"
+            "https://news.google.com/rss/articles/CBMic0FVX3lxTE43cDB1b2hRRzNZTkdBQmd3RXJSZmtCVlR0V0U0aTAxdEdJUmVUTTUzcjVYNVZ2cnVDRUNEa0FTb0ZHcFlXa2MwUjRfV2pPTWN4VlJTbWFOOXJROXY3SXcyUFRfUW9GRmdJU1NvYzQtTERGU2M?oc=5",
+            "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR1RwUFNWYWpHdENyQnpqaERpZF9aMi1lZmp3dFE1MkJsZkc0UnFjcW5VMFR5ME9jcXp1S21lOUdnNHNsY0FpTUpKQ3lMeFZ4VTVOMnRYTDNfaGtpczdrWXFpZlZZV2xwMmMycHoyQjNYbHhnZU5HaUVTMTZjdllhZ2hmTFZkZXJYZnZhUW16Uk9rQzNka1lFenpXQm1PamFfWFc0dkk2RVlqQzgzelRQaE9qeWhnZmJCdTZWeXZtblZ1dw?oc=5",
+            "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUGwyV2JlR05KRTFMbm1tVkRJZFM5SEhya0h4enNlUHk1b01nX2hMZ25BRUdwMmxUS2J1eFpsenJWTEQ3bElSYVVLZW1QbmpYZHNmQXc0ZDlpQmxBS01ldWI2NkZEYThGOE54ai1vRVpDUWQwZmJIUmdVTzZJRHltQWY2ZHZDVWFScmxzbUtxVVN0QVE?oc=5"
           ],
           "rank": 1,
           "previous_rank": null,
@@ -760,17 +803,17 @@
           "weeks_on_chart": null
         },
         {
-          "term": "season anime",
-          "score": 576.923,
-          "mentions": 9,
+          "term": "video games",
+          "score": 696.203,
+          "mentions": 11,
           "source_count": 1,
           "source_ids": [
-            "geek_anime"
+            "geek_gaming"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWVRVTE2OTNYOW9BOHJTT01KdFVaQ0JEUjZ0QjB3UGVNU0czZjk3ckJ0OHUwODByWFhwdDJQQURlektTNGRtemNYeU4zOFhMSGlvY1ZYQ0c4SlBnOFZWbWwxbkgwaHZwanR1LTdwMlVRUXA3TDBRdDVfT3RvX1o1ZThrYzh0WmotT1pJZg?oc=5",
-            "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEVRaDdEVEs0UGV0RUI1NjJWR3NZT19hajlkWV8tRmVMbmJSelFuNDR6bUtyMnhKeEMtaGRVSEhFdHBzU1VzNDJEdGlkM2JYaFFqejdCanVSanpZcExfM1dFSGhuZXRIM1NQdWdURHlBY00tSWpZZzFQcWt3TjhObWRYRVlBQTJYVF9TWUIzQ1E3WFNJMmF2b1oxbGJicmtGN0duQg?oc=5",
-            "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1Wc0J3YTM3MU5PRUIxS2JMUk9tVTNYMWhTZFhnWk9pMDdmZS1hTVVPR0wtVGtwcjJiU1I3QmRQVHdXWHpiMHIwdk41YW83RjhuT0hjc3lUc3ZSUk9CQ0RFeE83NTJuZHA0VmFrTjNBbzRXd0pWY2VwRXBUX1otN0RWVFlPOTEtQ0lxOFM3VXFJNC1VVUs4aUFHVnc5Zw?oc=5"
+            "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWmdabW4wdjQ3eGl1aDAyM0JBaWMxREFLQ2VidFFsaTZoOUsyUkx5U0RYeWpoVGpzeTJWZGpYVzVPYTlnNFVINnRjR0t4QmRoSUxSTFlueHlKNTZ1bnFVNENqTEVjV3dXSExvWHNMNHB3NkpDWGdBQ2VNWlVBZExkWnY1dloxTVg0TmdzUGtYeVY4b1E?oc=5",
+            "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlUFdmSlNRN3JvTzNEOHlqZ3pvdUt2d2tWUkp4c1hZRXotVjBiVXJNbFM0Z1Q4UVREczlZM18xM2RjZHZNdVJRS1l5VTVpMDdMUFFkNzJSbTZYWGlrLVVMeTc1VURwUzlwOUxqaXVpakhneklFWWRPTktESQ?oc=5",
+            "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjh5ZGs4MFdBc1dVQlo0WnliMDh1WXJreVRFclp5VzJac00ya09Ec1dKT2RJMk5mVXUwcjk2WmdiQlEwWE5jVFY0UF9aLWFRaTdaYjBfZWMzdWlLZVJDeHRwd1lPWEtWSFpRVWItREJtbG1EbDZuZ0pJYmZnU3ZySVV3Vk8xLUJlT0tUZlJYX1RNM0Zx?oc=5"
           ],
           "rank": 2,
           "previous_rank": null,
@@ -779,17 +822,17 @@
           "weeks_on_chart": null
         },
         {
-          "term": "gaming monitor",
-          "score": 387.097,
-          "mentions": 6,
+          "term": "season anime",
+          "score": 451.613,
+          "mentions": 7,
           "source_count": 1,
           "source_ids": [
-            "geek_gaming"
+            "geek_anime"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUjE1WElqZEhDUjhURERzcWtIYUZwRHdveG5ocXh0aGZhdkZaOEhsVTd2T1ozS2hKMzlFTDZibEt6Xzg2LUVJY0xsMHRJeG8xUHJyMVhoc0p1N0g5U2VxV1k4WHQ4VkNiTF9hZkV4TW5fUmswYmt2b0dpWUlYLUlHRGthX0I4dlNhRTJfbTFHUTNhaVBjNDd5cldENXU5VXBNakw3RGtzbkpIRjQ0cm04TF9GUEFId3BlalB5N19uTG94c28?oc=5",
-            "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnJaOGh3cXJqYjQzR19nZFNHR2RlRFpCa0d1dTVoeWNDRWRwWXd2c2xOYS0xdzM1YThSeVZHLWJ6eXlKdXZUOVpIZTdjalRrMUkyRUpiR1k0Vjk2dzV2TjNQbVhvOTNQbmhNZmQ2bjFhUmhwcFYzT3dHV09KWjNGUG9PTkxwaVVsZFhMM2o2MXBLQkNqX3FyTDN0Z0M0enpTd2hLR2pBZWJXbzJWYUR0WkZjYW1qdw?oc=5",
-            "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUFFBXzcyOVFkZ2RtTDdBY2pHWmxSSnMtNGtIZF9kR2NSWkdZLU1EVFBwRTE5SG9YMTBQeDN5bmEwNHU0MmdfWXJneHMtMENCV1kxcm9uU0NlODJVTWVCMkpNNFhlcFhKS2RRSEpJV3Qtd2VsdDYtN19ialJ6eWZUUFhjOW9uRjlMOWlIUHVHTC1tVnVjOVJZWmp4Y0l0WW9jMDFyZ2JtLTQ2TW1UX3JMX2Vwa0M0TS12UTV1Mw?oc=5"
+            "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWVRVTE2OTNYOW9BOHJTT01KdFVaQ0JEUjZ0QjB3UGVNU0czZjk3ckJ0OHUwODByWFhwdDJQQURlektTNGRtemNYeU4zOFhMSGlvY1ZYQ0c4SlBnOFZWbWwxbkgwaHZwanR1LTdwMlVRUXA3TDBRdDVfT3RvX1o1ZThrYzh0WmotT1pJZg?oc=5",
+            "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEVRaDdEVEs0UGV0RUI1NjJWR3NZT19hajlkWV8tRmVMbmJSelFuNDR6bUtyMnhKeEMtaGRVSEhFdHBzU1VzNDJEdGlkM2JYaFFqejdCanVSanpZcExfM1dFSGhuZXRIM1NQdWdURHlBY00tSWpZZzFQcWt3TjhObWRYRVlBQTJYVF9TWUIzQ1E3WFNJMmF2b1oxbGJicmtGN0duQg?oc=5",
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemg3TUs2elI3RUlzNWtfOTFkRG9RRTJvNm5UbzVCcmZOc25SelVvaFA3blJuY1hzblNvZWpjMkNzU1pPc0VqWVRnc001alFGMGRzYnUwa3ZHajJad21Gdkl0eDZfdW1Pc2VsRk55VWExaktQcmd2TDhiazAxR0J4SzFYZU1XcEx3cjNuMU04TjJGYTNQM19DcTdmXzBDNHFFZXc?oc=5"
           ],
           "rank": 3,
           "previous_rank": null,
@@ -798,17 +841,17 @@
           "weeks_on_chart": null
         },
         {
-          "term": "video games",
-          "score": 387.097,
-          "mentions": 6,
+          "term": "gaming monitor",
+          "score": 443.038,
+          "mentions": 7,
           "source_count": 1,
           "source_ids": [
             "geek_gaming"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSZnYxZU1qalcyV1JZcThwUDJmNzgtbEZXdnY2R3VSZHhqWllUOVU2RlRRWU1ZOHBzaE9aX3NFVDFiQ0FPNlJTTWI0UkdlZ29WdFU0UVNCdXhfUzFDS1NOR2pURkdld0FwQ282NU5LUkdTSVpwTkFlUDI1MDczQTg?oc=5",
-            "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUVZRUTlVTHU2RUlSeUNfT2NPbGVFR0tjUUZNVGRaWmpXeXA3LTQwdjlKVVB3YjQ0S2t6OXBTaHRENjZkX3locEMxUVR3WXRXM1NUY2htN0FLd1VmUFl5OURrQlBWNWFqOElXYlpDenFpWUljUHBXbG5JckhaVGVIVQ?oc=5",
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5WjgzeHdMT3VpY0puN1NOaHh5aVRVamNOVC1odjdZNHE0a21yS1hxT05SMlVCOGRvU2VCS1psallEYWIwMFhuLUxaTTcxaFVQeGdSOVJoSlZ2NTlYZmlXdjE3bW9keEpCNm8yQlZNaw?oc=5"
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSE5rT0tIUThWTUxnN0YyRHdMT0Y0anVQZTIxWE1PaTFhZEEtV00wUWw4QzdGTnRrYXNablpFb3RobVN1Zk5PVGExZ3NnN3oxckc4Tm5hT3A1UXFUakRzY0dUYzEwZ21DcTZjZEpSMEw2SERBZEhHcWl1YnVTTm83R3V1enJHTXQwM2RibEVNdkpveUludjBxVzZhU2RWc0VMdlJWM2FkS1g0VXQyVkpGamNxYw?oc=5",
+            "https://news.google.com/rss/articles/CBMixgFBVV95cUxNODNPeEpWTVZmSHhIR0JtZE5zaldhX2VISUU2dnVUNExST25MSExrWE1zLTRMX0VqbFFhVmhXdnp6RU9vLTJkVmRBYUQ2ZU05TzVPcE1DNXRoXzJ5VHNSOEE4VzZ1bll4c2ljSmhxNVRIdFBBeUVDb2FKYUUtMGtUV0d5S2lMbUxDTnpqdFNiMjZsT2FtYTV1VW5rVVV4RlpOS1dTT096aXlhYWt3ek81RkszMkpyTFdjR0RpdEpYbWxFaThmVWc?oc=5",
+            "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWjlwXzVhLW4tYm11ZWdEamdWNTc2b0RqMXF1Q0hBakJvYkpNX2ZwOWxFaWQ0RFllTmR4SzhFdkVzYXFCV19NanJkTnJhdlJZeURvQ0l2UENJR3pUNGsxaURFaWk0ejFIT3ZWOW5oOWFtSXM2WDEzZ29VNWI4NkFrdV9aNy0tanFxR19kVl9VdjZSel9XWWVkZFZIbUZ2dmlNMU56dzU3UmxEbGk2VW5EaVFudU5lUQ?oc=5"
           ],
           "rank": 4,
           "previous_rank": null,
@@ -817,17 +860,17 @@
           "weeks_on_chart": null
         },
         {
-          "term": "gaming machines",
+          "term": "anime announced",
           "score": 322.581,
           "mentions": 5,
           "source_count": 1,
           "source_ids": [
-            "geek_gaming"
+            "geek_anime"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTl5b0hLSFh4S3owVWNLcUtsOXRLOFVINUdNVUN1YTRHS1RjMy02M3hsd1JWSUxEWHRENGFDR01ZYkdlYmM4MWUxUUFLWVgwTGNTakhfMm1DWTh2aGxJLWtoaldTQWVHcXEtZVFBaE84ZzF3UDdCVlg1MWVOTWNwcDg3d2otN1I4cC1ON2c5Q2JTbDNwemtnR2pISTAzeWdvd2toOW5teXBNWC0wNGhqWDBjWFZ2RDRHYm90TlJRb0hYLUN6bEHSAc4BQVVfeXFMTzBNVWJQZEsxaWxiQkhyN1VQTXBGU2I0VUV4MDItLVRJdGRSSW04WmUzbXYyOEpNZDIxZHdCRVNsNFc3dmdFRzV5LWZNR3RyZ2dmZGNiRndUNlE2N2cxcUpjWkpTc3VNNEJTaUhHdzRSZzFyblk3SVA1SmVUanVPNDNOM3g3R01pRTVMTWpDdTQ5YzNYYW5ob0Y3ZlM5TjhSS2RRVVNhLW9OUkRpZU1mckdKeEU3U2JtNTVYa1NreEZRc2hEOVZoaWE0QjBWVGc?oc=5",
-            "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdUtmcnFVcVhpb0lEa2lfVGlfLXYtd0pvT1dNVXA4ZEZEYjJuZUl4aUpETDI1SHlLaGhDNVdWRVV1TU5Pa0JRV1piM3N5VUpsWURzVmg5dWs5Z0xDMW5zeUxWQXlVeXMycGRXQlZoQUhXMG9xd0trdmg5d3Vtcmg4SUNEem1ZTkpzbWdvTS1EdzV5R1lzQ24wT193Z05QZEMwQVJXdl9WN2JFMmdBWGVfNGxleF96M0o0N0FPTkNVOHp0eXV6eFBmeVBMNnJKenRJY25MV2pkdkk5V2diMUJzYkNtMktfUlRGbGVrN2xScUtlYWpxWXI1OHFsUVlpdDY3?oc=5",
-            "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbTFoanBneEQ0Ylk0TWI5LTVtMlBxQmhCWThOVmZJeV9neTh2dGFoT1NIWlhPNnpWSmRUQjdTeHZDcV9VTURWN0d3QlNGQXVMTll0QzNWX2R5N0dLTXVBMUxLRXFGNnJiRjNFbWRTdW4tNXlUSlRTTm5lS0c0dTA2TWtpZW0ybTVqQ2c4bHF1WGE1VXF6aDdkckFzaUdqMHhZOXBraW9Zd2ptN2V4cHVEa2Zn?oc=5"
+            "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZVhkM19NYWlDU1NZQUY1WU9US001M2lySjlPWVplQnBYM1V4aVVmdjhqbjNIS2RyQjNtOGl5aUdReXBoaWluNzJQcVRiaXRyOElQZTBYR1FCSU9BOFFmdGpGcFdDaVg4N0Y2Z3BIdFpkbXk4VWdKdXlyQUZzN1NBdmM2N2l3VENnSHZOd0hIYUw?oc=5",
+            "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWVRVTE2OTNYOW9BOHJTT01KdFVaQ0JEUjZ0QjB3UGVNU0czZjk3ckJ0OHUwODByWFhwdDJQQURlektTNGRtemNYeU4zOFhMSGlvY1ZYQ0c4SlBnOFZWbWwxbkgwaHZwanR1LTdwMlVRUXA3TDBRdDVfT3RvX1o1ZThrYzh0WmotT1pJZg?oc=5",
+            "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEVRaDdEVEs0UGV0RUI1NjJWR3NZT19hajlkWV8tRmVMbmJSelFuNDR6bUtyMnhKeEMtaGRVSEhFdHBzU1VzNDJEdGlkM2JYaFFqejdCanVSanpZcExfM1dFSGhuZXRIM1NQdWdURHlBY00tSWpZZzFQcWt3TjhObWRYRVlBQTJYVF9TWUIzQ1E3WFNJMmF2b1oxbGJicmtGN0duQg?oc=5"
           ],
           "rank": 5,
           "previous_rank": null,
@@ -837,15 +880,15 @@
         },
         {
           "term": "anime series",
-          "score": 320.513,
+          "score": 322.581,
           "mentions": 5,
           "source_count": 1,
           "source_ids": [
             "geek_anime"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2Qwb1VWNy01LUluLURzWUI4RU4xQ0JEcHMyLUU2SXdDTmsySDVDRGZ2Qk9sWk9vTGs2UVNrdVdNZW9jX3FOUnB2dlZDN2Q2VFBYOFlGVnRHNEN5cDZQZHNwZ3FjcXM3OFpZV0JXTkpiRlJ0U0p5dW91NjlrSU5Rb1Jmdw?oc=5",
-            "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OdFJXOUFiOWhHRDN2R0hjRnlTZ3dzOXJwS2g0R3JfODdOSi1mTEd4c21Td2xrY0JzRHFpaGF0VUlJbHdxY1ZjUnlkaWplOFlicV8yWjlPbUpNZ0pXSGJ4Y1ZDRXVmaHJFUVZaX3hqMnVSSnhTQi13?oc=5",
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qYW5ZWUVYeW16SVIxYUU5eWRmMkUzdzBWU3J4cXI3VWFUSEEyaEh6Wjd6eDQtc1cwTnRHS0NkZU4zQ3Y1bFNpQ0VfOFZpVjNlZmRUOFh1WVNJcHhPYTlncWlZMmFhRXZmSHVJ?oc=5",
+            "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oVWJubG9IcVFHdmNQVko0ek1BUFo0enIxeVdjU0U5MjJMbHZEYko1M29OVUhjSksyamliVXpkZjQ5RVlwYVhxeHlGZEF6Z1dCcVA2QlNhS25FLW0zOFV6Zm1BbTYyZU15bTlFdVE4LVdKZU1sVDJpTVVPd0oyZw?oc=5",
             "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oMEpBUXFqZTJEVExiMGVVTnV3djdFcUJ0ZVBzU1dFWjFEUEdhVHpScWVtYS0zMkdzVFNjUDFNMXpOaURVUWoxUUVHU3lHQnJfSGFrWDdKUU56QzNad3RNeDNEYV8zTEpTelhGUC05eFUwNk5JVHdlVGt3?oc=5"
           ],
           "rank": 6,
@@ -855,17 +898,17 @@
           "weeks_on_chart": null
         },
         {
-          "term": "buffalo grove",
-          "score": 258.065,
-          "mentions": 4,
+          "term": "anime shares",
+          "score": 322.581,
+          "mentions": 5,
           "source_count": 1,
           "source_ids": [
-            "geek_gaming"
+            "geek_anime"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdUtmcnFVcVhpb0lEa2lfVGlfLXYtd0pvT1dNVXA4ZEZEYjJuZUl4aUpETDI1SHlLaGhDNVdWRVV1TU5Pa0JRV1piM3N5VUpsWURzVmg5dWs5Z0xDMW5zeUxWQXlVeXMycGRXQlZoQUhXMG9xd0trdmg5d3Vtcmg4SUNEem1ZTkpzbWdvTS1EdzV5R1lzQ24wT193Z05QZEMwQVJXdl9WN2JFMmdBWGVfNGxleF96M0o0N0FPTkNVOHp0eXV6eFBmeVBMNnJKenRJY25MV2pkdkk5V2diMUJzYkNtMktfUlRGbGVrN2xScUtlYWpxWXI1OHFsUVlpdDY3?oc=5",
-            "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbTFoanBneEQ0Ylk0TWI5LTVtMlBxQmhCWThOVmZJeV9neTh2dGFoT1NIWlhPNnpWSmRUQjdTeHZDcV9VTURWN0d3QlNGQXVMTll0QzNWX2R5N0dLTXVBMUxLRXFGNnJiRjNFbWRTdW4tNXlUSlRTTm5lS0c0dTA2TWtpZW0ybTVqQ2c4bHF1WGE1VXF6aDdkckFzaUdqMHhZOXBraW9Zd2ptN2V4cHVEa2Zn?oc=5",
-            "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY1BKRUl6Y2R4MzMwZmNVZURlTl9DMEloVm4tODNwX2gxS1MyVVkxNlliRWh2Nks2NnhzalRkS3lCWExMLVJqS2xWOHJNNXhFY3NFVTktZGtxbXdZVWdRSlpoV1ltUUR5TTY1SEZ4VmFIVFgwNHFBOHlBaFlxODJpWTJaU3d4V1FFQWg1b05rSXU0LVhOTWJoTzlBZ203U3V1UHc?oc=5"
+            "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcmhkcERhaHVwbHpybmRfSktneXluUjdnem5MZVJiQ3U1LW9JUFYzNkJuODk1VTE5NUY0NEhRZ0Fqb1hlSEw4WXVpV3ZMNlMydlB6QVRuOWpaajRaYlR5SWY2U2hfdDU1eEZUZE1SQXh4RHZScWNtYkZxRlhILTc1RlBDY21hLXZkUDZWZmJmNFhFOXZ2RWZ1ZV9ERWxwMktPVlRydll4Wk4tVWJVdDk4bWJoSkJ2T2l3LWp6Y2lR?oc=5",
+            "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUjVCRTUtaldEZlFVUTBFUW1RbjA2TVRwTlYwVnExSFVwOTF0Y1JXcnhhclRUbm12WktGMWNXYmQyU3RhU2lxaXVNR05sOUJNbzU5MlI5cHItZDVudk11RURqRENvVlgtUmFCWmNPMU9YSGowMGJNbGNXRkpjRmI4eDI4d3VIb21iTlp1N3V2Y0lKM3NCZE5EWE5rajUtM3Z6WnhwbUdfSk5waVRvZ293V3RaSQ?oc=5",
+            "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmhmYTdUUV9oM3dlMUlmYkhKTGdpOHVoOXNtVWw0WTl0MC1semFLWE1nNmFLRncyaGRZb19lT0FTeUpJM3RsdlZOaVUxQ1pzZEVFT1pVRmp2UEt1cDQ2TDEwWUJtSF83NjdCaHl4UkVlbTBPY2lmeDhGaGNHU1NHN2dpZ1M0U3BVemdNSS1FSktPUmM3ZnNUNXlIWW9fNkc2S0k3R1ZiR29uUQ?oc=5"
           ],
           "rank": 7,
           "previous_rank": null,
@@ -874,17 +917,17 @@
           "weeks_on_chart": null
         },
         {
-          "term": "gaming laptop",
-          "score": 258.065,
-          "mentions": 4,
+          "term": "best video",
+          "score": 316.456,
+          "mentions": 5,
           "source_count": 1,
           "source_ids": [
             "geek_gaming"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLVFqdGhYVXRjbVo1RzMzcFdmeEdlbl9fbFV4S1hYaW1Vc1ZoaVJVWGxOejAtVV9Ga2NaZWM4QmlJNmxSVG54d3ZoNGt1V3hoX3o0VFZGc3RsTDBfcmp4QVY3UktYN3pya1hPX3g1bmxINHUyalY5QUZqSF84eUxmejhxUndHOXp2ZFFNZkczMXB6Q1Jyb1EzZUUxVmRqMVFhREpPQlp3aDhEQjktbmdIaGQ3NV8?oc=5",
-            "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUhiemgtVTZCenNmenF6QkpJdXZfVDJhdVd3X0oySVlZTHZDbk1fQkZiMUJHbVlYS3lUcUFFTnQtUXEzZlhza05QMkdYVTYtQ1huQk81WHYxczMxVlN3SXUwcVpxYXltSDNtRVFYZURJalNOS2hwcDN6ZjVOWkRoTFdJMkdaNGpBaDdYV2E5ZHR4QVlEWG5kWk50ZlkyLTlreXNHdGFSR0FjME5pOXpjdDNPaGw0NTA3OFpYNjNNbkNBLUJjVXdNcTBWTXo?oc=5",
-            "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGNLY1ByeXZISFFVRGZaZm5UTF9oT2k1dHpHcElPUFJ3cjhIcGl5SmJtWFJDMTVRS05TZ3lqQUk1eERXWl9rWkhxWHRzdGRvQ2hOZHBfUWxJQVZ3LWo4MmNReUVTSHhXalNtRjFvRmZjS3k0Zlp6aTZLOFptQ1FscmpLcXrSAYoBQVVfeXFMTWZTaGFCNTFjcDBWWEw5bTlld1BDMEVtUURTcDRsOWVXc1ROamZWanZkRTJFZzA1dmtJLUZfcFpmdDlyZ2lHZ3U3YTN4aU9oaEo5THh5RmQ5RjZuLWsyUDNtSHRXT3V4OE9SZ2NpY3ZQNDZYTlhOZkUwTGd4ZDJHMHFYVUZuSmgySEVn?oc=5"
+            "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlUFdmSlNRN3JvTzNEOHlqZ3pvdUt2d2tWUkp4c1hZRXotVjBiVXJNbFM0Z1Q4UVREczlZM18xM2RjZHZNdVJRS1l5VTVpMDdMUFFkNzJSbTZYWGlrLVVMeTc1VURwUzlwOUxqaXVpakhneklFWWRPTktESQ?oc=5",
+            "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjh5ZGs4MFdBc1dVQlo0WnliMDh1WXJreVRFclp5VzJac00ya09Ec1dKT2RJMk5mVXUwcjk2WmdiQlEwWE5jVFY0UF9aLWFRaTdaYjBfZWMzdWlLZVJDeHRwd1lPWEtWSFpRVWItREJtbG1EbDZuZ0pJYmZnU3ZySVV3Vk8xLUJlT0tUZlJYX1RNM0Zx?oc=5",
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VU3VTX2dQYTcwWi1qOVZfbU1zTjZSOFE0SnRzVlRNUjk3b2ZsMDFsX2lTczh3MTRsa3Bad3I4eHdGOU9CM0NLVjNKOGVYZTNid2g0UjlmenpjTkF4MUwxbjkxanVGWHdZakY0OHh4SjdNWUVZakZZU3JuSEZTWjg?oc=5"
           ],
           "rank": 8,
           "previous_rank": null,
@@ -893,17 +936,17 @@
           "weeks_on_chart": null
         },
         {
-          "term": "smash gaming",
-          "score": 258.065,
-          "mentions": 4,
+          "term": "best video games",
+          "score": 316.456,
+          "mentions": 5,
           "source_count": 1,
           "source_ids": [
             "geek_gaming"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTl5b0hLSFh4S3owVWNLcUtsOXRLOFVINUdNVUN1YTRHS1RjMy02M3hsd1JWSUxEWHRENGFDR01ZYkdlYmM4MWUxUUFLWVgwTGNTakhfMm1DWTh2aGxJLWtoaldTQWVHcXEtZVFBaE84ZzF3UDdCVlg1MWVOTWNwcDg3d2otN1I4cC1ON2c5Q2JTbDNwemtnR2pISTAzeWdvd2toOW5teXBNWC0wNGhqWDBjWFZ2RDRHYm90TlJRb0hYLUN6bEHSAc4BQVVfeXFMTzBNVWJQZEsxaWxiQkhyN1VQTXBGU2I0VUV4MDItLVRJdGRSSW04WmUzbXYyOEpNZDIxZHdCRVNsNFc3dmdFRzV5LWZNR3RyZ2dmZGNiRndUNlE2N2cxcUpjWkpTc3VNNEJTaUhHdzRSZzFyblk3SVA1SmVUanVPNDNOM3g3R01pRTVMTWpDdTQ5YzNYYW5ob0Y3ZlM5TjhSS2RRVVNhLW9OUkRpZU1mckdKeEU3U2JtNTVYa1NreEZRc2hEOVZoaWE0QjBWVGc?oc=5",
-            "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdUtmcnFVcVhpb0lEa2lfVGlfLXYtd0pvT1dNVXA4ZEZEYjJuZUl4aUpETDI1SHlLaGhDNVdWRVV1TU5Pa0JRV1piM3N5VUpsWURzVmg5dWs5Z0xDMW5zeUxWQXlVeXMycGRXQlZoQUhXMG9xd0trdmg5d3Vtcmg4SUNEem1ZTkpzbWdvTS1EdzV5R1lzQ24wT193Z05QZEMwQVJXdl9WN2JFMmdBWGVfNGxleF96M0o0N0FPTkNVOHp0eXV6eFBmeVBMNnJKenRJY25MV2pkdkk5V2diMUJzYkNtMktfUlRGbGVrN2xScUtlYWpxWXI1OHFsUVlpdDY3?oc=5",
-            "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbTFoanBneEQ0Ylk0TWI5LTVtMlBxQmhCWThOVmZJeV9neTh2dGFoT1NIWlhPNnpWSmRUQjdTeHZDcV9VTURWN0d3QlNGQXVMTll0QzNWX2R5N0dLTXVBMUxLRXFGNnJiRjNFbWRTdW4tNXlUSlRTTm5lS0c0dTA2TWtpZW0ybTVqQ2c4bHF1WGE1VXF6aDdkckFzaUdqMHhZOXBraW9Zd2ptN2V4cHVEa2Zn?oc=5"
+            "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlUFdmSlNRN3JvTzNEOHlqZ3pvdUt2d2tWUkp4c1hZRXotVjBiVXJNbFM0Z1Q4UVREczlZM18xM2RjZHZNdVJRS1l5VTVpMDdMUFFkNzJSbTZYWGlrLVVMeTc1VURwUzlwOUxqaXVpakhneklFWWRPTktESQ?oc=5",
+            "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjh5ZGs4MFdBc1dVQlo0WnliMDh1WXJreVRFclp5VzJac00ya09Ec1dKT2RJMk5mVXUwcjk2WmdiQlEwWE5jVFY0UF9aLWFRaTdaYjBfZWMzdWlLZVJDeHRwd1lPWEtWSFpRVWItREJtbG1EbDZuZ0pJYmZnU3ZySVV3Vk8xLUJlT0tUZlJYX1RNM0Zx?oc=5",
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VU3VTX2dQYTcwWi1qOVZfbU1zTjZSOFE0SnRzVlRNUjk3b2ZsMDFsX2lTczh3MTRsa3Bad3I4eHdGOU9CM0NLVjNKOGVYZTNid2g0UjlmenpjTkF4MUwxbjkxanVGWHdZakY0OHh4SjdNWUVZakZZU3JuSEZTWjg?oc=5"
           ],
           "rank": 9,
           "previous_rank": null,
@@ -912,17 +955,17 @@
           "weeks_on_chart": null
         },
         {
-          "term": "smash gaming machines",
-          "score": 258.065,
-          "mentions": 4,
+          "term": "rtx gaming",
+          "score": 316.456,
+          "mentions": 5,
           "source_count": 1,
           "source_ids": [
             "geek_gaming"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTl5b0hLSFh4S3owVWNLcUtsOXRLOFVINUdNVUN1YTRHS1RjMy02M3hsd1JWSUxEWHRENGFDR01ZYkdlYmM4MWUxUUFLWVgwTGNTakhfMm1DWTh2aGxJLWtoaldTQWVHcXEtZVFBaE84ZzF3UDdCVlg1MWVOTWNwcDg3d2otN1I4cC1ON2c5Q2JTbDNwemtnR2pISTAzeWdvd2toOW5teXBNWC0wNGhqWDBjWFZ2RDRHYm90TlJRb0hYLUN6bEHSAc4BQVVfeXFMTzBNVWJQZEsxaWxiQkhyN1VQTXBGU2I0VUV4MDItLVRJdGRSSW04WmUzbXYyOEpNZDIxZHdCRVNsNFc3dmdFRzV5LWZNR3RyZ2dmZGNiRndUNlE2N2cxcUpjWkpTc3VNNEJTaUhHdzRSZzFyblk3SVA1SmVUanVPNDNOM3g3R01pRTVMTWpDdTQ5YzNYYW5ob0Y3ZlM5TjhSS2RRVVNhLW9OUkRpZU1mckdKeEU3U2JtNTVYa1NreEZRc2hEOVZoaWE0QjBWVGc?oc=5",
-            "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdUtmcnFVcVhpb0lEa2lfVGlfLXYtd0pvT1dNVXA4ZEZEYjJuZUl4aUpETDI1SHlLaGhDNVdWRVV1TU5Pa0JRV1piM3N5VUpsWURzVmg5dWs5Z0xDMW5zeUxWQXlVeXMycGRXQlZoQUhXMG9xd0trdmg5d3Vtcmg4SUNEem1ZTkpzbWdvTS1EdzV5R1lzQ24wT193Z05QZEMwQVJXdl9WN2JFMmdBWGVfNGxleF96M0o0N0FPTkNVOHp0eXV6eFBmeVBMNnJKenRJY25MV2pkdkk5V2diMUJzYkNtMktfUlRGbGVrN2xScUtlYWpxWXI1OHFsUVlpdDY3?oc=5",
-            "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbTFoanBneEQ0Ylk0TWI5LTVtMlBxQmhCWThOVmZJeV9neTh2dGFoT1NIWlhPNnpWSmRUQjdTeHZDcV9VTURWN0d3QlNGQXVMTll0QzNWX2R5N0dLTXVBMUxLRXFGNnJiRjNFbWRTdW4tNXlUSlRTTm5lS0c0dTA2TWtpZW0ybTVqQ2c4bHF1WGE1VXF6aDdkckFzaUdqMHhZOXBraW9Zd2ptN2V4cHVEa2Zn?oc=5"
+            "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSzdqNlItamFXbV9rM2ZDUFV5UkJabWQzYXZuUjN4c3BHSkhsc0g5dS16MWZmUlc2Zk5EUnl0LVFveDlZSk40NkFaZ1JOUmJPR2pBcUhqVXdOeXg5T1BkeV9aNjczdHMyN01oUHJMMzlLT1lhbDFjc1N2VDBZWWNMNkJFZzRJRUxKS3BOSllEMTQ4UlMwX0VpQjNxMmVzLWR1a0lhRDZNV2xaTEpOUkUweWVDdVJLM2d5YlNDMi01eWRXMWU4NEZvNEVneGVjMDE3clpGX0VXQ0I1WXBGcDNzVDEwWW9lQ0Zvc2JCckFad3o3MXc?oc=5",
+            "https://news.google.com/rss/articles/CBMigwJBVV95cUxPamtudThNU3pFTFFZVG5lZXJZWmRaM1BkS2pQSUlsV19kMWVVZzBYM2pKaGFuUENCWi1mdmZZT2pBRHJZamk4SVU3eEVzUDVQbVdObHczazRnc285NXZsOGt3NERNc3BjNHVad1c1aFJTNFRJMlpyNUh0VjZKeVBnZkJKVWR5SThTUWNEVmo2OHZOeElINDNLVll4QzZVbncwa0ljbEVjREhFZXhBazVLbWJWYW15ekRFTEx4ems3VkZkeklGUW9hNDh2MEpmT2JuNDF5TVU0Vk1kYmFnSDJSUTVVcHFEZ2k1dml2MnFmMnNDUTZNclhLUEVraTNaT1NZdi1V?oc=5",
+            "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUF9ybGxXWE5pa2MwNG5wYnRpYzVOVV9uN3kzbnpVRjZKOHBUMTVKQUZBTlhGXzNieWFJWTJ2U3FWVWpCQUxIVTFkQXdEN2JPN19oaEptOEVybGVNa29jMFFKNXR4VlAwd1FuSU5TbTNaeFB5aFNzX2Z1c1dETFo0UHlsQTBZNVFZVjU5WHc0dVczWXJKTW1rSHFtZnE5VTlnbjltYkN3?oc=5"
           ],
           "rank": 10,
           "previous_rank": null,
@@ -931,17 +974,17 @@
           "weeks_on_chart": null
         },
         {
-          "term": "all time",
-          "score": 256.41,
-          "mentions": 4,
+          "term": "switch game",
+          "score": 316.456,
+          "mentions": 5,
           "source_count": 1,
           "source_ids": [
-            "geek_anime"
+            "geek_gaming"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGdkJEc3U1TmhjQ21IWDZCREJaTzJUNlJTU1NCOXVzUVJhZzhBXzFiNURVa2RLUm83VFJQWEF6YVpxSzZaMWNSbVp3MXkxM18wWkhpeEFKWjFfdUpaREdIUGpzWDY0TEVKX2NISnZkbFNFOVh3SEE2dnN4Yw?oc=5",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JVVpRWHA1LVVWZVpXc1dmZTVLakl0cUhJOWYyMEwzZUJHSW1GNVcwamlQa3E2a0FhVnhpUjF3UTZHTXFkaDVuZkNyYXZLLUpBMGNhYWE4ekxlZll5eEVub2Zfd1Q3Rk5NMmlj?oc=5",
-            "https://news.google.com/rss/articles/CBMickFVX3lxTE56elZSWXc2ajI1WG1lV2EwOVpWTHFvNnUycy1yS0pGdk1BREN6TUhLdDA3QktWUnRPenpIN1FTdnZyS1N4cmxZU0k1RzRzM0NIM1Q4NGh6WS1XVnB3QkVPUy14X3phUU53WmdHbmMzOXYzQQ?oc=5"
+            "https://news.google.com/rss/articles/CBMic0FVX3lxTE43cDB1b2hRRzNZTkdBQmd3RXJSZmtCVlR0V0U0aTAxdEdJUmVUTTUzcjVYNVZ2cnVDRUNEa0FTb0ZHcFlXa2MwUjRfV2pPTWN4VlJTbWFOOXJROXY3SXcyUFRfUW9GRmdJU1NvYzQtTERGU2M?oc=5",
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHVmNXQ4QkdvLV9YcXo1ZFZGOVByNW5pQ3NrNmYxd05wRTRmMVpUNHRyb3Bab1NKMHVtelVPTVlFcTlKRU00eHVkT29yTjQ3VzlwRUpSTlFjQkFMOUdSd1BtUWgzMFctMzBHaWozRHJ6STJJU1NvTG4yMmF0QUphOXM1OA?oc=5",
+            "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnY3YmdLNnRyTGZzTUVFUHZiQjhrSE1Vbk5RVGR3UEUwUFBfS0V0VTZWaTN3b1o3NV9XSHNSVWhfU2Jsdm5jZU52VHNFeWZEUmQxeXpzcGhNb1Fwa1h4TkExWWhYVVFQcTFmb1Rqd1FpbTVRbTU4bGpmNFhIdVpRV3NZQTQwaHZ0UFhv?oc=5"
           ],
           "rank": 11,
           "previous_rank": null,
@@ -950,17 +993,17 @@
           "weeks_on_chart": null
         },
         {
-          "term": "anime announced",
-          "score": 256.41,
+          "term": "all time",
+          "score": 258.065,
           "mentions": 4,
           "source_count": 1,
           "source_ids": [
             "geek_anime"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWVRVTE2OTNYOW9BOHJTT01KdFVaQ0JEUjZ0QjB3UGVNU0czZjk3ckJ0OHUwODByWFhwdDJQQURlektTNGRtemNYeU4zOFhMSGlvY1ZYQ0c4SlBnOFZWbWwxbkgwaHZwanR1LTdwMlVRUXA3TDBRdDVfT3RvX1o1ZThrYzh0WmotT1pJZg?oc=5",
-            "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEVRaDdEVEs0UGV0RUI1NjJWR3NZT19hajlkWV8tRmVMbmJSelFuNDR6bUtyMnhKeEMtaGRVSEhFdHBzU1VzNDJEdGlkM2JYaFFqejdCanVSanpZcExfM1dFSGhuZXRIM1NQdWdURHlBY00tSWpZZzFQcWt3TjhObWRYRVlBQTJYVF9TWUIzQ1E3WFNJMmF2b1oxbGJicmtGN0duQg?oc=5",
-            "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemg3TUs2elI3RUlzNWtfOTFkRG9RRTJvNm5UbzVCcmZOc25SelVvaFA3blJuY1hzblNvZWpjMkNzU1pPc0VqWVRnc001alFGMGRzYnUwa3ZHajJad21Gdkl0eDZfdW1Pc2VsRk55VWExaktQcmd2TDhiazAxR0J4SzFYZU1XcEx3cjNuMU04TjJGYTNQM19DcTdmXzBDNHFFZXc?oc=5"
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0cHBjTDQyQ21JcWFRaHRiTEFVX0JyTmgyMXluMHcycFd2cjVtbllhMlNJendnVWhlMGZXYUxPbzhoWk8tZ0theGhKcHl0dnhyR0VrUUZfUFFnWUdlb0xhandtLVh4dTdTc2c?oc=5",
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE55Snl2UTRCYjhFaFZZcmhvUXZwZl9DdklId0VIc3lVdy1NeTdncWFva0QyZnVld0o5MGF1RU5PdzRmYjJFUG5aUk1ubmg3RlFMSTVQOWNoRC1id0prT1dIbkxUb2U2SFgxeHoyLTNnR21nZw?oc=5",
+            "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGdkJEc3U1TmhjQ21IWDZCREJaTzJUNlJTU1NCOXVzUVJhZzhBXzFiNURVa2RLUm83VFJQWEF6YVpxSzZaMWNSbVp3MXkxM18wWkhpeEFKWjFfdUpaREdIUGpzWDY0TEVKX2NISnZkbFNFOVh3SEE2dnN4Yw?oc=5"
           ],
           "rank": 12,
           "previous_rank": null,
@@ -969,17 +1012,17 @@
           "weeks_on_chart": null
         },
         {
-          "term": "anime gets",
-          "score": 256.41,
+          "term": "anime reveals",
+          "score": 258.065,
           "mentions": 4,
           "source_count": 1,
           "source_ids": [
             "geek_anime"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMEs4VmN5c3pqOWRSMk9Eekw2cmxCdjZhdWMzaU5PUjFEeHRCUkZkR0JiemhCMHRjX0Z6cFFMdzlHY1Q1cmhQem9MRnBYUTNKVVhVUnpVWUoyOVE0Zk9BYWlrRzVuckROQkNPcFE1VzRhWm9MSHBlTEhKR0hHdkRONFdmT1diSmlsLTZSZ3ljZURGT245ZzNCczNLRmxTY1l2aHZoZHdXUndvakVTdDN2SFpURUpOZw?oc=5",
-            "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTRKNGFOcm8tVFBtakMzMGx0UmdxcnFjd2FVMll5WU1tU1FZWDNxbWJrSGlYYWpaY2M4UmFWNGJ2bFVpU2ZndE8xams3QmFYcG1HdEx6cGk5TjFhWXdvblBKZURVT3FOQUx3MzQtMnljNVM0cmpCSzBhUDUwbzBVNTdEekEtVzYwbXhONzgzOXQ3bk1PQlVhTw?oc=5",
-            "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdXljb3BtUHI4MVMzYVVBVDNYaS1sMGlYazU5d2I2T2pDZ3RPVGs1MXhjMkJveUpZaW42VzJCZTVuQUFsSDFPLTg5UkNHZldfWE9Bb1hxdzlJZm43VUJicGJJZFRKUlBLb1lLNVBkcnBmRS1GdG1OeFdkaXppZm8tT1R5Vy1XZjVkMjZ4OGpXZHM2RnV4U3RocHI0NkJkUFhYNDBjMw?oc=5"
+            "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS2xhUDFiNU04ZkZ4VDRnVnZhQ2ZnN08zaGZrTF9kUVh3UWxVWHhBLXA5YzBOdjJRMWR0cnJTYlctc2FuaUUzem96eW1EOGgxVG9jY0p3Sm5wNHJVREJpRUt5Y3dVekNkUUk2SWFDbXJuTWZmZjFGWEtOcHpMQXAxRGJLdWRYY2I5bkxwYTA1UVlVeThVdnRTZHFHNDhQRlVsSldCUw?oc=5",
+            "https://news.google.com/rss/articles/CBMivAFBVV95cUxQREhhUHpGd3FCSUpCb05BSlQzLWNnOXBTOFVyd1luNXBBV0poNElUb1VXMzBBSUtvd3dYMjBaZURYbWw0QmxYOGZIajdNLW1uTU44VmRweWVQLUVHYkpqQWJid0xzcHRweHdRck9helgwQk11c1c2bHZhOE5FTXJRNDFpZVg5Q0pXVmNGbWRFQms4S21tYld2enhZRFNHLWxQMWRqS2VleDhweVA3ajVhM0lSV3NKSUtCaVJMSQ?oc=5",
+            "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOS0yVEhvSnVjb3RROVlFd083MkZ1YmVmWU45NWFlUVFzU3dRbFZfN3VaY2wxYllEZ1hMQlRLNGxOa0JqWE91bTJvdm5xUS1teV81V2RKMmN4YXZxUDJkdU54enZsLXlkQ1FPSjdteEZvMS13Y09faGxWSzkxV0lfVHkxZ0NKWGM0aHRrVHVwVTVDTUU3SHVUS1EweUF5WFpYc3cyUDBfQQ?oc=5"
           ],
           "rank": 13,
           "previous_rank": null,
@@ -988,8 +1031,27 @@
           "weeks_on_chart": null
         },
         {
+          "term": "music video",
+          "score": 258.065,
+          "mentions": 4,
+          "source_count": 1,
+          "source_ids": [
+            "geek_anime"
+          ],
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZzcwSU5DdlhvcWYzd2t4ZUlib2xhUEFna3BQaEU5VGRSMURPYmQtSldrM05ta3VmcWJwSTBLVERkY1psU251LU1vcTJQcHdVb0NoQ1JvZW1wN1ZublNKQ05OVDRsMWhCRm4xcEF5bTNQTjRONXVYSDVyejZkQ2h5cFRCa3dJZnllVHJLVzVLM3d3YVVrRjVybC1nNW05Yk4zWjBSZFU5SDRaOWdPOEZQSWl3bnMxcnk4S0I5VjU1NEtBd25qa2w2T3hGb1M3UDVWNzNN?oc=5",
+            "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbUJXN2FSOVR6bkpVNG0xYmZpQXNkS3NkZlJob3gwZkVEV1BMdng1RjRZYlhieVBFTHNsYTlfWncxTjVxTUFOcEs0RTltWVMzeHhDLWRVaUtWSTdiNTdjazRNckpCTE9aWWdETmNOMnRFVk5GMmdFN2xTNkFJaHlpZV94eld0N3VhdV8wLUJSOUVLVGtuU29ZaW56UXZYbE52dnpOR2N2U09ZZHBHTXc?oc=5",
+            "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNlZQaDhHR3JUX3R2OFZqNGhod2hIVFltcDF3TGgxQWVZWFBjSXF1NVVjdW9WZG9YU0tYUTVwTjlxSFRTd2p3MjhWUm9POWVTZ0NBYWtrRGJsU0NJZVdsTWNwMkxuZGpCZDlxazA5cGN4TUNpYmN6SjgyZWZaRFc0YklITzlrMXlQNlBXNnNmc01GUEptN1FOelpqbVoycjdNbU93ZDVydDgwbkd5RFZabG5zQWtybmRxMmVQZVZ6VnNiSTRCU3hrSA?oc=5"
+          ],
+          "rank": 14,
+          "previous_rank": null,
+          "movement": null,
+          "movement_status": "UNAVAILABLE",
+          "weeks_on_chart": null
+        },
+        {
           "term": "season anime announced",
-          "score": 256.41,
+          "score": 258.065,
           "mentions": 4,
           "source_count": 1,
           "source_ids": [
@@ -1000,25 +1062,6 @@
             "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEVRaDdEVEs0UGV0RUI1NjJWR3NZT19hajlkWV8tRmVMbmJSelFuNDR6bUtyMnhKeEMtaGRVSEhFdHBzU1VzNDJEdGlkM2JYaFFqejdCanVSanpZcExfM1dFSGhuZXRIM1NQdWdURHlBY00tSWpZZzFQcWt3TjhObWRYRVlBQTJYVF9TWUIzQ1E3WFNJMmF2b1oxbGJicmtGN0duQg?oc=5",
             "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemg3TUs2elI3RUlzNWtfOTFkRG9RRTJvNm5UbzVCcmZOc25SelVvaFA3blJuY1hzblNvZWpjMkNzU1pPc0VqWVRnc001alFGMGRzYnUwa3ZHajJad21Gdkl0eDZfdW1Pc2VsRk55VWExaktQcmd2TDhiazAxR0J4SzFYZU1XcEx3cjNuMU04TjJGYTNQM19DcTdmXzBDNHFFZXc?oc=5"
           ],
-          "rank": 14,
-          "previous_rank": null,
-          "movement": null,
-          "movement_status": "UNAVAILABLE",
-          "weeks_on_chart": null
-        },
-        {
-          "term": "nintendo eshop",
-          "score": 193.548,
-          "mentions": 3,
-          "source_count": 1,
-          "source_ids": [
-            "geek_gaming"
-          ],
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fRkJ3VXkwVm1walNDaUFsRXBLRkdBUm5YM29tbVRGYV84V0d4bklJUDBXbzNka3dqdjNWTDlrN1I3RGR5SlFlRUt4aG1XeU9hT1lpN1dJRWllaFAweXc0S1liOFh3bHgyNHR1cXJmenA?oc=5",
-            "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qQnBlUlB6dGVybWY4Ri1HRDktZVlac3RSOEJGREQwODk3NXRRWlJRTDN0YWM3TlZNUW52dFkzT1VNN3R4c0RpeDBGMlJORXp1bnlPOEh6dEg5OVc3OVRqZHFEckhvTExLdnJ0Q0hNRVo?oc=5",
-            "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ldkNuNzlOWTVrTkx4c2U3NnFsejZPMkxoNWxzQWxabERiclVXcE1rWVBYT0ZuVXB0Rl9kOERnX3gxdnVKc0w4NkNienhHMnd4MHZKY0N0ZzhGXzFNYkh5VmR0Xy0xV2NqOC1YSGU2c2c?oc=5"
-          ],
           "rank": 15,
           "previous_rank": null,
           "movement": null,
@@ -1026,17 +1069,17 @@
           "weeks_on_chart": null
         },
         {
-          "term": "nintendo switch games",
-          "score": 193.548,
-          "mentions": 3,
+          "term": "nintendo switch game",
+          "score": 253.165,
+          "mentions": 4,
           "source_count": 1,
           "source_ids": [
             "geek_gaming"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LWXZQWEpoRWI4dUVsSXNRUFpVVFNYMndmTmxIc3NKZk04TW5nSVN5akNXV1RhTWxYaURzMGdZVHdmVlBNMHF2RkZXUExPdjBxeU1tRkoyWk94Vnl1ZmJaTTZyRmNta09DYV9RcFhPemsyMkpUZ1YwbXJ3?oc=5",
-            "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzZVhFQXdlSTZQUWNxeW9WX3NNN0FGYmZUV0szVXQwZVlNVnUzOFFxOWxWU2lsTHFjSkowOFhMLU1SLTY2YWZpa1BGcEpYSjFUWHJyTUsxZkRBRWxHLXgzcklKMzNZdEdmX19IZ1FZN3FtYk84eVVRVw?oc=5",
-            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yTVl0cExtNGtVamxpQkhtNkVrRDdqdUJPcDdsVWo5dVFmdXRrZWc0d1JzbzBJQkxqUTRLdmZuX2J1NVpoTXdmZ0huYUNodXBrdXNCYS1fQ0FsemtfRjU1QXY1R2hSbjB1?oc=5"
+            "https://news.google.com/rss/articles/CBMic0FVX3lxTE43cDB1b2hRRzNZTkdBQmd3RXJSZmtCVlR0V0U0aTAxdEdJUmVUTTUzcjVYNVZ2cnVDRUNEa0FTb0ZHcFlXa2MwUjRfV2pPTWN4VlJTbWFOOXJROXY3SXcyUFRfUW9GRmdJU1NvYzQtTERGU2M?oc=5",
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHVmNXQ4QkdvLV9YcXo1ZFZGOVByNW5pQ3NrNmYxd05wRTRmMVpUNHRyb3Bab1NKMHVtelVPTVlFcTlKRU00eHVkT29yTjQ3VzlwRUpSTlFjQkFMOUdSd1BtUWgzMFctMzBHaWozRHJ6STJJU1NvTG4yMmF0QUphOXM1OA?oc=5",
+            "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnY3YmdLNnRyTGZzTUVFUHZiQjhrSE1Vbk5RVGR3UEUwUFBfS0V0VTZWaTN3b1o3NV9XSHNSVWhfU2Jsdm5jZU52VHNFeWZEUmQxeXpzcGhNb1Fwa1h4TkExWWhYVVFQcTFmb1Rqd1FpbTVRbTU4bGpmNFhIdVpRV3NZQTQwaHZ0UFhv?oc=5"
           ],
           "rank": 16,
           "previous_rank": null,
@@ -1045,17 +1088,17 @@
           "weeks_on_chart": null
         },
         {
-          "term": "ryzen gaming",
+          "term": "all time ranked",
           "score": 193.548,
           "mentions": 3,
           "source_count": 1,
           "source_ids": [
-            "geek_gaming"
+            "geek_anime"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYTF0R1dHdE9RZXJQYVJMWWNodXZ6R09jRUtUc1I4WEppMi16TVdvQ2c0X0FCd1VTUHhrTmlmMmRQRWhCd1R5WGhXMFluTHFnRXpwbXpjeXFFMnVHVi1UN2ttbnF2aDBDLXduOFRMaENFRmlKWmVJOWRJYVFfSWtxeGNMMThsSW5Mc3J3VlZCQ2w5dXV3LV9qX1c2QjlpUE9jY2ZQREtHUkZqV3g4a3ZVMnI3VjI?oc=5",
-            "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLVFqdGhYVXRjbVo1RzMzcFdmeEdlbl9fbFV4S1hYaW1Vc1ZoaVJVWGxOejAtVV9Ga2NaZWM4QmlJNmxSVG54d3ZoNGt1V3hoX3o0VFZGc3RsTDBfcmp4QVY3UktYN3pya1hPX3g1bmxINHUyalY5QUZqSF84eUxmejhxUndHOXp2ZFFNZkczMXB6Q1Jyb1EzZUUxVmRqMVFhREpPQlp3aDhEQjktbmdIaGQ3NV8?oc=5",
-            "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUFZGdjFWdkwyZjJfQktxVlJNV05TVXZRN1hyd2l6c0xqSWRpbENBdjJsS3VJaVlwdnFYemFDR2ZxR0NhbUVqczM3empwQmxWcVNqQkRqeldBN1lNdGx3M2ZGNlBieWJ5dGRhcklkdjJtMGFQQnlqVllCcHU2bWt0RFdSNUFxWG9VU003UUN3MnJlTm9TcjRpajVZczlRWkwtRlZfb1pFbDEtMTczTkE?oc=5"
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0cHBjTDQyQ21JcWFRaHRiTEFVX0JyTmgyMXluMHcycFd2cjVtbllhMlNJendnVWhlMGZXYUxPbzhoWk8tZ0theGhKcHl0dnhyR0VrUUZfUFFnWUdlb0xhandtLVh4dTdTc2c?oc=5",
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE55Snl2UTRCYjhFaFZZcmhvUXZwZl9DdklId0VIc3lVdy1NeTdncWFva0QyZnVld0o5MGF1RU5PdzRmYjJFUG5aUk1ubmg3RlFMSTVQOWNoRC1id0prT1dIbkxUb2U2SFgxeHoyLTNnR21nZw?oc=5",
+            "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGdkJEc3U1TmhjQ21IWDZCREJaTzJUNlJTU1NCOXVzUVJhZzhBXzFiNURVa2RLUm83VFJQWEF6YVpxSzZaMWNSbVp3MXkxM18wWkhpeEFKWjFfdUpaREdIUGpzWDY0TEVKX2NISnZkbFNFOVh3SEE2dnN4Yw?oc=5"
           ],
           "rank": 17,
           "previous_rank": null,
@@ -1064,17 +1107,17 @@
           "weeks_on_chart": null
         },
         {
-          "term": "switch games",
+          "term": "black clover",
           "score": 193.548,
           "mentions": 3,
           "source_count": 1,
           "source_ids": [
-            "geek_gaming"
+            "geek_anime"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LWXZQWEpoRWI4dUVsSXNRUFpVVFNYMndmTmxIc3NKZk04TW5nSVN5akNXV1RhTWxYaURzMGdZVHdmVlBNMHF2RkZXUExPdjBxeU1tRkoyWk94Vnl1ZmJaTTZyRmNta09DYV9RcFhPemsyMkpUZ1YwbXJ3?oc=5",
-            "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzZVhFQXdlSTZQUWNxeW9WX3NNN0FGYmZUV0szVXQwZVlNVnUzOFFxOWxWU2lsTHFjSkowOFhMLU1SLTY2YWZpa1BGcEpYSjFUWHJyTUsxZkRBRWxHLXgzcklKMzNZdEdmX19IZ1FZN3FtYk84eVVRVw?oc=5",
-            "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yTVl0cExtNGtVamxpQkhtNkVrRDdqdUJPcDdsVWo5dVFmdXRrZWc0d1JzbzBJQkxqUTRLdmZuX2J1NVpoTXdmZ0huYUNodXBrdXNCYS1fQ0FsemtfRjU1QXY1R2hSbjB1?oc=5"
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1Wc0J3YTM3MU5PRUIxS2JMUk9tVTNYMWhTZFhnWk9pMDdmZS1hTVVPR0wtVGtwcjJiU1I3QmRQVHdXWHpiMHIwdk41YW83RjhuT0hjc3lUc3ZSUk9CQ0RFeE83NTJuZHA0VmFrTjNBbzRXd0pWY2VwRXBUX1otN0RWVFlPOTEtQ0lxOFM3VXFJNC1VVUs4aUFHVnc5Zw?oc=5",
+            "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTRKNGFOcm8tVFBtakMzMGx0UmdxcnFjd2FVMll5WU1tU1FZWDNxbWJrSGlYYWpaY2M4UmFWNGJ2bFVpU2ZndE8xams3QmFYcG1HdEx6cGk5TjFhWXdvblBKZURVT3FOQUx3MzQtMnljNVM0cmpCSzBhUDUwbzBVNTdEekEtVzYwbXhONzgzOXQ3bk1PQlVhTw?oc=5",
+            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40SnV2M1hXZi0xUWhHUkVMZEljbEc5Tjl2VFJEem1JUlZuTVFHZk9TYjc1MWZZYlZmamRvcGdicXVVbEVocUhzRGM2RFZwMVJ2Y21iZ2s5LTFoV0V6bzNGSA?oc=5"
           ],
           "rank": 18,
           "previous_rank": null,
@@ -1083,17 +1126,17 @@
           "weeks_on_chart": null
         },
         {
-          "term": "anime gets season",
-          "score": 192.308,
+          "term": "isekai anime",
+          "score": 193.548,
           "mentions": 3,
           "source_count": 1,
           "source_ids": [
             "geek_anime"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMEs4VmN5c3pqOWRSMk9Eekw2cmxCdjZhdWMzaU5PUjFEeHRCUkZkR0JiemhCMHRjX0Z6cFFMdzlHY1Q1cmhQem9MRnBYUTNKVVhVUnpVWUoyOVE0Zk9BYWlrRzVuckROQkNPcFE1VzRhWm9MSHBlTEhKR0hHdkRONFdmT1diSmlsLTZSZ3ljZURGT245ZzNCczNLRmxTY1l2aHZoZHdXUndvakVTdDN2SFpURUpOZw?oc=5",
-            "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdXljb3BtUHI4MVMzYVVBVDNYaS1sMGlYazU5d2I2T2pDZ3RPVGs1MXhjMkJveUpZaW42VzJCZTVuQUFsSDFPLTg5UkNHZldfWE9Bb1hxdzlJZm43VUJicGJJZFRKUlBLb1lLNVBkcnBmRS1GdG1OeFdkaXppZm8tT1R5Vy1XZjVkMjZ4OGpXZHM2RnV4U3RocHI0NkJkUFhYNDBjMw?oc=5",
-            "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnIyVW1HV1ZMckVoa2lwckloY0dsLUZDTzhQYzVmSGVmS1dCY2ZjcVJyS25fQzZVSGNScUNrSENNTzBBajFnWDNUTkZ4MnJjUHR2eEVxS2d2VEF6V0JEQkxfdGhGWUlrekwyRG5mcWZZWk5icTV3a05WcXpybmNBQ29Ta2QzcjNUVGF4c3M1VUxSamJiUDF5MXJKQ2poa3BDWUhiUWQyWk8?oc=5"
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE81UDVSV3dWUHo3NjlfUUNzdy12djZwczJFcHhMWXQ5d29CX3VjYzl1Zk1ic2Z3ZzQ4UGJDU1NlbWJwRTAtanlxU3hLLUVoS1Q2ODF4N2pUWnd1cHpLclVWRUlrWU9mOVowVVhF?oc=5",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMMGJOX3RwdWhxUzRMMWNhZmNIcXRSalNiTmVDZy1ndjJpUmhxVlJGb2xYTUM1WDdIYmNlZG9YTXdnZm5pM0MzcEM5aWhuSVFUUm4xVWV4bmJXaVJYeHVqTlpXN2FDcGtDTlV2Vg?oc=5",
+            "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGdkJEc3U1TmhjQ21IWDZCREJaTzJUNlJTU1NCOXVzUVJhZzhBXzFiNURVa2RLUm83VFJQWEF6YVpxSzZaMWNSbVp3MXkxM18wWkhpeEFKWjFfdUpaREdIUGpzWDY0TEVKX2NISnZkbFNFOVh3SEE2dnN4Yw?oc=5"
           ],
           "rank": 19,
           "previous_rank": null,
@@ -1102,17 +1145,17 @@
           "weeks_on_chart": null
         },
         {
-          "term": "anime releases",
-          "score": 192.308,
+          "term": "time ranked",
+          "score": 193.548,
           "mentions": 3,
           "source_count": 1,
           "source_ids": [
             "geek_anime"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWMwcHhTc1Z3c2hLWDViSlhmWU1WZGNoM3FYRnltX29rLXBtYlVtMmR6aEZWbDh4ZFNMSTdTWkkwUWNsNjBsdXhZUXhLUnRUeXhiUFRmM3gtbExpcTRVZ21aSUdWYlYzQVZWRm16MjdfdzRyTzVDYkhtVWNqWlhPektCOU1SeDVaOFAtb0VqT2kyc3dyWEQ2dUJHS3AzRUJQ?oc=5",
-            "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbV9Uel9JZFVEOVhhLTZlcGxkUGgxTWJXZU9PNlNfOTVlbjVJWEpxRmhvY1ZHcWtXbVUyb2p6MmVZODR0dERRQ3k3bU9zSVZBd21GWFZQZS1fYVRJZkU1TGJSUWFiWmo0ZDFaWmpVaFUzbGtkT3lMdU51ZHBMSU9KRjJTY2JEZTVwVnJyZTNxdHoxYV9pVVRJcnU2aTNhdE4wRTIzMHJhTnRIZkRjTkU0NmlUQXlPZi1ibEhwZGJ4enJIRVFERk5FM0dTZnpHUnZ3ZFpnSGgzLVNnWmFsU01lUzR6UmF1Y3dpRzhQWUdScw?oc=5",
-            "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLWZIM3ZFSC1YdGZ1SE5ERldaNWQzNk9lZzQ3UWt6dWtLLU1zSVl5clNrU0VaNW5VZUVieVhhOGFJdXZUTFdVTmJ4SzF6ZkhCY0ltRF9yZDVxTXpZeHg0US1mS0VBb0J5ZnBVd0JRc2VMbU0yQ0dsOU56d3ZpZDFnaHFDNlUwT2U3RjlpOFltQmJtaXBfdm9uSERaaThmSDc4cXlRU29Gb3k1UWgwM003bmVJNjE3aFA4bklHYXhFeDlVUHM3T3A2U0YwZk8?oc=5"
+            "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0cHBjTDQyQ21JcWFRaHRiTEFVX0JyTmgyMXluMHcycFd2cjVtbllhMlNJendnVWhlMGZXYUxPbzhoWk8tZ0theGhKcHl0dnhyR0VrUUZfUFFnWUdlb0xhandtLVh4dTdTc2c?oc=5",
+            "https://news.google.com/rss/articles/CBMickFVX3lxTE55Snl2UTRCYjhFaFZZcmhvUXZwZl9DdklId0VIc3lVdy1NeTdncWFva0QyZnVld0o5MGF1RU5PdzRmYjJFUG5aUk1ubmg3RlFMSTVQOWNoRC1id0prT1dIbkxUb2U2SFgxeHoyLTNnR21nZw?oc=5",
+            "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGdkJEc3U1TmhjQ21IWDZCREJaTzJUNlJTU1NCOXVzUVJhZzhBXzFiNURVa2RLUm83VFJQWEF6YVpxSzZaMWNSbVp3MXkxM18wWkhpeEFKWjFfdUpaREdIUGpzWDY0TEVKX2NISnZkbFNFOVh3SEE2dnN4Yw?oc=5"
           ],
           "rank": 20,
           "previous_rank": null,
@@ -1129,60 +1172,23 @@
       "theme_id": "pop_culture",
       "state": "PREVIEW",
       "comparison_available": false,
-      "week_end": "2026-12-27",
+      "week_end": "2026-12-28",
       "sources_compared": 0,
       "window": "TODAY_ONLY",
       "top20": [
         {
-          "term": "christmas eve",
-          "score": 172.414,
+          "term": "guerre ukraine",
+          "score": 176.991,
           "mentions": 2,
           "source_count": 1,
           "source_ids": [
-            "google_news_us"
+            "google_news_fr"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGtMTlNSQ1lUOGcxRzV1YVhFLXJhMlVHNTdzeGtYZ3hSVGpWbU95SC1KTTY0Mm0ybjQzcDlVbHVYOHgyTDJ4Vm5PRTdlcVEwYkR0aWEzUmlDUHlFMVYxZ2gtU3NQVDhmZDhSaXRGcDJQSnNuQ3NnX2VWZ2Q1OTNHdjI1WDVIRGxIQ2JMSi1DVlVDV1NFUFRIMEQ1ZVhzSXBFbEhUTl9wQ2kzbTdITmw4U0IxNUI?oc=5",
-            "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVY0bGgzekVuYnZWcXVXUHcyV2FpVXBXY0taMmo2eklScXptWVRGd3A1aU5rV2J0QTMxSHZtY1hPbDJDRUVhRjV0Y3MtOHpkSTFzOHQ2Z0oyaXlnRndwcVZYMFN3M2RsNFl3TVdpNG9UUWYteS1qMUV0OE1mcHZJeERCUjZQSWpIREJjb3RYa2RlUko0SlMxclpYakgtclRCNjdtOG4waw?oc=5"
+            "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZXFJREV3bXAzX2FMdFVOandGeVdmRW42Z1hGSnVteXd1YUNhWWxhaEswaHJxUXdncUtnbGs5Mk5fYjZoeUNIQmpLN1ppVk8ySjYwZi0xeVhJNXZHanB4M0RNbmhYRHVxNUpoRUROV1dhR3VrYmNDbG9IU2dGQ2VPaTFaLXg1cHUtX2ozTDdILXpvb2NSQ1JwTFNHajJfNXhIRDhaT2ZIQkxMRVF6azcya01aRC05dlROZzMyZlQ0S3g4MWhCV3pSa3dvTWNmTTc2MnoxZUJYLWk3TVJIZl9FbXVFdUdXemJnbmt5X01UWlFTQktIdlZjbXhoRlVNOWVuc3c?oc=5",
+            "https://news.google.com/rss/articles/CBMirwJBVV95cUxPNUNiZTRnaW8tdEpsY3JUN1piNWJxT3Y5bmJsd1ZsbGx0ZlM4WWNXU1hzVHlUUzFnMmxBcHdxMUpkNlVWakUzeDZ5OG5udlJ1ckwtaGpiSVpERGZHekVYeGZJb1dral9RdC1iRU13VjBmV0dnOHptb3FxZHhDbEdoNDNKZ1FZOUZ5VnlWZV9DWGRYeUpMTThuQ29STW40ZC1tdElCN2tPckFRVW9wUElWRTJRVnluWnE3Nk9fYjBqQmRlTmF4cF9HcFFCdjg3LTVzd3QyRXotR3pPV2Y4NjRoYUtCenY4cW50NTY0SlpocDFaQ2NkM3RLaHRuS2pGNE5VeVkxaHZFQmI0aExDa2tZaE1DRzFKNXItN1FYbjR2aGtRQmtRVGhocE1qUGtoNVU?oc=5"
           ],
           "rank": 1,
-          "previous_rank": null,
-          "movement": null,
-          "movement_status": "UNAVAILABLE",
-          "weeks_on_chart": null
-        },
-        {
-          "term": "heavy rain",
-          "score": 172.414,
-          "mentions": 2,
-          "source_count": 1,
-          "source_ids": [
-            "google_news_us"
-          ],
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkVTYTZQdkdsMzR5RjdOcEl5Q2lheG85Y3Fodkw5Y0hvcDZpbS1GaUdUSE9ZdVRiNnRzNkNBU3ZKMVBJX1FJN28zRkxnbDJnWU9lZUlONDNzWTR2Ui1tV1U2d1hJZVRsM29ESXQxVkVzRXVnZ0YwMFBfa2VxRmdsYUY3ZmFNWjRKZE9DTU9tM05EOWY5Qk93Rk9MM1FzNHlqeF85bnJpZEhKX09TaHc0?oc=5",
-            "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNldvVTBkUThxdk9GN01lZ3MyOWpQRUVuZV83SjNFWFltc1M5ME9NbXViMU5ZcGFtbmlHeUpDRWhza1JiZW1Id2liYmF5aE9SMlZNNkRnNi1PTWNHZmVsSXNrY01OSXkwRkdZSkhTb3dmZFppb3NLUFJZUEs3OXJsSnkybFNnTHJ2cHVJbFRqRTdNenhoYnM1RkRwejBwckpPN0xKNlEySXhRQQ?oc=5"
-          ],
-          "rank": 2,
-          "previous_rank": null,
-          "movement": null,
-          "movement_status": "UNAVAILABLE",
-          "weeks_on_chart": null
-        },
-        {
-          "term": "home alone",
-          "score": 103.986,
-          "mentions": 6,
-          "source_count": 1,
-          "source_ids": [
-            "wikipedia_en"
-          ],
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Home_Alone",
-            "https://en.wikipedia.org/wiki/Home_Alone_2%3A_Lost_in_New_York",
-            "https://en.wikipedia.org/wiki/Home_Alone_3"
-          ],
-          "rank": 3,
           "previous_rank": null,
           "movement": null,
           "movement_status": "UNAVAILABLE",
@@ -1199,11 +1205,30 @@
           ],
           "evidence_urls": [
             "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29",
-            "https://en.wikipedia.org/wiki/Harry_Potter",
             "https://en.wikipedia.org/wiki/Harry_Potter_%28film_series%29",
+            "https://en.wikipedia.org/wiki/Harry_Potter",
             "https://fr.wikipedia.org/wiki/Harry_Potter_%28s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e%29"
           ],
-          "rank": 4,
+          "rank": 2,
+          "previous_rank": null,
+          "movement": null,
+          "movement_status": "UNAVAILABLE",
+          "weeks_on_chart": null
+        },
+        {
+          "term": "home alone",
+          "score": 69.324,
+          "mentions": 4,
+          "source_count": 1,
+          "source_ids": [
+            "wikipedia_en"
+          ],
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Home_Alone",
+            "https://en.wikipedia.org/wiki/Home_Alone_2%3A_Lost_in_New_York",
+            "https://en.wikipedia.org/wiki/Home_Alone_3"
+          ],
+          "rank": 3,
           "previous_rank": null,
           "movement": null,
           "movement_status": "UNAVAILABLE",
@@ -1222,6 +1247,25 @@
             "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
             "https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027"
           ],
+          "rank": 4,
+          "previous_rank": null,
+          "movement": null,
+          "movement_status": "UNAVAILABLE",
+          "weeks_on_chart": null
+        },
+        {
+          "term": "chandigarh municipal",
+          "score": 51.993,
+          "mentions": 3,
+          "source_count": 1,
+          "source_ids": [
+            "wikipedia_en"
+          ],
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/2026_Chandigarh_Municipal_Corporation_election",
+            "https://en.wikipedia.org/wiki/2021_Chandigarh_Municipal_Corporation_election",
+            "https://en.wikipedia.org/wiki/Chandigarh_Municipal_Corporation"
+          ],
           "rank": 5,
           "previous_rank": null,
           "movement": null,
@@ -1229,9 +1273,104 @@
           "weeks_on_chart": null
         },
         {
+          "term": "chandigarh municipal corporation",
+          "score": 51.993,
+          "mentions": 3,
+          "source_count": 1,
+          "source_ids": [
+            "wikipedia_en"
+          ],
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/2026_Chandigarh_Municipal_Corporation_election",
+            "https://en.wikipedia.org/wiki/2021_Chandigarh_Municipal_Corporation_election",
+            "https://en.wikipedia.org/wiki/Chandigarh_Municipal_Corporation"
+          ],
+          "rank": 6,
+          "previous_rank": null,
+          "movement": null,
+          "movement_status": "UNAVAILABLE",
+          "weeks_on_chart": null
+        },
+        {
+          "term": "cinematic universe",
+          "score": 51.993,
+          "mentions": 3,
+          "source_count": 1,
+          "source_ids": [
+            "wikipedia_en"
+          ],
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+            "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe",
+            "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe%3A_Phase_Six"
+          ],
+          "rank": 7,
+          "previous_rank": null,
+          "movement": null,
+          "movement_status": "UNAVAILABLE",
+          "weeks_on_chart": null
+        },
+        {
+          "term": "municipal corporation",
+          "score": 51.993,
+          "mentions": 3,
+          "source_count": 1,
+          "source_ids": [
+            "wikipedia_en"
+          ],
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/2026_Chandigarh_Municipal_Corporation_election",
+            "https://en.wikipedia.org/wiki/2021_Chandigarh_Municipal_Corporation_election",
+            "https://en.wikipedia.org/wiki/Chandigarh_Municipal_Corporation"
+          ],
+          "rank": 8,
+          "previous_rank": null,
+          "movement": null,
+          "movement_status": "UNAVAILABLE",
+          "weeks_on_chart": null
+        },
+        {
+          "term": "secret wars",
+          "score": 51.993,
+          "mentions": 3,
+          "source_count": 1,
+          "source_ids": [
+            "wikipedia_en"
+          ],
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
+            "https://en.wikipedia.org/wiki/Secret_Wars",
+            "https://en.wikipedia.org/wiki/Secret_Wars_%282015_comic_book%29"
+          ],
+          "rank": 9,
+          "previous_rank": null,
+          "movement": null,
+          "movement_status": "UNAVAILABLE",
+          "weeks_on_chart": null
+        },
+        {
+          "term": "star academy",
+          "score": 51.724,
+          "mentions": 3,
+          "source_count": 1,
+          "source_ids": [
+            "wikipedia_fr"
+          ],
+          "evidence_urls": [
+            "https://fr.wikipedia.org/wiki/Saison_14_de_Star_Academy",
+            "https://fr.wikipedia.org/wiki/Star_Academy_%28France%29",
+            "https://fr.wikipedia.org/wiki/Saison_13_de_Star_Academy"
+          ],
+          "rank": 10,
+          "previous_rank": null,
+          "movement": null,
+          "movement_status": "UNAVAILABLE",
+          "weeks_on_chart": null
+        },
+        {
           "term": "série films",
-          "score": 68.966,
-          "mentions": 4,
+          "score": 51.724,
+          "mentions": 3,
           "source_count": 1,
           "source_ids": [
             "wikipedia_fr"
@@ -1239,9 +1378,9 @@
           "evidence_urls": [
             "https://fr.wikipedia.org/wiki/Harry_Potter_%28s%C3%A9rie_de_films%29",
             "https://fr.wikipedia.org/wiki/Hunger_Games_%28s%C3%A9rie_de_films%29",
-            "https://fr.wikipedia.org/wiki/Spider-Man_%28s%C3%A9rie_de_films%29"
+            "https://fr.wikipedia.org/wiki/XXX_%28s%C3%A9rie_de_films%29"
           ],
-          "rank": 6,
+          "rank": 11,
           "previous_rank": null,
           "movement": null,
           "movement_status": "UNAVAILABLE",
@@ -1262,25 +1401,7 @@
             "https://en.wikipedia.org/wiki/Personal_life_of_Clint_Eastwood",
             "https://fr.wikipedia.org/wiki/Clint_Eastwood"
           ],
-          "rank": 7,
-          "previous_rank": null,
-          "movement": null,
-          "movement_status": "UNAVAILABLE",
-          "weeks_on_chart": null
-        },
-        {
-          "term": "air force",
-          "score": 34.662,
-          "mentions": 2,
-          "source_count": 1,
-          "source_ids": [
-            "wikipedia_en"
-          ],
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Cape_Cod_Air_Force_Station",
-            "https://en.wikipedia.org/wiki/Royal_Canadian_Air_Force"
-          ],
-          "rank": 8,
+          "rank": 12,
           "previous_rank": null,
           "movement": null,
           "movement_status": "UNAVAILABLE",
@@ -1298,7 +1419,7 @@
             "https://en.wikipedia.org/wiki/A_Christmas_Carol",
             "https://en.wikipedia.org/wiki/The_Muppet_Christmas_Carol"
           ],
-          "rank": 9,
+          "rank": 13,
           "previous_rank": null,
           "movement": null,
           "movement_status": "UNAVAILABLE",
@@ -1316,7 +1437,7 @@
             "https://en.wikipedia.org/wiki/White_Christmas_%28film%29",
             "https://en.wikipedia.org/wiki/How_the_Grinch_Stole_Christmas_%282000_film%29"
           ],
-          "rank": 10,
+          "rank": 14,
           "previous_rank": null,
           "movement": null,
           "movement_status": "UNAVAILABLE",
@@ -1334,14 +1455,14 @@
             "https://en.wikipedia.org/wiki/A_Christmas_Story",
             "https://en.wikipedia.org/wiki/A_Christmas_Story_Christmas"
           ],
-          "rank": 11,
+          "rank": 15,
           "previous_rank": null,
           "movement": null,
           "movement_status": "UNAVAILABLE",
           "weeks_on_chart": null
         },
         {
-          "term": "cinematic universe",
+          "term": "dominic mclaughlin",
           "score": 34.662,
           "mentions": 2,
           "source_count": 1,
@@ -1349,28 +1470,10 @@
             "wikipedia_en"
           ],
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
-            "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe"
+            "https://en.wikipedia.org/wiki/Dominic_McLaughlin",
+            "https://en.wikipedia.org/wiki/Draft%3ADominic_McLaughlin"
           ],
-          "rank": 12,
-          "previous_rank": null,
-          "movement": null,
-          "movement_status": "UNAVAILABLE",
-          "weeks_on_chart": null
-        },
-        {
-          "term": "cédric doumbé",
-          "score": 34.662,
-          "mentions": 2,
-          "source_count": 1,
-          "source_ids": [
-            "wikipedia_en"
-          ],
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A9",
-            "https://en.wikipedia.org/wiki/Jake_Paul_vs._C%C3%A9dric_Doumb%C3%A9"
-          ],
-          "rank": 13,
+          "rank": 16,
           "previous_rank": null,
           "movement": null,
           "movement_status": "UNAVAILABLE",
@@ -1388,7 +1491,7 @@
             "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
             "https://en.wikipedia.org/wiki/Dune%3A_Part_Two"
           ],
-          "rank": 14,
+          "rank": 17,
           "previous_rank": null,
           "movement": null,
           "movement_status": "UNAVAILABLE",
@@ -1406,7 +1509,7 @@
             "https://en.wikipedia.org/wiki/Harry_Potter_%28film_series%29",
             "https://en.wikipedia.org/wiki/XXX_%28film_series%29"
           ],
-          "rank": 15,
+          "rank": 18,
           "previous_rank": null,
           "movement": null,
           "movement_status": "UNAVAILABLE",
@@ -1424,60 +1527,6 @@
             "https://en.wikipedia.org/wiki/Hail_Mary_%282026_film%29",
             "https://en.wikipedia.org/wiki/Project_Hail_Mary_%28film%29"
           ],
-          "rank": 16,
-          "previous_rank": null,
-          "movement": null,
-          "movement_status": "UNAVAILABLE",
-          "weeks_on_chart": null
-        },
-        {
-          "term": "hail mary film",
-          "score": 34.662,
-          "mentions": 2,
-          "source_count": 1,
-          "source_ids": [
-            "wikipedia_en"
-          ],
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Hail_Mary_%282026_film%29",
-            "https://en.wikipedia.org/wiki/Project_Hail_Mary_%28film%29"
-          ],
-          "rank": 17,
-          "previous_rank": null,
-          "movement": null,
-          "movement_status": "UNAVAILABLE",
-          "weeks_on_chart": null
-        },
-        {
-          "term": "jake paul",
-          "score": 34.662,
-          "mentions": 2,
-          "source_count": 1,
-          "source_ids": [
-            "wikipedia_en"
-          ],
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Jake_Paul",
-            "https://en.wikipedia.org/wiki/Jake_Paul_vs._C%C3%A9dric_Doumb%C3%A9"
-          ],
-          "rank": 18,
-          "previous_rank": null,
-          "movement": null,
-          "movement_status": "UNAVAILABLE",
-          "weeks_on_chart": null
-        },
-        {
-          "term": "list highest-grossing",
-          "score": 34.662,
-          "mentions": 2,
-          "source_count": 1,
-          "source_ids": [
-            "wikipedia_en"
-          ],
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
-            "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
-          ],
           "rank": 19,
           "previous_rank": null,
           "movement": null,
@@ -1485,7 +1534,7 @@
           "weeks_on_chart": null
         },
         {
-          "term": "mary film",
+          "term": "hail mary film",
           "score": 34.662,
           "mentions": 2,
           "source_count": 1,
@@ -1511,10 +1560,29 @@
       "theme_id": "technology",
       "state": "PREVIEW",
       "comparison_available": false,
-      "week_end": "2026-12-27",
+      "week_end": "2026-12-28",
       "sources_compared": 0,
       "window": "TODAY_ONLY",
-      "top20": []
+      "top20": [
+        {
+          "term": "anthropic engineer",
+          "score": 161.29,
+          "mentions": 2,
+          "source_count": 1,
+          "source_ids": [
+            "hackernews"
+          ],
+          "evidence_urls": [
+            "https://twitter.com/addyosmani/status/2137276318526148657",
+            "https://twitter.com/nicodalporto/status/2137242152950452287"
+          ],
+          "rank": 1,
+          "previous_rank": null,
+          "movement": null,
+          "movement_status": "UNAVAILABLE",
+          "weeks_on_chart": null
+        }
+      ]
     },
     "science": {
       "name": "Science & innovation",
@@ -1523,7 +1591,7 @@
       "theme_id": "science",
       "state": "PREVIEW",
       "comparison_available": false,
-      "week_end": "2026-12-27",
+      "week_end": "2026-12-28",
       "sources_compared": 0,
       "window": "TODAY_ONLY",
       "top20": []
@@ -1535,21 +1603,21 @@
       "theme_id": "health",
       "state": "PREVIEW",
       "comparison_available": false,
-      "week_end": "2026-12-27",
+      "week_end": "2026-12-28",
       "sources_compared": 0,
       "window": "TODAY_ONLY",
       "top20": [
         {
-          "term": "lab tests",
-          "score": 157.48,
+          "term": "experts warn",
+          "score": 144.928,
           "mentions": 2,
           "source_count": 1,
           "source_ids": [
             "google_news_health"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0xjdDRFUmUxU1Q4QjZ5allua0JfN2hvYWZOeHEtT1Vhc1RTc1ZPWkZNandfRG9XWDVFcGFiWW5hMGVrMGwwSWRiXzVqNTgxeVpHU1ZzcW5YNURzYmJFN2p6VHRuNk5sQVM2bk9hSkZBaTlKaHFKQW5jQ1RzNG5tYW91VzJjczRxblNnV1dib2ltNXRQWWtqeXJjUzJaaVZlMzd3Y0lyMXYzb3VkcnJQeGxMZkpJZF9r?oc=5",
-            "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOY2xPZk1Yc2FrOFhJbHZhcFRjbzB3bm9pdkRPazFQdW4yRHBpbmFLcnRkTzRnLWVkcy1TXzFMMjJDZXA3bjFydVBHdW1lZGJuWW1YSDVjaVNSUjRiaWpfajRjTlU4Rk8yRVI5TmpxaUpXWTlmV1d5NDQ3SW1FaVVCMDR3a054SkJzNFBtNlM1ZEh4QnpPS1BNZkJKV0NaX2ptdkJ0Y3ZZc1daWk95V2pmbUwwZzdrQVd6b0dGYWg0Wml1VEUzVnA1S0JZRVdqSVB6ZjRSYUxqQ1B1WTFYdS1rZzB4LVNPTF81SnZKRjNUMmpmNjZ6SUtxUm0zdw?oc=5"
+            "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNzFnbGdlbm5CdmpmNTdkVFNKelpWRDhxTEhleGxFazVuZGlTanRjMzJBSGxMb3l6S0R4c0dHcDF1aGduaW9lbzZnQjNoaF8xSkdvRWE5R0p4b3VBVEhTeXBxemZXQ0NlNVQ5bl9PUjh4VzVCOWZNWU95WXZ4T0k3LWZ0amRmU2Q5UnZIb0RrbEdSVmV0bTMzQWZBb05tNHYxczNlQmFSYjV6Z01ENnJlbGJLU3d1d9IBuwFBVV95cUxORXJrMkxfTm9DX3dTUGFOaWRIcTdSY1JUbWJsUWo2RUtMdU1WV01MNnNPUXRDbjVxYzlKSk1uamdReXl6T3V0X29yOGVDeEs0c1NGSDNfX3o0eUNQaTdreWczZWR1cXdQWUxZY093bU5uV1hvZmVtbFpmcWs2QVB4VFZ1Y2liMjR4bGJEV0R1R2VHWW5tVWdvMklwN3M2WnZ4NGpmS3IzeHlGXzVMakt5S2ZEVGFCcFJEOVVF?oc=5",
+            "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzEwVEl4czRpZkNmbFFnSjBZQjJuXzBHcFVJRWF0X3VHMkpfYnFfeEp2alBKWW9ldVJpcENnWWNmZmxTMUJKNUJfbnh2em5aa2ZKRm1CWERmRk5iWWlIUUVOZlpSSWgzemZwRGlkMXRVcFV6Yy0yZEo2WDZMY2FoYjhiS1d3RGx2OHc?oc=5"
           ],
           "rank": 1,
           "previous_rank": null,
@@ -1558,16 +1626,16 @@
           "weeks_on_chart": null
         },
         {
-          "term": "tell you",
-          "score": 157.48,
+          "term": "mental health",
+          "score": 144.928,
           "mentions": 2,
           "source_count": 1,
           "source_ids": [
             "google_news_health"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0xjdDRFUmUxU1Q4QjZ5allua0JfN2hvYWZOeHEtT1Vhc1RTc1ZPWkZNandfRG9XWDVFcGFiWW5hMGVrMGwwSWRiXzVqNTgxeVpHU1ZzcW5YNURzYmJFN2p6VHRuNk5sQVM2bk9hSkZBaTlKaHFKQW5jQ1RzNG5tYW91VzJjczRxblNnV1dib2ltNXRQWWtqeXJjUzJaaVZlMzd3Y0lyMXYzb3VkcnJQeGxMZkpJZF9r?oc=5",
-            "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkNQUFZjb1JUNTQ0d3ROb2tscVd4dXlKeGFpUDZXY3pxcDNYLVRLNHc4UkNxSUlsb2VJbnN5WmJfMlBWT0VnbEdwa2E3STZQUmpEWjdRTl9uWDdEYWdQREwwY3VpV2ZJdi05QjB1N2EtVW84R0hJaS1Fc2dXMEVwR00tcG5ONkFyZEE?oc=5"
+            "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWlhbXpFdF9yWGIwdVA5Z2ZGNzR2azNwVXU0ZGc4QnhQaEhEZXp5NHJ0cUlPX1hLZi1rY3BCQTNsOEx3Q0ttSXN0VUd4c1B2MGhsUFY4Qmp1aWF0N09zQzNHeGhFNFNpNWQ4SlJ1UElFYm1BTExoc25HSGhzN21rTEY3OFhCN0QtUmEzbG1PYw?oc=5",
+            "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5"
           ],
           "rank": 2,
           "previous_rank": null,
@@ -1577,15 +1645,15 @@
         },
         {
           "term": "your health",
-          "score": 157.48,
+          "score": 144.928,
           "mentions": 2,
           "source_count": 1,
           "source_ids": [
             "google_news_health"
           ],
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGZ1Z1ZfVHNXWlhoRHNsRUF5LTZ4Q3dVd1lpQmFoUmp1c1NCRWxtS3hJYURKaHpYamZvdFk2VTF5TkJhRExUTmYtYXVIS2l5d3M5aWtyVmplbHA1SWVvRXZyTTRCTzNBYlhEVmlMdVA2a1o4REFrNXBEbVFvdXFzVlFILV8zU0VXdWF0V0tMR2RLTTBjUENSTUlYNC1oeVBCdkd0dDJ4YTVnRE1CdFNoWnhfVVozSnp1M3lXUNIBwgFBVV95cUxOeVBwVmlqX3RTaFNJY3VYSV9zTWtnRm1ZOU9IZ2YxTzZ0RGtLa1RrMXB4NTZNZlMxWWpxT3V4SmJVaV9KbnpVbHQ2aE1QNnlUd3k0WjBsS3IxUmpxUllTZGtpQVZBU01YdHRHeGFTSi0tNF9qZ0ZnU0d3d3lWQ1pWT0VSLVhzdVd0Z2ZmeUh6Q04zdkN4U1FmdC1VYjJaNWM1SUx5SmdNdVd0ZTZBQXY0X09xYjFnUDh4dDBBdEF3SVJPUQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkNQUFZjb1JUNTQ0d3ROb2tscVd4dXlKeGFpUDZXY3pxcDNYLVRLNHc4UkNxSUlsb2VJbnN5WmJfMlBWT0VnbEdwa2E3STZQUmpEWjdRTl9uWDdEYWdQREwwY3VpV2ZJdi05QjB1N2EtVW84R0hJaS1Fc2dXMEVwR00tcG5ONkFyZEE?oc=5"
+            "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU3BBNmlUVHZLclVVem1McUVrNGlUU0NFaTh4a1Z0WnctNllITWtZcDdpT0dCbnBOR1dhMGdCVl9hdWY2VmNYcG5PS3VzY28yZkJUUnM4Z3Mxcl8zMXRLOWMzSEUwbGVENEdkM3B0U195MFZoeVR6LWh0eVBBUzM2VlFXMDU3S0RHZVN1M2p3TmxEN25BbW1GZjhxRnUyOGpxcTRfdnpRMHRlbzk2YXd2WnBZRHFpbFnSAbwBQVVfeXFMUGtWWVc2RERTRWVDQk1ES1JyaFFIRnEzekN3bXhNVmVZeFcwZFd1VEU4dEZLSVVYTl9uWkNqeTdaM0xDb0V0RlVESmMxc1NhVE56emFtMDdZZnRTQnB2dVMwdDUxOThCMWNEakNoRUVwdmN1TGktazJRT3JYVVlEbFlWajhfcm56Q1ctTFl1X0ZxLUpqS3pkUW0zZGJRdmZ6b3hmZGNETDhtV09aX0tXZDhjMEdZNUNjaDZSbHM?oc=5",
+            "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGZ1Z1ZfVHNXWlhoRHNsRUF5LTZ4Q3dVd1lpQmFoUmp1c1NCRWxtS3hJYURKaHpYamZvdFk2VTF5TkJhRExUTmYtYXVIS2l5d3M5aWtyVmplbHA1SWVvRXZyTTRCTzNBYlhEVmlMdVA2a1o4REFrNXBEbVFvdXFzVlFILV8zU0VXdWF0V0tMR2RLTTBjUENSTUlYNC1oeVBCdkd0dDJ4YTVnRE1CdFNoWnhfVVozSnp1M3lXUNIBwgFBVV95cUxOeVBwVmlqX3RTaFNJY3VYSV9zTWtnRm1ZOU9IZ2YxTzZ0RGtLa1RrMXB4NTZNZlMxWWpxT3V4SmJVaV9KbnpVbHQ2aE1QNnlUd3k0WjBsS3IxUmpxUllTZGtpQVZBU01YdHRHeGFTSi0tNF9qZ0ZnU0d3d3lWQ1pWT0VSLVhzdVd0Z2ZmeUh6Q04zdkN4U1FmdC1VYjJaNWM1SUx5SmdNdVd0ZTZBQXY0X09xYjFnUDh4dDBBdEF3SVJPUQ?oc=5"
           ],
           "rank": 3,
           "previous_rank": null,
@@ -1602,7 +1670,7 @@
       "theme_id": "economics",
       "state": "PREVIEW",
       "comparison_available": false,
-      "week_end": "2026-12-27",
+      "week_end": "2026-12-28",
       "sources_compared": 0,
       "window": "TODAY_ONLY",
       "top20": []
@@ -1614,7 +1682,7 @@
       "theme_id": "geopolitics",
       "state": "PREVIEW",
       "comparison_available": false,
-      "week_end": "2026-12-27",
+      "week_end": "2026-12-28",
       "sources_compared": 0,
       "window": "TODAY_ONLY",
       "top20": [
@@ -2007,7 +2075,7 @@
       "theme_id": "climate",
       "state": "PREVIEW",
       "comparison_available": false,
-      "week_end": "2026-12-27",
+      "week_end": "2026-12-28",
       "sources_compared": 0,
       "window": "TODAY_ONLY",
       "top20": []
@@ -2019,7 +2087,7 @@
       "theme_id": "energy",
       "state": "PREVIEW",
       "comparison_available": false,
-      "week_end": "2026-12-27",
+      "week_end": "2026-12-28",
       "sources_compared": 0,
       "window": "TODAY_ONLY",
       "top20": []
@@ -2031,7 +2099,7 @@
       "theme_id": "society",
       "state": "PREVIEW",
       "comparison_available": false,
-      "week_end": "2026-12-27",
+      "week_end": "2026-12-28",
       "sources_compared": 0,
       "window": "TODAY_ONLY",
       "top20": []
@@ -2043,7 +2111,7 @@
       "theme_id": "industry",
       "state": "PREVIEW",
       "comparison_available": false,
-      "week_end": "2026-12-27",
+      "week_end": "2026-12-28",
       "sources_compared": 0,
       "window": "TODAY_ONLY",
       "top20": []
@@ -2052,48 +2120,90 @@
   "billboard": {
     "culture": {
       "documents": 1001,
-      "historical_days": 44,
+      "historical_days": 45,
       "state": "EXPLORATORY",
       "top20": [
         {
+          "term": "chandigarh municipal",
+          "score": 8.683,
+          "mentions": 3,
+          "rate_per_10k": 29.97,
+          "growth_vs_28d": 29.97,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/2026_Chandigarh_Municipal_Corporation_election",
+            "https://en.wikipedia.org/wiki/2021_Chandigarh_Municipal_Corporation_election",
+            "https://en.wikipedia.org/wiki/Chandigarh_Municipal_Corporation"
+          ]
+        },
+        {
+          "term": "chandigarh municipal corporation",
+          "score": 8.683,
+          "mentions": 3,
+          "rate_per_10k": 29.97,
+          "growth_vs_28d": 29.97,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/2026_Chandigarh_Municipal_Corporation_election",
+            "https://en.wikipedia.org/wiki/2021_Chandigarh_Municipal_Corporation_election",
+            "https://en.wikipedia.org/wiki/Chandigarh_Municipal_Corporation"
+          ]
+        },
+        {
+          "term": "dominic mclaughlin",
+          "score": 8.683,
+          "mentions": 3,
+          "rate_per_10k": 29.97,
+          "growth_vs_28d": 29.613,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Dominic_McLaughlin",
+            "https://en.wikipedia.org/wiki/Draft%3ADominic_McLaughlin",
+            "https://fr.wikipedia.org/wiki/Dominic_McLaughlin"
+          ]
+        },
+        {
+          "term": "municipal corporation",
+          "score": 8.683,
+          "mentions": 3,
+          "rate_per_10k": 29.97,
+          "growth_vs_28d": 29.97,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/2026_Chandigarh_Municipal_Corporation_election",
+            "https://en.wikipedia.org/wiki/2021_Chandigarh_Municipal_Corporation_election",
+            "https://en.wikipedia.org/wiki/Chandigarh_Municipal_Corporation"
+          ]
+        },
+        {
+          "term": "jason statham",
+          "score": 8.544,
+          "mentions": 2,
+          "rate_per_10k": 19.98,
+          "growth_vs_28d": 10.18,
+          "independent_source_families": 2,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://trends.google.com/trending/rss?geo=FR",
+            "https://en.wikipedia.org/wiki/Jason_Statham"
+          ]
+        },
+        {
           "term": "harry potter",
-          "score": 9.222,
+          "score": 8.33,
           "mentions": 9,
           "rate_per_10k": 89.91,
-          "growth_vs_28d": 4.462,
+          "growth_vs_28d": 3.571,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
             "https://en.wikipedia.org/wiki/Harry_Potter_%28TV_series%29",
-            "https://en.wikipedia.org/wiki/Harry_Potter",
-            "https://en.wikipedia.org/wiki/Harry_Potter_%28film_series%29"
-          ]
-        },
-        {
-          "term": "jake paul",
-          "score": 8.683,
-          "mentions": 3,
-          "rate_per_10k": 29.97,
-          "growth_vs_28d": 15.78,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Jake_Paul",
-            "https://en.wikipedia.org/wiki/Jake_Paul_vs._C%C3%A9dric_Doumb%C3%A9",
-            "https://fr.wikipedia.org/wiki/Jake_Paul"
-          ]
-        },
-        {
-          "term": "air force",
-          "score": 8.294,
-          "mentions": 2,
-          "rate_per_10k": 19.98,
-          "growth_vs_28d": 19.622,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Cape_Cod_Air_Force_Station",
-            "https://en.wikipedia.org/wiki/Royal_Canadian_Air_Force"
+            "https://en.wikipedia.org/wiki/Harry_Potter_%28film_series%29",
+            "https://en.wikipedia.org/wiki/Harry_Potter"
           ]
         },
         {
@@ -2101,7 +2211,7 @@
           "score": 8.294,
           "mentions": 2,
           "rate_per_10k": 19.98,
-          "growth_vs_28d": 10.184,
+          "growth_vs_28d": 6.992,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2110,50 +2220,11 @@
           ]
         },
         {
-          "term": "andrew ridgeley",
-          "score": 8.294,
-          "mentions": 2,
-          "rate_per_10k": 19.98,
-          "growth_vs_28d": 17.642,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Andrew_Ridgeley",
-            "https://fr.wikipedia.org/wiki/Andrew_Ridgeley"
-          ]
-        },
-        {
-          "term": "anna karénine",
-          "score": 8.294,
-          "mentions": 2,
-          "rate_per_10k": 19.98,
-          "growth_vs_28d": 8.299,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://fr.wikipedia.org/wiki/Anna_Kar%C3%A9nine_%28film%2C_2012%29",
-            "https://fr.wikipedia.org/wiki/Anna_Kar%C3%A9nine"
-          ]
-        },
-        {
-          "term": "anthony hopkins",
-          "score": 8.294,
-          "mentions": 2,
-          "rate_per_10k": 19.98,
-          "growth_vs_28d": 12.979,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Anthony_Hopkins",
-            "https://fr.wikipedia.org/wiki/Anthony_Hopkins"
-          ]
-        },
-        {
           "term": "anton lesser",
           "score": 8.294,
           "mentions": 2,
           "rate_per_10k": 19.98,
-          "growth_vs_28d": 19.98,
+          "growth_vs_28d": 19.266,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2166,7 +2237,7 @@
           "score": 8.294,
           "mentions": 2,
           "rate_per_10k": 19.98,
-          "growth_vs_28d": 10.151,
+          "growth_vs_28d": 6.975,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2175,11 +2246,24 @@
           ]
         },
         {
+          "term": "ashley park",
+          "score": 8.294,
+          "mentions": 2,
+          "rate_per_10k": 19.98,
+          "growth_vs_28d": 19.265,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Ashley_Park_%28actress%29",
+            "https://fr.wikipedia.org/wiki/Ashley_Park"
+          ]
+        },
+        {
           "term": "bel powley",
           "score": 8.294,
           "mentions": 2,
           "rate_per_10k": 19.98,
-          "growth_vs_28d": 19.98,
+          "growth_vs_28d": 19.266,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2188,7 +2272,20 @@
           ]
         },
         {
-          "term": "belle bête",
+          "term": "boxing day",
+          "score": 8.294,
+          "mentions": 2,
+          "rate_per_10k": 19.98,
+          "growth_vs_28d": 19.266,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://en.wikipedia.org/wiki/Boxing_Day",
+            "https://fr.wikipedia.org/wiki/Boxing_Day"
+          ]
+        },
+        {
+          "term": "bronny james",
           "score": 8.294,
           "mentions": 2,
           "rate_per_10k": 19.98,
@@ -2196,8 +2293,8 @@
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
-            "https://fr.wikipedia.org/wiki/La_Belle_et_la_B%C3%AAte_%28film%2C_1946%29",
-            "https://fr.wikipedia.org/wiki/La_Belle_et_la_B%C3%AAte"
+            "https://en.wikipedia.org/wiki/Bronny_James",
+            "https://fr.wikipedia.org/wiki/Bronny_James"
           ]
         },
         {
@@ -2205,7 +2302,7 @@
           "score": 8.294,
           "mentions": 2,
           "rate_per_10k": 19.98,
-          "growth_vs_28d": 12.986,
+          "growth_vs_28d": 8.327,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2218,7 +2315,7 @@
           "score": 8.294,
           "mentions": 2,
           "rate_per_10k": 19.98,
-          "growth_vs_28d": 17.629,
+          "growth_vs_28d": 10.187,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2227,29 +2324,16 @@
           ]
         },
         {
-          "term": "cédric doumbé",
+          "term": "corporation election",
           "score": 8.294,
           "mentions": 2,
           "rate_per_10k": 19.98,
-          "growth_vs_28d": 17.629,
+          "growth_vs_28d": 19.98,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
-            "https://en.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A9",
-            "https://en.wikipedia.org/wiki/Jake_Paul_vs._C%C3%A9dric_Doumb%C3%A9"
-          ]
-        },
-        {
-          "term": "daniel radcliffe",
-          "score": 8.294,
-          "mentions": 2,
-          "rate_per_10k": 19.98,
-          "growth_vs_28d": 5.981,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Daniel_Radcliffe",
-            "https://fr.wikipedia.org/wiki/Daniel_Radcliffe"
+            "https://en.wikipedia.org/wiki/2026_Chandigarh_Municipal_Corporation_election",
+            "https://en.wikipedia.org/wiki/2021_Chandigarh_Municipal_Corporation_election"
           ]
         },
         {
@@ -2257,7 +2341,7 @@
           "score": 8.294,
           "mentions": 2,
           "rate_per_10k": 19.98,
-          "growth_vs_28d": 19.98,
+          "growth_vs_28d": 19.266,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2270,7 +2354,7 @@
           "score": 8.294,
           "mentions": 2,
           "rate_per_10k": 19.98,
-          "growth_vs_28d": 12.982,
+          "growth_vs_28d": 8.326,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2283,7 +2367,7 @@
           "score": 8.294,
           "mentions": 2,
           "rate_per_10k": 19.98,
-          "growth_vs_28d": 12.986,
+          "growth_vs_28d": 8.327,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2296,90 +2380,52 @@
           "score": 8.294,
           "mentions": 2,
           "rate_per_10k": 19.98,
-          "growth_vs_28d": 8.322,
+          "growth_vs_28d": 5.994,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
             "https://en.wikipedia.org/wiki/Eli_Wallach",
             "https://fr.wikipedia.org/wiki/Eli_Wallach"
           ]
-        },
-        {
-          "term": "emily paris",
-          "score": 8.294,
-          "mentions": 2,
-          "rate_per_10k": 19.98,
-          "growth_vs_28d": 17.642,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://en.wikipedia.org/wiki/Emily_in_Paris",
-            "https://fr.wikipedia.org/wiki/Emily_in_Paris"
-          ]
         }
       ]
     },
     "social": {
-      "documents": 42,
-      "historical_days": 44,
-      "state": "EXPLORATORY",
-      "top20": []
-    },
-    "news": {
-      "documents": 70,
-      "historical_days": 43,
+      "documents": 44,
+      "historical_days": 45,
       "state": "EXPLORATORY",
       "top20": [
         {
-          "term": "christmas eve",
-          "score": 10.908,
+          "term": "anthropic engineer",
+          "score": 11.371,
           "mentions": 2,
-          "rate_per_10k": 285.71,
-          "growth_vs_28d": 10.423,
+          "rate_per_10k": 454.55,
+          "growth_vs_28d": 454.545,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGtMTlNSQ1lUOGcxRzV1YVhFLXJhMlVHNTdzeGtYZ3hSVGpWbU95SC1KTTY0Mm0ybjQzcDlVbHVYOHgyTDJ4Vm5PRTdlcVEwYkR0aWEzUmlDUHlFMVYxZ2gtU3NQVDhmZDhSaXRGcDJQSnNuQ3NnX2VWZ2Q1OTNHdjI1WDVIRGxIQ2JMSi1DVlVDV1NFUFRIMEQ1ZVhzSXBFbEhUTl9wQ2kzbTdITmw4U0IxNUI?oc=5",
-            "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdVY0bGgzekVuYnZWcXVXUHcyV2FpVXBXY0taMmo2eklScXptWVRGd3A1aU5rV2J0QTMxSHZtY1hPbDJDRUVhRjV0Y3MtOHpkSTFzOHQ2Z0oyaXlnRndwcVZYMFN3M2RsNFl3TVdpNG9UUWYteS1qMUV0OE1mcHZJeERCUjZQSWpIREJjb3RYa2RlUko0SlMxclpYakgtclRCNjdtOG4waw?oc=5"
+            "https://twitter.com/addyosmani/status/2137276318526148657",
+            "https://twitter.com/nicodalporto/status/2137242152950452287"
           ]
-        },
+        }
+      ]
+    },
+    "news": {
+      "documents": 71,
+      "historical_days": 44,
+      "state": "EXPLORATORY",
+      "top20": [
         {
-          "term": "clint eastwood",
-          "score": 10.908,
+          "term": "guerre ukraine",
+          "score": 6.816,
           "mentions": 2,
-          "rate_per_10k": 285.71,
-          "growth_vs_28d": 7.129,
+          "rate_per_10k": 281.69,
+          "growth_vs_28d": 0.922,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUGFOSG1DSVZ5LW9yYXFNek9fTU5nbTNuWk1wN1BnMWZLbXk0ZWJta1phaUJtWnY3OXV0dnRxUmJRd3N2V0QwbnFYVlZ3SERmeHo2eVZOLVdnVm42S3lXcmUxZmdOdmpKekJEUnRMbktiM3FBRE96cVZ5ZEtNaWtsbU5ZNUs2cDNGcDVuUk5vQXRfZ0NQeVF5R0J3SHhubmE5TjZIczJ4ZG9VNDh3aEVlLWV6d1ptZTg2WlE?oc=5",
-            "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IUV84V3ZZbmNhdzFqQXpHRVJteVZ6STdWWXRUWWdqcndpRXo5RHNPcjRTSWZmV1NPRG1EQ0hFdm5vRFVNdWJtelBWMHdmcExtVGc1TnIyQlZJVVl0SWZQcTdhdFNKSUtRYzRDMnloVVRySTZMVHZDaThsZHpCUQ?oc=5"
-          ]
-        },
-        {
-          "term": "harry potter",
-          "score": 10.908,
-          "mentions": 2,
-          "rate_per_10k": 285.71,
-          "growth_vs_28d": 7.146,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzkwV1VPU0tXNUg2U1l0UzVDdC1xZmNndDJCTW9PY2hSQXZ0czdaTERJUWZIcWU0SWVZS3lGaUJNb2h4ZnIwcjhhMnVQV3hnZDlTdU9ZVVJmaDA4UWdJMnQ0WkdiNDd3clN4VFFvRFg1cTFfVEloWW93YVo4YV9PQzEtMXdqUUhYaVprZGxidlJjclc0Yy1SUUM1OEVsaGp5RW1lS0U5cUM1YUIzUXpmNnFB?oc=5",
-            "https://news.google.com/rss/articles/CBMilgJBVV95cUxORTRiczIxYmRuZVN4cGpMQi0ycENxWVBqMDBrWnNYU1BaVjViS2tBOEJNenBaZVRadFYwZVY4UXdkY1VhSUFxVlJsX1BSRFV5b05mLTRmTS1KM2hQdHkwVWJGMXhJT19MMHJpTkZmR29tcE4tSWJCc0pDZUFRRWRqTUFUYmhDay1Kb2dGNkhYc2hVSjdrX1FKVE83MnBLcDJRVW15WU9LNExWM0J2WlpzTFVQb2hGUnlHUWVCSmE2WTZoQ0ZGeldSenBoX0lVV0p6VzM1ZWRXUG12UzZGcGpWaUpONmtUTDNCMXQ1dElLQW1rOTZYMG4tUWFwSFJyVWFXNmhtSjBYQmxrT29OUzg5QkIxR0RxZw?oc=5"
-          ]
-        },
-        {
-          "term": "heavy rain",
-          "score": 10.908,
-          "mentions": 2,
-          "rate_per_10k": 285.71,
-          "growth_vs_28d": 285.714,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkVTYTZQdkdsMzR5RjdOcEl5Q2lheG85Y3Fodkw5Y0hvcDZpbS1GaUdUSE9ZdVRiNnRzNkNBU3ZKMVBJX1FJN28zRkxnbDJnWU9lZUlONDNzWTR2Ui1tV1U2d1hJZVRsM29ESXQxVkVzRXVnZ0YwMFBfa2VxRmdsYUY3ZmFNWjRKZE9DTU9tM05EOWY5Qk93Rk9MM1FzNHlqeF85bnJpZEhKX09TaHc0?oc=5",
-            "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNldvVTBkUThxdk9GN01lZ3MyOWpQRUVuZV83SjNFWFltc1M5ME9NbXViMU5ZcGFtbmlHeUpDRWhza1JiZW1Id2liYmF5aE9SMlZNNkRnNi1PTWNHZmVsSXNrY01OSXkwRkdZSkhTb3dmZFppb3NLUFJZUEs3OXJsSnkybFNnTHJ2cHVJbFRqRTdNenhoYnM1RkRwejBwckpPN0xKNlEySXhRQQ?oc=5"
+            "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZXFJREV3bXAzX2FMdFVOandGeVdmRW42Z1hGSnVteXd1YUNhWWxhaEswaHJxUXdncUtnbGs5Mk5fYjZoeUNIQmpLN1ppVk8ySjYwZi0xeVhJNXZHanB4M0RNbmhYRHVxNUpoRUROV1dhR3VrYmNDbG9IU2dGQ2VPaTFaLXg1cHUtX2ozTDdILXpvb2NSQ1JwTFNHajJfNXhIRDhaT2ZIQkxMRVF6azcya01aRC05dlROZzMyZlQ0S3g4MWhCV3pSa3dvTWNmTTc2MnoxZUJYLWk3TVJIZl9FbXVFdUdXemJnbmt5X01UWlFTQktIdlZjbXhoRlVNOWVuc3c?oc=5",
+            "https://news.google.com/rss/articles/CBMirwJBVV95cUxPNUNiZTRnaW8tdEpsY3JUN1piNWJxT3Y5bmJsd1ZsbGx0ZlM4WWNXU1hzVHlUUzFnMmxBcHdxMUpkNlVWakUzeDZ5OG5udlJ1ckwtaGpiSVpERGZHekVYeGZJb1dral9RdC1iRU13VjBmV0dnOHptb3FxZHhDbEdoNDNKZ1FZOUZ5VnlWZV9DWGRYeUpMTThuQ29STW40ZC1tdElCN2tPckFRVW9wUElWRTJRVnluWnE3Nk9fYjBqQmRlTmF4cF9HcFFCdjg3LTVzd3QyRXotR3pPV2Y4NjRoYUtCenY4cW50NTY0SlpocDFaQ2NkM3RLaHRuS2pGNE5VeVkxaHZFQmI0aExDa2tZaE1DRzFKNXItN1FYbjR2aGtRQmtRVGhocE1qUGtoNVU?oc=5"
           ]
         }
       ]
@@ -2409,184 +2455,16 @@
       "top20": []
     },
     "geopolitics": {
-      "documents": 100,
-      "historical_days": 44,
+      "documents": 109,
+      "historical_days": 45,
       "state": "EXPLORATORY",
       "top20": [
         {
-          "term": "audit trail",
-          "score": 12.421,
-          "mentions": 13,
-          "rate_per_10k": 1300.0,
-          "growth_vs_28d": 5.523,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26280/self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of"
-          ]
-        },
-        {
-          "term": "consolidated audit",
-          "score": 12.421,
-          "mentions": 13,
-          "rate_per_10k": 1300.0,
-          "growth_vs_28d": 5.523,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26280/self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of"
-          ]
-        },
-        {
-          "term": "consolidated audit trail",
-          "score": 12.421,
-          "mentions": 13,
-          "rate_per_10k": 1300.0,
-          "growth_vs_28d": 5.523,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26280/self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of"
-          ]
-        },
-        {
-          "term": "exchange inc notice",
-          "score": 12.054,
-          "mentions": 9,
-          "rate_per_10k": 900.0,
-          "growth_vs_28d": 5.087,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26280/self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26277/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26276/self-regulatory-organizations-cboe-bzx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of"
-          ]
-        },
-        {
-          "term": "exchange inc",
-          "score": 12.039,
-          "mentions": 9,
-          "rate_per_10k": 900.0,
-          "growth_vs_28d": 4.985,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26280/self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26277/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26276/self-regulatory-organizations-cboe-bzx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of"
-          ]
-        },
-        {
-          "term": "organizations cboe",
-          "score": 11.936,
-          "mentions": 8,
-          "rate_per_10k": 800.0,
-          "growth_vs_28d": 5.043,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26280/self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26277/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26276/self-regulatory-organizations-cboe-bzx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of"
-          ]
-        },
-        {
-          "term": "self-regulatory organizations cboe",
-          "score": 11.936,
-          "mentions": 8,
-          "rate_per_10k": 800.0,
-          "growth_vs_28d": 5.043,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26280/self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26277/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26276/self-regulatory-organizations-cboe-bzx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of"
-          ]
-        },
-        {
-          "term": "certain historical",
-          "score": 11.803,
-          "mentions": 7,
-          "rate_per_10k": 700.0,
-          "growth_vs_28d": 6.221,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26270/self-regulatory-organizations-nasdaq-phlx-llc-notice-of-filing-and-immediate-effectiveness-of"
-          ]
-        },
-        {
-          "term": "certain historical costs",
-          "score": 11.803,
-          "mentions": 7,
-          "rate_per_10k": 700.0,
-          "growth_vs_28d": 6.221,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26270/self-regulatory-organizations-nasdaq-phlx-llc-notice-of-filing-and-immediate-effectiveness-of"
-          ]
-        },
-        {
-          "term": "historical costs",
-          "score": 11.803,
-          "mentions": 7,
-          "rate_per_10k": 700.0,
-          "growth_vs_28d": 5.855,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26270/self-regulatory-organizations-nasdaq-phlx-llc-notice-of-filing-and-immediate-effectiveness-of"
-          ]
-        },
-        {
-          "term": "related certain",
-          "score": 11.803,
-          "mentions": 7,
-          "rate_per_10k": 700.0,
-          "growth_vs_28d": 6.221,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26270/self-regulatory-organizations-nasdaq-phlx-llc-notice-of-filing-and-immediate-effectiveness-of"
-          ]
-        },
-        {
-          "term": "related certain historical",
-          "score": 11.803,
-          "mentions": 7,
-          "rate_per_10k": 700.0,
-          "growth_vs_28d": 6.221,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26270/self-regulatory-organizations-nasdaq-phlx-llc-notice-of-filing-and-immediate-effectiveness-of"
-          ]
-        },
-        {
           "term": "audit trail funding",
-          "score": 11.649,
+          "score": 11.563,
           "mentions": 6,
-          "rate_per_10k": 600.0,
-          "growth_vs_28d": 11.643,
+          "rate_per_10k": 550.46,
+          "growth_vs_28d": 6.991,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2597,10 +2475,10 @@
         },
         {
           "term": "entitled consolidated",
-          "score": 11.649,
+          "score": 11.563,
           "mentions": 6,
-          "rate_per_10k": 600.0,
-          "growth_vs_28d": 14.5,
+          "rate_per_10k": 550.46,
+          "growth_vs_28d": 8.153,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2611,10 +2489,10 @@
         },
         {
           "term": "entitled consolidated audit",
-          "score": 11.649,
+          "score": 11.563,
           "mentions": 6,
-          "rate_per_10k": 600.0,
-          "growth_vs_28d": 14.5,
+          "rate_per_10k": 550.46,
+          "growth_vs_28d": 8.153,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2625,10 +2503,10 @@
         },
         {
           "term": "fee schedule entitled",
-          "score": 11.649,
+          "score": 11.563,
           "mentions": 6,
-          "rate_per_10k": 600.0,
-          "growth_vs_28d": 14.5,
+          "rate_per_10k": 550.46,
+          "growth_vs_28d": 8.153,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2639,10 +2517,10 @@
         },
         {
           "term": "funding fees",
-          "score": 11.649,
+          "score": 11.563,
           "mentions": 6,
-          "rate_per_10k": 600.0,
-          "growth_vs_28d": 11.643,
+          "rate_per_10k": 550.46,
+          "growth_vs_28d": 6.991,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2652,25 +2530,11 @@
           ]
         },
         {
-          "term": "members related certain",
-          "score": 11.649,
-          "mentions": 6,
-          "rate_per_10k": 600.0,
-          "growth_vs_28d": 6.488,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of",
-            "https://www.federalregister.gov/documents/2026/12/28/2026-26269/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-and-immediate"
-          ]
-        },
-        {
           "term": "schedule entitled",
-          "score": 11.649,
+          "score": 11.563,
           "mentions": 6,
-          "rate_per_10k": 600.0,
-          "growth_vs_28d": 14.5,
+          "rate_per_10k": 550.46,
+          "growth_vs_28d": 8.153,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2681,10 +2545,10 @@
         },
         {
           "term": "schedule entitled consolidated",
-          "score": 11.649,
+          "score": 11.563,
           "mentions": 6,
-          "rate_per_10k": 600.0,
-          "growth_vs_28d": 14.5,
+          "rate_per_10k": 550.46,
+          "growth_vs_28d": 8.153,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2692,13 +2556,195 @@
             "https://www.federalregister.gov/documents/2026/12/28/2026-26275/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
             "https://www.federalregister.gov/documents/2026/12/28/2026-26274/self-regulatory-organizations-cboe-byx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of"
           ]
+        },
+        {
+          "term": "trail funding",
+          "score": 11.563,
+          "mentions": 6,
+          "rate_per_10k": 550.46,
+          "growth_vs_28d": 6.991,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26280/self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26275/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26274/self-regulatory-organizations-cboe-byx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of"
+          ]
+        },
+        {
+          "term": "trail funding fees",
+          "score": 11.563,
+          "mentions": 6,
+          "rate_per_10k": 550.46,
+          "growth_vs_28d": 6.991,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26280/self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26275/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26274/self-regulatory-organizations-cboe-byx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of"
+          ]
+        },
+        {
+          "term": "audit trail",
+          "score": 11.188,
+          "mentions": 13,
+          "rate_per_10k": 1192.66,
+          "growth_vs_28d": 3.854,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26280/self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of"
+          ]
+        },
+        {
+          "term": "consolidated audit",
+          "score": 11.188,
+          "mentions": 13,
+          "rate_per_10k": 1192.66,
+          "growth_vs_28d": 3.854,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26280/self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of"
+          ]
+        },
+        {
+          "term": "consolidated audit trail",
+          "score": 11.188,
+          "mentions": 13,
+          "rate_per_10k": 1192.66,
+          "growth_vs_28d": 3.854,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26280/self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of"
+          ]
+        },
+        {
+          "term": "certain historical",
+          "score": 10.983,
+          "mentions": 7,
+          "rate_per_10k": 642.2,
+          "growth_vs_28d": 4.267,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26270/self-regulatory-organizations-nasdaq-phlx-llc-notice-of-filing-and-immediate-effectiveness-of"
+          ]
+        },
+        {
+          "term": "certain historical costs",
+          "score": 10.983,
+          "mentions": 7,
+          "rate_per_10k": 642.2,
+          "growth_vs_28d": 4.267,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26270/self-regulatory-organizations-nasdaq-phlx-llc-notice-of-filing-and-immediate-effectiveness-of"
+          ]
+        },
+        {
+          "term": "related certain",
+          "score": 10.983,
+          "mentions": 7,
+          "rate_per_10k": 642.2,
+          "growth_vs_28d": 4.267,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26270/self-regulatory-organizations-nasdaq-phlx-llc-notice-of-filing-and-immediate-effectiveness-of"
+          ]
+        },
+        {
+          "term": "related certain historical",
+          "score": 10.983,
+          "mentions": 7,
+          "rate_per_10k": 642.2,
+          "growth_vs_28d": 4.267,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26270/self-regulatory-organizations-nasdaq-phlx-llc-notice-of-filing-and-immediate-effectiveness-of"
+          ]
+        },
+        {
+          "term": "members related certain",
+          "score": 10.983,
+          "mentions": 6,
+          "rate_per_10k": 550.46,
+          "growth_vs_28d": 4.42,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26269/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-and-immediate"
+          ]
+        },
+        {
+          "term": "act provisions",
+          "score": 10.871,
+          "mentions": 3,
+          "rate_per_10k": 275.23,
+          "growth_vs_28d": 5.191,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26361/magnuson-stevens-fishery-conservation-and-management-act-provisions-atlantic-coastal-fisheries",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26297/magnuson-stevens-act-provisions-fisheries-of-the-northeastern-united-states-2027-2031-atlantic",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26291/magnuson-stevens-act-provisions-general-provisions-for-domestic-fisheries-application-for-exempted"
+          ]
+        },
+        {
+          "term": "historical costs",
+          "score": 10.769,
+          "mentions": 7,
+          "rate_per_10k": 642.2,
+          "growth_vs_28d": 4.052,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26281/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-and-immediate-effectiveness",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26279/self-regulatory-organizations-nasdaq-gemx-llc-notice-of-filing-and-immediate-effectiveness-of",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26270/self-regulatory-organizations-nasdaq-phlx-llc-notice-of-filing-and-immediate-effectiveness-of"
+          ]
+        },
+        {
+          "term": "exchange inc notice",
+          "score": 10.697,
+          "mentions": 9,
+          "rate_per_10k": 825.69,
+          "growth_vs_28d": 3.729,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26280/self-regulatory-organizations-cboe-c2-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26277/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of",
+            "https://www.federalregister.gov/documents/2026/12/28/2026-26276/self-regulatory-organizations-cboe-bzx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of"
+          ]
         }
       ]
     },
     "geography": {
-      "documents": 1,
-      "historical_days": 31,
-      "state": "EXPLORATORY",
+      "documents": 0,
+      "historical_days": 32,
+      "state": "NO_DATA",
       "top20": []
     },
     "demography": {
@@ -2720,61 +2766,60 @@
       "top20": []
     },
     "health": {
-      "documents": 47,
-      "historical_days": 41,
+      "documents": 58,
+      "historical_days": 42,
       "state": "EXPLORATORY",
       "top20": [
         {
-          "term": "lab tests",
-          "score": 11.306,
+          "term": "mental health",
+          "score": 11.096,
           "mentions": 2,
-          "rate_per_10k": 425.53,
-          "growth_vs_28d": 29.252,
+          "rate_per_10k": 344.83,
+          "growth_vs_28d": 8.046,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0xjdDRFUmUxU1Q4QjZ5allua0JfN2hvYWZOeHEtT1Vhc1RTc1ZPWkZNandfRG9XWDVFcGFiWW5hMGVrMGwwSWRiXzVqNTgxeVpHU1ZzcW5YNURzYmJFN2p6VHRuNk5sQVM2bk9hSkZBaTlKaHFKQW5jQ1RzNG5tYW91VzJjczRxblNnV1dib2ltNXRQWWtqeXJjUzJaaVZlMzd3Y0lyMXYzb3VkcnJQeGxMZkpJZF9r?oc=5",
-            "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOY2xPZk1Yc2FrOFhJbHZhcFRjbzB3bm9pdkRPazFQdW4yRHBpbmFLcnRkTzRnLWVkcy1TXzFMMjJDZXA3bjFydVBHdW1lZGJuWW1YSDVjaVNSUjRiaWpfajRjTlU4Rk8yRVI5TmpxaUpXWTlmV1d5NDQ3SW1FaVVCMDR3a054SkJzNFBtNlM1ZEh4QnpPS1BNZkJKV0NaX2ptdkJ0Y3ZZc1daWk95V2pmbUwwZzdrQVd6b0dGYWg0Wml1VEUzVnA1S0JZRVdqSVB6ZjRSYUxqQ1B1WTFYdS1rZzB4LVNPTF81SnZKRjNUMmpmNjZ6SUtxUm0zdw?oc=5"
+            "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWlhbXpFdF9yWGIwdVA5Z2ZGNzR2azNwVXU0ZGc4QnhQaEhEZXp5NHJ0cUlPX1hLZi1rY3BCQTNsOEx3Q0ttSXN0VUd4c1B2MGhsUFY4Qmp1aWF0N09zQzNHeGhFNFNpNWQ4SlJ1UElFYm1BTExoc25HSGhzN21rTEY3OFhCN0QtUmEzbG1PYw?oc=5",
+            "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTDAzVlhMcFk1b1RsUjQ1YXJmanhnQ2VpUGVGMFYycnJZd3dtYURGWWFXMUQ4S3U3ZHY2cVFQRko2Vi05ZWREOVgzNnc4SE1XT0pnUnRKNUhoRHhhM2l6eWQ1dXVXQ3RmcUYxaFlmeTE0WDNFUXFlY2VoR29pUDFJOUZsYXU3Z3ctRjdtdHl2VVREVlVBRkE?oc=5"
           ]
         },
         {
-          "term": "tell you",
-          "score": 11.306,
+          "term": "experts warn",
+          "score": 10.454,
           "mentions": 2,
-          "rate_per_10k": 425.53,
-          "growth_vs_28d": 20.612,
+          "rate_per_10k": 344.83,
+          "growth_vs_28d": 4.358,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0xjdDRFUmUxU1Q4QjZ5allua0JfN2hvYWZOeHEtT1Vhc1RTc1ZPWkZNandfRG9XWDVFcGFiWW5hMGVrMGwwSWRiXzVqNTgxeVpHU1ZzcW5YNURzYmJFN2p6VHRuNk5sQVM2bk9hSkZBaTlKaHFKQW5jQ1RzNG5tYW91VzJjczRxblNnV1dib2ltNXRQWWtqeXJjUzJaaVZlMzd3Y0lyMXYzb3VkcnJQeGxMZkpJZF9r?oc=5",
-            "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkNQUFZjb1JUNTQ0d3ROb2tscVd4dXlKeGFpUDZXY3pxcDNYLVRLNHc4UkNxSUlsb2VJbnN5WmJfMlBWT0VnbEdwa2E3STZQUmpEWjdRTl9uWDdEYWdQREwwY3VpV2ZJdi05QjB1N2EtVW84R0hJaS1Fc2dXMEVwR00tcG5ONkFyZEE?oc=5"
+            "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNzFnbGdlbm5CdmpmNTdkVFNKelpWRDhxTEhleGxFazVuZGlTanRjMzJBSGxMb3l6S0R4c0dHcDF1aGduaW9lbzZnQjNoaF8xSkdvRWE5R0p4b3VBVEhTeXBxemZXQ0NlNVQ5bl9PUjh4VzVCOWZNWU95WXZ4T0k3LWZ0amRmU2Q5UnZIb0RrbEdSVmV0bTMzQWZBb05tNHYxczNlQmFSYjV6Z01ENnJlbGJLU3d1d9IBuwFBVV95cUxORXJrMkxfTm9DX3dTUGFOaWRIcTdSY1JUbWJsUWo2RUtMdU1WV01MNnNPUXRDbjVxYzlKSk1uamdReXl6T3V0X29yOGVDeEs0c1NGSDNfX3o0eUNQaTdreWczZWR1cXdQWUxZY093bU5uV1hvZmVtbFpmcWs2QVB4VFZ1Y2liMjR4bGJEV0R1R2VHWW5tVWdvMklwN3M2WnZ4NGpmS3IzeHlGXzVMakt5S2ZEVGFCcFJEOVVF?oc=5",
+            "https://news.google.com/rss/articles/CBMiigFBVV95cUxONzEwVEl4czRpZkNmbFFnSjBZQjJuXzBHcFVJRWF0X3VHMkpfYnFfeEp2alBKWW9ldVJpcENnWWNmZmxTMUJKNUJfbnh2em5aa2ZKRm1CWERmRk5iWWlIUUVOZlpSSWgzemZwRGlkMXRVcFV6Yy0yZEo2WDZMY2FoYjhiS1d3RGx2OHc?oc=5"
           ]
         },
         {
           "term": "your health",
-          "score": 11.306,
+          "score": 9.316,
           "mentions": 2,
-          "rate_per_10k": 425.53,
-          "growth_vs_28d": 5.398,
+          "rate_per_10k": 344.83,
+          "growth_vs_28d": 3.22,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGZ1Z1ZfVHNXWlhoRHNsRUF5LTZ4Q3dVd1lpQmFoUmp1c1NCRWxtS3hJYURKaHpYamZvdFk2VTF5TkJhRExUTmYtYXVIS2l5d3M5aWtyVmplbHA1SWVvRXZyTTRCTzNBYlhEVmlMdVA2a1o4REFrNXBEbVFvdXFzVlFILV8zU0VXdWF0V0tMR2RLTTBjUENSTUlYNC1oeVBCdkd0dDJ4YTVnRE1CdFNoWnhfVVozSnp1M3lXUNIBwgFBVV95cUxOeVBwVmlqX3RTaFNJY3VYSV9zTWtnRm1ZOU9IZ2YxTzZ0RGtLa1RrMXB4NTZNZlMxWWpxT3V4SmJVaV9KbnpVbHQ2aE1QNnlUd3k0WjBsS3IxUmpxUllTZGtpQVZBU01YdHRHeGFTSi0tNF9qZ0ZnU0d3d3lWQ1pWT0VSLVhzdVd0Z2ZmeUh6Q04zdkN4U1FmdC1VYjJaNWM1SUx5SmdNdVd0ZTZBQXY0X09xYjFnUDh4dDBBdEF3SVJPUQ?oc=5",
-            "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkNQUFZjb1JUNTQ0d3ROb2tscVd4dXlKeGFpUDZXY3pxcDNYLVRLNHc4UkNxSUlsb2VJbnN5WmJfMlBWT0VnbEdwa2E3STZQUmpEWjdRTl9uWDdEYWdQREwwY3VpV2ZJdi05QjB1N2EtVW84R0hJaS1Fc2dXMEVwR00tcG5ONkFyZEE?oc=5"
+            "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU3BBNmlUVHZLclVVem1McUVrNGlUU0NFaTh4a1Z0WnctNllITWtZcDdpT0dCbnBOR1dhMGdCVl9hdWY2VmNYcG5PS3VzY28yZkJUUnM4Z3Mxcl8zMXRLOWMzSEUwbGVENEdkM3B0U195MFZoeVR6LWh0eVBBUzM2VlFXMDU3S0RHZVN1M2p3TmxEN25BbW1GZjhxRnUyOGpxcTRfdnpRMHRlbzk2YXd2WnBZRHFpbFnSAbwBQVVfeXFMUGtWWVc2RERTRWVDQk1ES1JyaFFIRnEzekN3bXhNVmVZeFcwZFd1VEU4dEZLSVVYTl9uWkNqeTdaM0xDb0V0RlVESmMxc1NhVE56emFtMDdZZnRTQnB2dVMwdDUxOThCMWNEakNoRUVwdmN1TGktazJRT3JYVVlEbFlWajhfcm56Q1ctTFl1X0ZxLUpqS3pkUW0zZGJRdmZ6b3hmZGNETDhtV09aX0tXZDhjMEdZNUNjaDZSbHM?oc=5",
+            "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGZ1Z1ZfVHNXWlhoRHNsRUF5LTZ4Q3dVd1lpQmFoUmp1c1NCRWxtS3hJYURKaHpYamZvdFk2VTF5TkJhRExUTmYtYXVIS2l5d3M5aWtyVmplbHA1SWVvRXZyTTRCTzNBYlhEVmlMdVA2a1o4REFrNXBEbVFvdXFzVlFILV8zU0VXdWF0V0tMR2RLTTBjUENSTUlYNC1oeVBCdkd0dDJ4YTVnRE1CdFNoWnhfVVozSnp1M3lXUNIBwgFBVV95cUxOeVBwVmlqX3RTaFNJY3VYSV9zTWtnRm1ZOU9IZ2YxTzZ0RGtLa1RrMXB4NTZNZlMxWWpxT3V4SmJVaV9KbnpVbHQ2aE1QNnlUd3k0WjBsS3IxUmpxUllTZGtpQVZBU01YdHRHeGFTSi0tNF9qZ0ZnU0d3d3lWQ1pWT0VSLVhzdVd0Z2ZmeUh6Q04zdkN4U1FmdC1VYjJaNWM1SUx5SmdNdVd0ZTZBQXY0X09xYjFnUDh4dDBBdEF3SVJPUQ?oc=5"
           ]
         },
         {
           "term": "study finds",
-          "score": 9.124,
-          "mentions": 3,
-          "rate_per_10k": 638.3,
-          "growth_vs_28d": 2.413,
+          "score": 6.74,
+          "mentions": 2,
+          "rate_per_10k": 344.83,
+          "growth_vs_28d": 0.644,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXNiYXJfNU13bms4cFZxMzd4RGFDd0tMNmdJZm16dlBwVUl0OTVyaGNMbUY1Y0tiZGdlNGhFLUpwcU10UjRjazdWOVJ1X1ZnVzRJS1ZyWnF4OFZEbnYtZWdzdlIxeEtFUHlTVWpjcTdvamdfTzNQMTZxQS1rRklQTzU1VnF5RDRHX0xTSHpzaUVFM1JxdWt1WmpBRWR5Qk9GTEhzdTUxRXBXd3M?oc=5",
-            "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDJITkRveE9iOHZ6ekt5QUtma2k0WlB0X1VhTlZGTno2eTEyQXZiWTRBcHBxRkVvTFpnLXktODE0RjVXTkRHOUFWTUF4LVlRaUlQaFpMdkdQWjdBM2VMR3BRZzhwVWxSOGxTVEJsMlZjTGNSVTZLaW5HdFgzYnozdDM0c0xZWHdlTHhDNXRkdE9IRUprZHJlMGwzcmdLb1g4?oc=5",
-            "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmJaREZwOUdiQm5SRHBtaTRFcXdYVlRobXh0eTJqTzIwdnhmZzZLc0syWXgtWHoyYmtDeGZkd1ptX21XZzFFZmJrcjRLZmtwNWZCWEQxb1EtTkJPVTB1ckVzRzF2S2otOHY1UkgtSjBFQk5uZXYzb29sZnRIRnRGSU9FUWF0Wm9UejlyYjZmQ0ZNVlloejJxWEM4Z0pxT3VCNWZjNEUxVllua1BMRG5petIBtgFBVV95cUxQSDZtUTZNWGhUTXlMeTVabjFURU1EcDI1YkhTbHFKbTRfajdOQjctelYxU2hnc041bkl1WEEtNHp0T054alU2VU5DUnViLURsd0cwNnVXNHdGelJ0NnlKSlBKYzlHcU5Bc2s3Rm9tLUFvWDdSLWdFRzB0bVNwaEc0ZWFWSW54T0FoaWJva2NOZDZkR2VxTV9laW0wM0Izdm0tLW82dzA1Nk1fYlltb1otUGs1LTA2QQ?oc=5"
+            "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmJaREZwOUdiQm5SRHBtaTRFcXdYVlRobXh0eTJqTzIwdnhmZzZLc0syWXgtWHoyYmtDeGZkd1ptX21XZzFFZmJrcjRLZmtwNWZCWEQxb1EtTkJPVTB1ckVzRzF2S2otOHY1UkgtSjBFQk5uZXYzb29sZnRIRnRGSU9FUWF0Wm9UejlyYjZmQ0ZNVlloejJxWEM4Z0pxT3VCNWZjNEUxVllua1BMRG5petIBtgFBVV95cUxQSDZtUTZNWGhUTXlMeTVabjFURU1EcDI1YkhTbHFKbTRfajdOQjctelYxU2hnc041bkl1WEEtNHp0T054alU2VU5DUnViLURsd0cwNnVXNHdGelJ0NnlKSlBKYzlHcU5Bc2s3Rm9tLUFvWDdSLWdFRzB0bVNwaEc0ZWFWSW54T0FoaWJva2NOZDZkR2VxTV9laW0wM0Izdm0tLW82dzA1Nk1fYlltb1otUGs1LTA2QQ?oc=5",
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDJITkRveE9iOHZ6ekt5QUtma2k0WlB0X1VhTlZGTno2eTEyQXZiWTRBcHBxRkVvTFpnLXktODE0RjVXTkRHOUFWTUF4LVlRaUlQaFpMdkdQWjdBM2VMR3BRZzhwVWxSOGxTVEJsMlZjTGNSVTZLaW5HdFgzYnozdDM0c0xZWHdlTHhDNXRkdE9IRUprZHJlMGwzcmdLb1g4?oc=5"
           ]
         }
       ]
@@ -2786,44 +2831,44 @@
       "top20": []
     },
     "geek": {
-      "documents": 151,
-      "historical_days": 42,
+      "documents": 153,
+      "historical_days": 43,
       "state": "EXPLORATORY",
       "top20": [
         {
-          "term": "gaming machines",
-          "score": 11.056,
+          "term": "switch game",
+          "score": 11.042,
           "mentions": 5,
-          "rate_per_10k": 331.13,
-          "growth_vs_28d": 27.5,
+          "rate_per_10k": 326.8,
+          "growth_vs_28d": 13.65,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTl5b0hLSFh4S3owVWNLcUtsOXRLOFVINUdNVUN1YTRHS1RjMy02M3hsd1JWSUxEWHRENGFDR01ZYkdlYmM4MWUxUUFLWVgwTGNTakhfMm1DWTh2aGxJLWtoaldTQWVHcXEtZVFBaE84ZzF3UDdCVlg1MWVOTWNwcDg3d2otN1I4cC1ON2c5Q2JTbDNwemtnR2pISTAzeWdvd2toOW5teXBNWC0wNGhqWDBjWFZ2RDRHYm90TlJRb0hYLUN6bEHSAc4BQVVfeXFMTzBNVWJQZEsxaWxiQkhyN1VQTXBGU2I0VUV4MDItLVRJdGRSSW04WmUzbXYyOEpNZDIxZHdCRVNsNFc3dmdFRzV5LWZNR3RyZ2dmZGNiRndUNlE2N2cxcUpjWkpTc3VNNEJTaUhHdzRSZzFyblk3SVA1SmVUanVPNDNOM3g3R01pRTVMTWpDdTQ5YzNYYW5ob0Y3ZlM5TjhSS2RRVVNhLW9OUkRpZU1mckdKeEU3U2JtNTVYa1NreEZRc2hEOVZoaWE0QjBWVGc?oc=5",
-            "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdUtmcnFVcVhpb0lEa2lfVGlfLXYtd0pvT1dNVXA4ZEZEYjJuZUl4aUpETDI1SHlLaGhDNVdWRVV1TU5Pa0JRV1piM3N5VUpsWURzVmg5dWs5Z0xDMW5zeUxWQXlVeXMycGRXQlZoQUhXMG9xd0trdmg5d3Vtcmg4SUNEem1ZTkpzbWdvTS1EdzV5R1lzQ24wT193Z05QZEMwQVJXdl9WN2JFMmdBWGVfNGxleF96M0o0N0FPTkNVOHp0eXV6eFBmeVBMNnJKenRJY25MV2pkdkk5V2diMUJzYkNtMktfUlRGbGVrN2xScUtlYWpxWXI1OHFsUVlpdDY3?oc=5",
-            "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbTFoanBneEQ0Ylk0TWI5LTVtMlBxQmhCWThOVmZJeV9neTh2dGFoT1NIWlhPNnpWSmRUQjdTeHZDcV9VTURWN0d3QlNGQXVMTll0QzNWX2R5N0dLTXVBMUxLRXFGNnJiRjNFbWRTdW4tNXlUSlRTTm5lS0c0dTA2TWtpZW0ybTVqQ2c4bHF1WGE1VXF6aDdkckFzaUdqMHhZOXBraW9Zd2ptN2V4cHVEa2Zn?oc=5"
+            "https://news.google.com/rss/articles/CBMic0FVX3lxTE43cDB1b2hRRzNZTkdBQmd3RXJSZmtCVlR0V0U0aTAxdEdJUmVUTTUzcjVYNVZ2cnVDRUNEa0FTb0ZHcFlXa2MwUjRfV2pPTWN4VlJTbWFOOXJROXY3SXcyUFRfUW9GRmdJU1NvYzQtTERGU2M?oc=5",
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHVmNXQ4QkdvLV9YcXo1ZFZGOVByNW5pQ3NrNmYxd05wRTRmMVpUNHRyb3Bab1NKMHVtelVPTVlFcTlKRU00eHVkT29yTjQ3VzlwRUpSTlFjQkFMOUdSd1BtUWgzMFctMzBHaWozRHJ6STJJU1NvTG4yMmF0QUphOXM1OA?oc=5",
+            "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnY3YmdLNnRyTGZzTUVFUHZiQjhrSE1Vbk5RVGR3UEUwUFBfS0V0VTZWaTN3b1o3NV9XSHNSVWhfU2Jsdm5jZU52VHNFeWZEUmQxeXpzcGhNb1Fwa1h4TkExWWhYVVFQcTFmb1Rqd1FpbTVRbTU4bGpmNFhIdVpRV3NZQTQwaHZ0UFhv?oc=5"
           ]
         },
         {
-          "term": "buffalo grove",
-          "score": 10.833,
+          "term": "nintendo switch game",
+          "score": 10.82,
           "mentions": 4,
-          "rate_per_10k": 264.9,
-          "growth_vs_28d": 264.901,
+          "rate_per_10k": 261.44,
+          "growth_vs_28d": 15.488,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdUtmcnFVcVhpb0lEa2lfVGlfLXYtd0pvT1dNVXA4ZEZEYjJuZUl4aUpETDI1SHlLaGhDNVdWRVV1TU5Pa0JRV1piM3N5VUpsWURzVmg5dWs5Z0xDMW5zeUxWQXlVeXMycGRXQlZoQUhXMG9xd0trdmg5d3Vtcmg4SUNEem1ZTkpzbWdvTS1EdzV5R1lzQ24wT193Z05QZEMwQVJXdl9WN2JFMmdBWGVfNGxleF96M0o0N0FPTkNVOHp0eXV6eFBmeVBMNnJKenRJY25MV2pkdkk5V2diMUJzYkNtMktfUlRGbGVrN2xScUtlYWpxWXI1OHFsUVlpdDY3?oc=5",
-            "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbTFoanBneEQ0Ylk0TWI5LTVtMlBxQmhCWThOVmZJeV9neTh2dGFoT1NIWlhPNnpWSmRUQjdTeHZDcV9VTURWN0d3QlNGQXVMTll0QzNWX2R5N0dLTXVBMUxLRXFGNnJiRjNFbWRTdW4tNXlUSlRTTm5lS0c0dTA2TWtpZW0ybTVqQ2c4bHF1WGE1VXF6aDdkckFzaUdqMHhZOXBraW9Zd2ptN2V4cHVEa2Zn?oc=5",
-            "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY1BKRUl6Y2R4MzMwZmNVZURlTl9DMEloVm4tODNwX2gxS1MyVVkxNlliRWh2Nks2NnhzalRkS3lCWExMLVJqS2xWOHJNNXhFY3NFVTktZGtxbXdZVWdRSlpoV1ltUUR5TTY1SEZ4VmFIVFgwNHFBOHlBaFlxODJpWTJaU3d4V1FFQWg1b05rSXU0LVhOTWJoTzlBZ203U3V1UHc?oc=5"
+            "https://news.google.com/rss/articles/CBMic0FVX3lxTE43cDB1b2hRRzNZTkdBQmd3RXJSZmtCVlR0V0U0aTAxdEdJUmVUTTUzcjVYNVZ2cnVDRUNEa0FTb0ZHcFlXa2MwUjRfV2pPTWN4VlJTbWFOOXJROXY3SXcyUFRfUW9GRmdJU1NvYzQtTERGU2M?oc=5",
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHVmNXQ4QkdvLV9YcXo1ZFZGOVByNW5pQ3NrNmYxd05wRTRmMVpUNHRyb3Bab1NKMHVtelVPTVlFcTlKRU00eHVkT29yTjQ3VzlwRUpSTlFjQkFMOUdSd1BtUWgzMFctMzBHaWozRHJ6STJJU1NvTG4yMmF0QUphOXM1OA?oc=5",
+            "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnY3YmdLNnRyTGZzTUVFUHZiQjhrSE1Vbk5RVGR3UEUwUFBfS0V0VTZWaTN3b1o3NV9XSHNSVWhfU2Jsdm5jZU52VHNFeWZEUmQxeXpzcGhNb1Fwa1h4TkExWWhYVVFQcTFmb1Rqd1FpbTVRbTU4bGpmNFhIdVpRV3NZQTQwaHZ0UFhv?oc=5"
           ]
         },
         {
           "term": "season anime announced",
-          "score": 10.833,
+          "score": 10.82,
           "mentions": 4,
-          "rate_per_10k": 264.9,
-          "growth_vs_28d": 13.27,
+          "rate_per_10k": 261.44,
+          "growth_vs_28d": 8.329,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2833,163 +2878,106 @@
           ]
         },
         {
-          "term": "smash gaming",
-          "score": 10.833,
-          "mentions": 4,
-          "rate_per_10k": 264.9,
-          "growth_vs_28d": 264.901,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTl5b0hLSFh4S3owVWNLcUtsOXRLOFVINUdNVUN1YTRHS1RjMy02M3hsd1JWSUxEWHRENGFDR01ZYkdlYmM4MWUxUUFLWVgwTGNTakhfMm1DWTh2aGxJLWtoaldTQWVHcXEtZVFBaE84ZzF3UDdCVlg1MWVOTWNwcDg3d2otN1I4cC1ON2c5Q2JTbDNwemtnR2pISTAzeWdvd2toOW5teXBNWC0wNGhqWDBjWFZ2RDRHYm90TlJRb0hYLUN6bEHSAc4BQVVfeXFMTzBNVWJQZEsxaWxiQkhyN1VQTXBGU2I0VUV4MDItLVRJdGRSSW04WmUzbXYyOEpNZDIxZHdCRVNsNFc3dmdFRzV5LWZNR3RyZ2dmZGNiRndUNlE2N2cxcUpjWkpTc3VNNEJTaUhHdzRSZzFyblk3SVA1SmVUanVPNDNOM3g3R01pRTVMTWpDdTQ5YzNYYW5ob0Y3ZlM5TjhSS2RRVVNhLW9OUkRpZU1mckdKeEU3U2JtNTVYa1NreEZRc2hEOVZoaWE0QjBWVGc?oc=5",
-            "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdUtmcnFVcVhpb0lEa2lfVGlfLXYtd0pvT1dNVXA4ZEZEYjJuZUl4aUpETDI1SHlLaGhDNVdWRVV1TU5Pa0JRV1piM3N5VUpsWURzVmg5dWs5Z0xDMW5zeUxWQXlVeXMycGRXQlZoQUhXMG9xd0trdmg5d3Vtcmg4SUNEem1ZTkpzbWdvTS1EdzV5R1lzQ24wT193Z05QZEMwQVJXdl9WN2JFMmdBWGVfNGxleF96M0o0N0FPTkNVOHp0eXV6eFBmeVBMNnJKenRJY25MV2pkdkk5V2diMUJzYkNtMktfUlRGbGVrN2xScUtlYWpxWXI1OHFsUVlpdDY3?oc=5",
-            "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbTFoanBneEQ0Ylk0TWI5LTVtMlBxQmhCWThOVmZJeV9neTh2dGFoT1NIWlhPNnpWSmRUQjdTeHZDcV9VTURWN0d3QlNGQXVMTll0QzNWX2R5N0dLTXVBMUxLRXFGNnJiRjNFbWRTdW4tNXlUSlRTTm5lS0c0dTA2TWtpZW0ybTVqQ2c4bHF1WGE1VXF6aDdkckFzaUdqMHhZOXBraW9Zd2ptN2V4cHVEa2Zn?oc=5"
-          ]
-        },
-        {
-          "term": "smash gaming machines",
-          "score": 10.833,
-          "mentions": 4,
-          "rate_per_10k": 264.9,
-          "growth_vs_28d": 264.901,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTl5b0hLSFh4S3owVWNLcUtsOXRLOFVINUdNVUN1YTRHS1RjMy02M3hsd1JWSUxEWHRENGFDR01ZYkdlYmM4MWUxUUFLWVgwTGNTakhfMm1DWTh2aGxJLWtoaldTQWVHcXEtZVFBaE84ZzF3UDdCVlg1MWVOTWNwcDg3d2otN1I4cC1ON2c5Q2JTbDNwemtnR2pISTAzeWdvd2toOW5teXBNWC0wNGhqWDBjWFZ2RDRHYm90TlJRb0hYLUN6bEHSAc4BQVVfeXFMTzBNVWJQZEsxaWxiQkhyN1VQTXBGU2I0VUV4MDItLVRJdGRSSW04WmUzbXYyOEpNZDIxZHdCRVNsNFc3dmdFRzV5LWZNR3RyZ2dmZGNiRndUNlE2N2cxcUpjWkpTc3VNNEJTaUhHdzRSZzFyblk3SVA1SmVUanVPNDNOM3g3R01pRTVMTWpDdTQ5YzNYYW5ob0Y3ZlM5TjhSS2RRVVNhLW9OUkRpZU1mckdKeEU3U2JtNTVYa1NreEZRc2hEOVZoaWE0QjBWVGc?oc=5",
-            "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdUtmcnFVcVhpb0lEa2lfVGlfLXYtd0pvT1dNVXA4ZEZEYjJuZUl4aUpETDI1SHlLaGhDNVdWRVV1TU5Pa0JRV1piM3N5VUpsWURzVmg5dWs5Z0xDMW5zeUxWQXlVeXMycGRXQlZoQUhXMG9xd0trdmg5d3Vtcmg4SUNEem1ZTkpzbWdvTS1EdzV5R1lzQ24wT193Z05QZEMwQVJXdl9WN2JFMmdBWGVfNGxleF96M0o0N0FPTkNVOHp0eXV6eFBmeVBMNnJKenRJY25MV2pkdkk5V2diMUJzYkNtMktfUlRGbGVrN2xScUtlYWpxWXI1OHFsUVlpdDY3?oc=5",
-            "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbTFoanBneEQ0Ylk0TWI5LTVtMlBxQmhCWThOVmZJeV9neTh2dGFoT1NIWlhPNnpWSmRUQjdTeHZDcV9VTURWN0d3QlNGQXVMTll0QzNWX2R5N0dLTXVBMUxLRXFGNnJiRjNFbWRTdW4tNXlUSlRTTm5lS0c0dTA2TWtpZW0ybTVqQ2c4bHF1WGE1VXF6aDdkckFzaUdqMHhZOXBraW9Zd2ptN2V4cHVEa2Zn?oc=5"
-          ]
-        },
-        {
-          "term": "anime gets season",
-          "score": 10.547,
-          "mentions": 3,
-          "rate_per_10k": 198.68,
-          "growth_vs_28d": 13.333,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMEs4VmN5c3pqOWRSMk9Eekw2cmxCdjZhdWMzaU5PUjFEeHRCUkZkR0JiemhCMHRjX0Z6cFFMdzlHY1Q1cmhQem9MRnBYUTNKVVhVUnpVWUoyOVE0Zk9BYWlrRzVuckROQkNPcFE1VzRhWm9MSHBlTEhKR0hHdkRONFdmT1diSmlsLTZSZ3ljZURGT245ZzNCczNLRmxTY1l2aHZoZHdXUndvakVTdDN2SFpURUpOZw?oc=5",
-            "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdXljb3BtUHI4MVMzYVVBVDNYaS1sMGlYazU5d2I2T2pDZ3RPVGs1MXhjMkJveUpZaW42VzJCZTVuQUFsSDFPLTg5UkNHZldfWE9Bb1hxdzlJZm43VUJicGJJZFRKUlBLb1lLNVBkcnBmRS1GdG1OeFdkaXppZm8tT1R5Vy1XZjVkMjZ4OGpXZHM2RnV4U3RocHI0NkJkUFhYNDBjMw?oc=5",
-            "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnIyVW1HV1ZMckVoa2lwckloY0dsLUZDTzhQYzVmSGVmS1dCY2ZjcVJyS25fQzZVSGNScUNrSENNTzBBajFnWDNUTkZ4MnJjUHR2eEVxS2d2VEF6V0JEQkxfdGhGWUlrekwyRG5mcWZZWk5icTV3a05WcXpybmNBQ29Ta2QzcjNUVGF4c3M1VUxSamJiUDF5MXJKQ2poa3BDWUhiUWQyWk8?oc=5"
-          ]
-        },
-        {
           "term": "black clover",
-          "score": 10.547,
+          "score": 10.534,
           "mentions": 3,
-          "rate_per_10k": 198.68,
-          "growth_vs_28d": 7.814,
+          "rate_per_10k": 196.08,
+          "growth_vs_28d": 5.616,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
             "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1Wc0J3YTM3MU5PRUIxS2JMUk9tVTNYMWhTZFhnWk9pMDdmZS1hTVVPR0wtVGtwcjJiU1I3QmRQVHdXWHpiMHIwdk41YW83RjhuT0hjc3lUc3ZSUk9CQ0RFeE83NTJuZHA0VmFrTjNBbzRXd0pWY2VwRXBUX1otN0RWVFlPOTEtQ0lxOFM3VXFJNC1VVUs4aUFHVnc5Zw?oc=5",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WWXpqRkt5NVBHM2lIOVUxX2JzWlk5UTB0NU96NXF1ODk1TEVUTUMta2NPVGxtUFFJWjd4cFIxNVg4SENsS2lJeC0zRmhDRXpzR2RfOXVvcmhSVm5ZRU1HbVl5Y294cWZROGg4?oc=5",
-            "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTRKNGFOcm8tVFBtakMzMGx0UmdxcnFjd2FVMll5WU1tU1FZWDNxbWJrSGlYYWpaY2M4UmFWNGJ2bFVpU2ZndE8xams3QmFYcG1HdEx6cGk5TjFhWXdvblBKZURVT3FOQUx3MzQtMnljNVM0cmpCSzBhUDUwbzBVNTdEekEtVzYwbXhONzgzOXQ3bk1PQlVhTw?oc=5"
-          ]
-        },
-        {
-          "term": "final season",
-          "score": 10.547,
-          "mentions": 3,
-          "rate_per_10k": 198.68,
-          "growth_vs_28d": 198.675,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1Wc0J3YTM3MU5PRUIxS2JMUk9tVTNYMWhTZFhnWk9pMDdmZS1hTVVPR0wtVGtwcjJiU1I3QmRQVHdXWHpiMHIwdk41YW83RjhuT0hjc3lUc3ZSUk9CQ0RFeE83NTJuZHA0VmFrTjNBbzRXd0pWY2VwRXBUX1otN0RWVFlPOTEtQ0lxOFM3VXFJNC1VVUs4aUFHVnc5Zw?oc=5",
-            "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WWXpqRkt5NVBHM2lIOVUxX2JzWlk5UTB0NU96NXF1ODk1TEVUTUMta2NPVGxtUFFJWjd4cFIxNVg4SENsS2lJeC0zRmhDRXpzR2RfOXVvcmhSVm5ZRU1HbVl5Y294cWZROGg4?oc=5",
-            "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTRKNGFOcm8tVFBtakMzMGx0UmdxcnFjd2FVMll5WU1tU1FZWDNxbWJrSGlYYWpaY2M4UmFWNGJ2bFVpU2ZndE8xams3QmFYcG1HdEx6cGk5TjFhWXdvblBKZURVT3FOQUx3MzQtMnljNVM0cmpCSzBhUDUwbzBVNTdEekEtVzYwbXhONzgzOXQ3bk1PQlVhTw?oc=5"
-          ]
-        },
-        {
-          "term": "gets season",
-          "score": 10.547,
-          "mentions": 3,
-          "rate_per_10k": 198.68,
-          "growth_vs_28d": 11.119,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMEs4VmN5c3pqOWRSMk9Eekw2cmxCdjZhdWMzaU5PUjFEeHRCUkZkR0JiemhCMHRjX0Z6cFFMdzlHY1Q1cmhQem9MRnBYUTNKVVhVUnpVWUoyOVE0Zk9BYWlrRzVuckROQkNPcFE1VzRhWm9MSHBlTEhKR0hHdkRONFdmT1diSmlsLTZSZ3ljZURGT245ZzNCczNLRmxTY1l2aHZoZHdXUndvakVTdDN2SFpURUpOZw?oc=5",
-            "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdXljb3BtUHI4MVMzYVVBVDNYaS1sMGlYazU5d2I2T2pDZ3RPVGs1MXhjMkJveUpZaW42VzJCZTVuQUFsSDFPLTg5UkNHZldfWE9Bb1hxdzlJZm43VUJicGJJZFRKUlBLb1lLNVBkcnBmRS1GdG1OeFdkaXppZm8tT1R5Vy1XZjVkMjZ4OGpXZHM2RnV4U3RocHI0NkJkUFhYNDBjMw?oc=5",
-            "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnIyVW1HV1ZMckVoa2lwckloY0dsLUZDTzhQYzVmSGVmS1dCY2ZjcVJyS25fQzZVSGNScUNrSENNTzBBajFnWDNUTkZ4MnJjUHR2eEVxS2d2VEF6V0JEQkxfdGhGWUlrekwyRG5mcWZZWk5icTV3a05WcXpybmNBQ29Ta2QzcjNUVGF4c3M1VUxSamJiUDF5MXJKQ2poa3BDWUhiUWQyWk8?oc=5"
-          ]
-        },
-        {
-          "term": "ryzen gaming",
-          "score": 10.547,
-          "mentions": 3,
-          "rate_per_10k": 198.68,
-          "growth_vs_28d": 29.114,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYTF0R1dHdE9RZXJQYVJMWWNodXZ6R09jRUtUc1I4WEppMi16TVdvQ2c0X0FCd1VTUHhrTmlmMmRQRWhCd1R5WGhXMFluTHFnRXpwbXpjeXFFMnVHVi1UN2ttbnF2aDBDLXduOFRMaENFRmlKWmVJOWRJYVFfSWtxeGNMMThsSW5Mc3J3VlZCQ2w5dXV3LV9qX1c2QjlpUE9jY2ZQREtHUkZqV3g4a3ZVMnI3VjI?oc=5",
-            "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLVFqdGhYVXRjbVo1RzMzcFdmeEdlbl9fbFV4S1hYaW1Vc1ZoaVJVWGxOejAtVV9Ga2NaZWM4QmlJNmxSVG54d3ZoNGt1V3hoX3o0VFZGc3RsTDBfcmp4QVY3UktYN3pya1hPX3g1bmxINHUyalY5QUZqSF84eUxmejhxUndHOXp2ZFFNZkczMXB6Q1Jyb1EzZUUxVmRqMVFhREpPQlp3aDhEQjktbmdIaGQ3NV8?oc=5",
-            "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUFZGdjFWdkwyZjJfQktxVlJNV05TVXZRN1hyd2l6c0xqSWRpbENBdjJsS3VJaVlwdnFYemFDR2ZxR0NhbUVqczM3empwQmxWcVNqQkRqeldBN1lNdGx3M2ZGNlBieWJ5dGRhcklkdjJtMGFQQnlqVllCcHU2bWt0RFdSNUFxWG9VU003UUN3MnJlTm9TcjRpajVZczlRWkwtRlZfb1pFbDEtMTczTkE?oc=5"
-          ]
-        },
-        {
-          "term": "years later",
-          "score": 10.547,
-          "mentions": 3,
-          "rate_per_10k": 198.68,
-          "growth_vs_28d": 7.747,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PeUZtd0RhbkY2UHdYLXBSd1dyTkdJam4xaF9aOVY3RlNaek5lMWE3Z3BqaDdfaHNmMkhueUtWSkFfUWRFNGJscTR1NDNBZWxtWG5WVHp6TVdvWHdIU0d4MGNZaEs1bjNMRU8xYXlrTQ?oc=5",
-            "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ld0dGYl9jZDFhc3Y2cVdWS3hPdjFDM21FRGpjY2hkRFJRc3pJTmZGNWRFME5OTWRPbEp0aDVXX2JreEF4RDJzSGVhdzRjb3NWT2NtSW1CNFd6SGpWc2liSTN5anZIbS16RU9Xc2tVbGI1Ym9fLUtr?oc=5",
-            "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zZlRETTBIbi1yR1FDMi1hZWhlcENGZ0dRbHlkQzhxQUJIdG03NHBFbDh1Tmt0ZW5sVGtHd1hGdkRmdTlrdFl3N01BNzQ2Y3RkNHdoSkl4Z2Y2SldFRG5pZVVn?oc=5"
-          ]
-        },
-        {
-          "term": "anime gets",
-          "score": 10.491,
-          "mentions": 4,
-          "rate_per_10k": 264.9,
-          "growth_vs_28d": 4.657,
-          "independent_source_families": 1,
-          "quality": "EXPLORATORY",
-          "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMEs4VmN5c3pqOWRSMk9Eekw2cmxCdjZhdWMzaU5PUjFEeHRCUkZkR0JiemhCMHRjX0Z6cFFMdzlHY1Q1cmhQem9MRnBYUTNKVVhVUnpVWUoyOVE0Zk9BYWlrRzVuckROQkNPcFE1VzRhWm9MSHBlTEhKR0hHdkRONFdmT1diSmlsLTZSZ3ljZURGT245ZzNCczNLRmxTY1l2aHZoZHdXUndvakVTdDN2SFpURUpOZw?oc=5",
             "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTRKNGFOcm8tVFBtakMzMGx0UmdxcnFjd2FVMll5WU1tU1FZWDNxbWJrSGlYYWpaY2M4UmFWNGJ2bFVpU2ZndE8xams3QmFYcG1HdEx6cGk5TjFhWXdvblBKZURVT3FOQUx3MzQtMnljNVM0cmpCSzBhUDUwbzBVNTdEekEtVzYwbXhONzgzOXQ3bk1PQlVhTw?oc=5",
-            "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdXljb3BtUHI4MVMzYVVBVDNYaS1sMGlYazU5d2I2T2pDZ3RPVGs1MXhjMkJveUpZaW42VzJCZTVuQUFsSDFPLTg5UkNHZldfWE9Bb1hxdzlJZm43VUJicGJJZFRKUlBLb1lLNVBkcnBmRS1GdG1OeFdkaXppZm8tT1R5Vy1XZjVkMjZ4OGpXZHM2RnV4U3RocHI0NkJkUFhYNDBjMw?oc=5"
+            "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40SnV2M1hXZi0xUWhHUkVMZEljbEc5Tjl2VFJEem1JUlZuTVFHZk9TYjc1MWZZYlZmamRvcGdicXVVbEVocUhzRGM2RFZwMVJ2Y21iZ2s5LTFoV0V6bzNGSA?oc=5"
           ]
         },
         {
-          "term": "adult gaming",
-          "score": 10.144,
-          "mentions": 2,
-          "rate_per_10k": 132.45,
-          "growth_vs_28d": 58.338,
+          "term": "playstation nintendo",
+          "score": 10.534,
+          "mentions": 3,
+          "rate_per_10k": 196.08,
+          "growth_vs_28d": 20.968,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTXJiNEZxS2EtTkc2UW9NYWQ3TUNheTU1dGZ0amFEZHBmbUh4UHRVUUJXV2V2UjhxSjJHMTRzYlRxRUg2anl5SlhVbUhxZERSYlFZZmtRLWRxOXdQN29QY3l6RjlpVDd5cWpjazhhWHkycWtZZ2pLbGc4SC1Hc3dIekljRXEwVlptWTZVSWV6enEzcDB2RzlnNVdEb01QUVl5MEhNYWlGMzhaT3pUcGpnTlY4X2dCMlk1RlJEZ3dabnZOWTl4NmZ5TXBLbGdBQi1kdFZkODdsZnNfUHlDVVFwNDBuakFmN2JYRFNqaFBtVWNNeFI5MkR2QUFrT1BOU1lvNUdzejJxam0?oc=5",
-            "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSE8zYkJxUEFpR2VxSGRwVW5TdnhjM3JoWHZmWDNnbGh6NDdJRlpCUk5ydmdtOFo2bTRLZXlxanU1alh1c3JrZG1fcFpVZ1FQQkx4UkdwLW5QVHhNbUNXakoyX2tVT1I4OXhkOGtYNGJvdjgzOU1rNkxrbXpaMUpRSDZlYVFhaGoxZmZvRVVSVjF2cUZiaWctaEU3RC1IWkFxaEV3WFVEVWZGMUJreDltQ3lxOUZNd2Q4aWc?oc=5"
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHVmNXQ4QkdvLV9YcXo1ZFZGOVByNW5pQ3NrNmYxd05wRTRmMVpUNHRyb3Bab1NKMHVtelVPTVlFcTlKRU00eHVkT29yTjQ3VzlwRUpSTlFjQkFMOUdSd1BtUWgzMFctMzBHaWozRHJ6STJJU1NvTG4yMmF0QUphOXM1OA?oc=5",
+            "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnY3YmdLNnRyTGZzTUVFUHZiQjhrSE1Vbk5RVGR3UEUwUFBfS0V0VTZWaTN3b1o3NV9XSHNSVWhfU2Jsdm5jZU52VHNFeWZEUmQxeXpzcGhNb1Fwa1h4TkExWWhYVVFQcTFmb1Rqd1FpbTVRbTU4bGpmNFhIdVpRV3NZQTQwaHZ0UFhv?oc=5",
+            "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEU0di1vTnpFS1huV1BUcHNjRWhVc0F0SlJzZ09vSDdEUGpabjB4bWVlcTMzb2JHTDZHcERVRUdZVG1KYmRPeHlfMHF0Z1VVUDI1eU9LY1lTdDlDUWJNLTJPeWwzdG5pdXRudWRMOWNSdjQ1eHFMQVRtOUloWWwyR3c3NXk2RERETGVFN25FY2NOa3NjemxBeEtpWHVyeXRyNmg0dXk3SVA?oc=5"
           ]
         },
         {
-          "term": "adult gaming wasted",
-          "score": 10.144,
-          "mentions": 2,
-          "rate_per_10k": 132.45,
-          "growth_vs_28d": 132.45,
+          "term": "playstation nintendo switch",
+          "score": 10.534,
+          "mentions": 3,
+          "rate_per_10k": 196.08,
+          "growth_vs_28d": 28.173,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTXJiNEZxS2EtTkc2UW9NYWQ3TUNheTU1dGZ0amFEZHBmbUh4UHRVUUJXV2V2UjhxSjJHMTRzYlRxRUg2anl5SlhVbUhxZERSYlFZZmtRLWRxOXdQN29QY3l6RjlpVDd5cWpjazhhWHkycWtZZ2pLbGc4SC1Hc3dIekljRXEwVlptWTZVSWV6enEzcDB2RzlnNVdEb01QUVl5MEhNYWlGMzhaT3pUcGpnTlY4X2dCMlk1RlJEZ3dabnZOWTl4NmZ5TXBLbGdBQi1kdFZkODdsZnNfUHlDVVFwNDBuakFmN2JYRFNqaFBtVWNNeFI5MkR2QUFrT1BOU1lvNUdzejJxam0?oc=5",
-            "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSE8zYkJxUEFpR2VxSGRwVW5TdnhjM3JoWHZmWDNnbGh6NDdJRlpCUk5ydmdtOFo2bTRLZXlxanU1alh1c3JrZG1fcFpVZ1FQQkx4UkdwLW5QVHhNbUNXakoyX2tVT1I4OXhkOGtYNGJvdjgzOU1rNkxrbXpaMUpRSDZlYVFhaGoxZmZvRVVSVjF2cUZiaWctaEU3RC1IWkFxaEV3WFVEVWZGMUJreDltQ3lxOUZNd2Q4aWc?oc=5"
+            "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHVmNXQ4QkdvLV9YcXo1ZFZGOVByNW5pQ3NrNmYxd05wRTRmMVpUNHRyb3Bab1NKMHVtelVPTVlFcTlKRU00eHVkT29yTjQ3VzlwRUpSTlFjQkFMOUdSd1BtUWgzMFctMzBHaWozRHJ6STJJU1NvTG4yMmF0QUphOXM1OA?oc=5",
+            "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnY3YmdLNnRyTGZzTUVFUHZiQjhrSE1Vbk5RVGR3UEUwUFBfS0V0VTZWaTN3b1o3NV9XSHNSVWhfU2Jsdm5jZU52VHNFeWZEUmQxeXpzcGhNb1Fwa1h4TkExWWhYVVFQcTFmb1Rqd1FpbTVRbTU4bGpmNFhIdVpRV3NZQTQwaHZ0UFhv?oc=5",
+            "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEU0di1vTnpFS1huV1BUcHNjRWhVc0F0SlJzZ09vSDdEUGpabjB4bWVlcTMzb2JHTDZHcERVRUdZVG1KYmRPeHlfMHF0Z1VVUDI1eU9LY1lTdDlDUWJNLTJPeWwzdG5pdXRudWRMOWNSdjQ1eHFMQVRtOUloWWwyR3c3NXk2RERETGVFN25FY2NOa3NjemxBeEtpWHVyeXRyNmg0dXk3SVA?oc=5"
+          ]
+        },
+        {
+          "term": "isekai anime",
+          "score": 10.279,
+          "mentions": 3,
+          "rate_per_10k": 196.08,
+          "growth_vs_28d": 4.745,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMia0FVX3lxTE81UDVSV3dWUHo3NjlfUUNzdy12djZwczJFcHhMWXQ5d29CX3VjYzl1Zk1ic2Z3ZzQ4UGJDU1NlbWJwRTAtanlxU3hLLUVoS1Q2ODF4N2pUWnd1cHpLclVWRUlrWU9mOVowVVhF?oc=5",
+            "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMMGJOX3RwdWhxUzRMMWNhZmNIcXRSalNiTmVDZy1ndjJpUmhxVlJGb2xYTUM1WDdIYmNlZG9YTXdnZm5pM0MzcEM5aWhuSVFUUm4xVWV4bmJXaVJYeHVqTlpXN2FDcGtDTlV2Vg?oc=5",
+            "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGdkJEc3U1TmhjQ21IWDZCREJaTzJUNlJTU1NCOXVzUVJhZzhBXzFiNURVa2RLUm83VFJQWEF6YVpxSzZaMWNSbVp3MXkxM18wWkhpeEFKWjFfdUpaREdIUGpzWDY0TEVKX2NISnZkbFNFOVh3SEE2dnN4Yw?oc=5"
+          ]
+        },
+        {
+          "term": "aging better",
+          "score": 10.131,
+          "mentions": 2,
+          "rate_per_10k": 130.72,
+          "growth_vs_28d": 13.031,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yUzNVem5DTGZaOUNmcUxDY1pqbXJhSTFxTjA0cXRNUW5ZU29ZeTMzalpHMno5bE04MkpWOGJXdy04U3Y0QzI1WF8yVUFuNnVOR0hPcFdHbnNnYVc2aWJxeTlFQXNyN0hvcGZzQVNyV1RSa3lkbnNheg?oc=5",
+            "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PeUZtd0RhbkY2UHdYLXBSd1dyTkdJam4xaF9aOVY3RlNaek5lMWE3Z3BqaDdfaHNmMkhueUtWSkFfUWRFNGJscTR1NDNBZWxtWG5WVHp6TVdvWHdIU0d4MGNZaEs1bjNMRU8xYXlrTQ?oc=5"
+          ]
+        },
+        {
+          "term": "aging better than",
+          "score": 10.131,
+          "mentions": 2,
+          "rate_per_10k": 130.72,
+          "growth_vs_28d": 13.031,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yUzNVem5DTGZaOUNmcUxDY1pqbXJhSTFxTjA0cXRNUW5ZU29ZeTMzalpHMno5bE04MkpWOGJXdy04U3Y0QzI1WF8yVUFuNnVOR0hPcFdHbnNnYVc2aWJxeTlFQXNyN0hvcGZzQVNyV1RSa3lkbnNheg?oc=5",
+            "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PeUZtd0RhbkY2UHdYLXBSd1dyTkdJam4xaF9aOVY3RlNaek5lMWE3Z3BqaDdfaHNmMkhueUtWSkFfUWRFNGJscTR1NDNBZWxtWG5WVHp6TVdvWHdIU0d4MGNZaEs1bjNMRU8xYXlrTQ?oc=5"
+          ]
+        },
+        {
+          "term": "among british",
+          "score": 10.131,
+          "mentions": 2,
+          "rate_per_10k": 130.72,
+          "growth_vs_28d": 130.719,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZnFjR2JHWkhvNDB3RXhCTjl3NVFPbTJCT3pYSWZxTktRSnh3d3ZwWTJBTmJzaUExMXkwMzk5bEpVVnJwSHhpc3ZDZ1JIR1dPSzR1WlpmbTYtT2htbzZqNDh3YWtUTlpTeEJvLTVDamRBaDJ0ajFtMldDVnMxYUo4ajE4V1JLYlI2ck1JX19jV01yNG52NHlwN0k3dDlNbWNuQVp6dGRCaw?oc=5",
+            "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JWkdSdzg3RlZrRmdFUUZuSGVTVlRWaVNqXzQyMVJ1cnRWLVl5ekE0S3BSd3g5cDRXNGNKY1B5X3FnZnBScU5jY3dib3RHcXQ0VkUtWW1JcEVUSm5jV2w5dzF6b0dtb08xZWpQVXZsU2RWM3FVVDVaaHg1OTZ5OE0?oc=5"
           ]
         },
         {
           "term": "anime collab",
-          "score": 10.144,
+          "score": 10.131,
           "mentions": 2,
-          "rate_per_10k": 132.45,
-          "growth_vs_28d": 18.213,
+          "rate_per_10k": 130.72,
+          "growth_vs_28d": 10.245,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
@@ -2998,68 +2986,120 @@
           ]
         },
         {
-          "term": "better worldbuilding",
-          "score": 10.144,
+          "term": "anime reveals teaser",
+          "score": 10.131,
           "mentions": 2,
-          "rate_per_10k": 132.45,
-          "growth_vs_28d": 28.575,
+          "rate_per_10k": 130.72,
+          "growth_vs_28d": 6.056,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WQU5udDduZEM4RUVjTnBCa2xwNWdPb2xRNnhPdGdCUjh3OW5rR293MmUwSW9tRFowb1MxVWN3NHZwQWpmLXJxdXVkeUZ1Mk9LUzYzVjdtMFpWMGticTNyeUJGeVBncm8?oc=5",
-            "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nODVIY2hyNjFLX0FJSmNVdVI1d0RmX21mMUM2cGRBZUdWUDB5OVVFTUhqOG0yZmQwSFI2UkM0ZThFSDRIVW1DN19uWTNrb0pEOUMtdG5PRFNZajZKNkNHOEZuY2FtTFZWTEpJbjZoWDRaMERIVExhNjFsaw?oc=5"
+            "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS2xhUDFiNU04ZkZ4VDRnVnZhQ2ZnN08zaGZrTF9kUVh3UWxVWHhBLXA5YzBOdjJRMWR0cnJTYlctc2FuaUUzem96eW1EOGgxVG9jY0p3Sm5wNHJVREJpRUt5Y3dVekNkUUk2SWFDbXJuTWZmZjFGWEtOcHpMQXAxRGJLdWRYY2I5bkxwYTA1UVlVeThVdnRTZHFHNDhQRlVsSldCUw?oc=5",
+            "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOS0yVEhvSnVjb3RROVlFd083MkZ1YmVmWU45NWFlUVFzU3dRbFZfN3VaY2wxYllEZ1hMQlRLNGxOa0JqWE91bTJvdm5xUS1teV81V2RKMmN4YXZxUDJkdU54enZsLXlkQ1FPSjdteEZvMS13Y09faGxWSzkxV0lfVHkxZ0NKWGM0aHRrVHVwVTVDTUU3SHVUS1EweUF5WFpYc3cyUDBfQQ?oc=5"
           ]
         },
         {
-          "term": "better worldbuilding than",
-          "score": 10.144,
+          "term": "asus tuf",
+          "score": 10.131,
           "mentions": 2,
-          "rate_per_10k": 132.45,
-          "growth_vs_28d": 61.675,
+          "rate_per_10k": 130.72,
+          "growth_vs_28d": 18.357,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WQU5udDduZEM4RUVjTnBCa2xwNWdPb2xRNnhPdGdCUjh3OW5rR293MmUwSW9tRFowb1MxVWN3NHZwQWpmLXJxdXVkeUZ1Mk9LUzYzVjdtMFpWMGticTNyeUJGeVBncm8?oc=5",
-            "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nODVIY2hyNjFLX0FJSmNVdVI1d0RmX21mMUM2cGRBZUdWUDB5OVVFTUhqOG0yZmQwSFI2UkM0ZThFSDRIVW1DN19uWTNrb0pEOUMtdG5PRFNZajZKNkNHOEZuY2FtTFZWTEpJbjZoWDRaMERIVExhNjFsaw?oc=5"
+            "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPRTZzcWtMUngzMW44ZzZ1Qno2WGQ3c3N1eFpYamVDT1RsenVidC1ZX1V6U1lmQXU2M1A2QXFlZGppVGc3U3ZiNC11anJmT29wS0RBVlk3ZHBEd2xFQzRMaUh0R0FESUt4RDdVM1h2ZkFDQXVDUF9MNS16c01pZEhtOVRaOVNPNnB6dWRsa3ZsaG5wanhPNXJnNGwxb2N2QkNwTWxTb3JWaDVEazJBVHRPQXNEYU5JalhkallJVmV2cHg4NFQwSldYWm81YVBfQkJkQUJSdFY2V1FxbHFoLTlMY3BnY1hJcjNXcHlqUERqTjN4d0xPMG9GZkxRZU82eUYxdVJWamdwNmNCOWpRNW9WaHhOSXNvcDdUUXp0aDBBcVpSQ0J0OXF1QWZaeTZ1dG9zSDg4b3hwbGQ?oc=5",
+            "https://news.google.com/rss/articles/CBMixgFBVV95cUxNODNPeEpWTVZmSHhIR0JtZE5zaldhX2VISUU2dnVUNExST25MSExrWE1zLTRMX0VqbFFhVmhXdnp6RU9vLTJkVmRBYUQ2ZU05TzVPcE1DNXRoXzJ5VHNSOEE4VzZ1bll4c2ljSmhxNVRIdFBBeUVDb2FKYUUtMGtUV0d5S2lMbUxDTnpqdFNiMjZsT2FtYTV1VW5rVVV4RlpOS1dTT096aXlhYWt3ek81RkszMkpyTFdjR0RpdEpYbWxFaThmVWc?oc=5"
           ]
         },
         {
-          "term": "blue box",
-          "score": 10.144,
+          "term": "avoid game-key",
+          "score": 10.131,
           "mentions": 2,
-          "rate_per_10k": 132.45,
-          "growth_vs_28d": 59.079,
+          "rate_per_10k": 130.72,
+          "growth_vs_28d": 130.719,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWVRVTE2OTNYOW9BOHJTT01KdFVaQ0JEUjZ0QjB3UGVNU0czZjk3ckJ0OHUwODByWFhwdDJQQURlektTNGRtemNYeU4zOFhMSGlvY1ZYQ0c4SlBnOFZWbWwxbkgwaHZwanR1LTdwMlVRUXA3TDBRdDVfT3RvX1o1ZThrYzh0WmotT1pJZg?oc=5",
-            "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMEs4VmN5c3pqOWRSMk9Eekw2cmxCdjZhdWMzaU5PUjFEeHRCUkZkR0JiemhCMHRjX0Z6cFFMdzlHY1Q1cmhQem9MRnBYUTNKVVhVUnpVWUoyOVE0Zk9BYWlrRzVuckROQkNPcFE1VzRhWm9MSHBlTEhKR0hHdkRONFdmT1diSmlsLTZSZ3ljZURGT245ZzNCczNLRmxTY1l2aHZoZHdXUndvakVTdDN2SFpURUpOZw?oc=5"
+            "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR1RwUFNWYWpHdENyQnpqaERpZF9aMi1lZmp3dFE1MkJsZkc0UnFjcW5VMFR5ME9jcXp1S21lOUdnNHNsY0FpTUpKQ3lMeFZ4VTVOMnRYTDNfaGtpczdrWXFpZlZZV2xwMmMycHoyQjNYbHhnZU5HaUVTMTZjdllhZ2hmTFZkZXJYZnZhUW16Uk9rQzNka1lFenpXQm1PamFfWFc0dkk2RVlqQzgzelRQaE9qeWhnZmJCdTZWeXZtblZ1dw?oc=5",
+            "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc3VLZnJ2ck5LQkxQOFRoQmpXOV9XaDczT2ZNMGRlNnUtazlnazRWT29GbXkwWVhkX3BJMHJDZThsaXJONFRSeGlRTUdxSVBmZnBFdUoxZDZFQjg5eWpFVzkxMUJPRzJva21QS3NuWmZmTHMyQjhzdDJWZHZuN29YNnZHdDd2OGw1RFRaTDRLczZHUUwxRlhZUWpkaUNyQlhxVDQxQkZrUmRhVFcwSDFIVlRUYUhLREZwZkRYaXFMVURKWk1DcjFTZTNEMnBzT2JyVlhkeDU3NEo?oc=5"
           ]
         },
         {
-          "term": "boxing day",
-          "score": 10.144,
+          "term": "avoid game-key cards",
+          "score": 10.131,
           "mentions": 2,
-          "rate_per_10k": 132.45,
-          "growth_vs_28d": 26.258,
+          "rate_per_10k": 130.72,
+          "growth_vs_28d": 130.719,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMjZyTG1ORkFzT09OTUlBeWdWeEV5WERoXzk5cXRReHQtUTN2azhVNHFYUDFKQ1UtVHRvZGlTTTcxR25pdE1rQzRHakV4SE1jZy1DdGdTZ1UxUGo2eVhZYmU1VGw4UkN3OG1tQ1BXWnNJeVUxRWliSDdyOFJmOHdpMnlsdzVQSGJiRm5rdURkR0FtTzYxQmZqWkZKVkJOSF8tUjF0WnJnTlRPUUpmLTlZaDgtLVRFMkg0eGVNcXczMDM?oc=5",
-            "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSGFBRHVQcjJOS1p0S1ljV2xEY04tVm52TjNHM2k4RjNYeVlqOWo1a1dsNktBeDl0ekZ0YkFhWWs0S1YwSTNCYXpjdXVhbWpUOXlVTlFIZnh3VmZvLXZiTDE1S25iaGNZM290TWxyWHpBQXhUaXNSN0M1NG1KbE5hcHdMY0ZhSmQtdHBHX2c2dTRSMGV4Z2dGYVZweXZpMUR4cndEbXdVTXpsZEwtRmtkNnZPSC1XVWhKejBWNFBUNV9kdw?oc=5"
+            "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR1RwUFNWYWpHdENyQnpqaERpZF9aMi1lZmp3dFE1MkJsZkc0UnFjcW5VMFR5ME9jcXp1S21lOUdnNHNsY0FpTUpKQ3lMeFZ4VTVOMnRYTDNfaGtpczdrWXFpZlZZV2xwMmMycHoyQjNYbHhnZU5HaUVTMTZjdllhZ2hmTFZkZXJYZnZhUW16Uk9rQzNka1lFenpXQm1PamFfWFc0dkk2RVlqQzgzelRQaE9qeWhnZmJCdTZWeXZtblZ1dw?oc=5",
+            "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc3VLZnJ2ck5LQkxQOFRoQmpXOV9XaDczT2ZNMGRlNnUtazlnazRWT29GbXkwWVhkX3BJMHJDZThsaXJONFRSeGlRTUdxSVBmZnBFdUoxZDZFQjg5eWpFVzkxMUJPRzJva21QS3NuWmZmTHMyQjhzdDJWZHZuN29YNnZHdDd2OGw1RFRaTDRLczZHUUwxRlhZUWpkaUNyQlhxVDQxQkZrUmRhVFcwSDFIVlRUYUhLREZwZkRYaXFMVURKWk1DcjFTZTNEMnBzT2JyVlhkeDU3NEo?oc=5"
           ]
         },
         {
-          "term": "christmas sale",
-          "score": 10.144,
+          "term": "charisma anime",
+          "score": 10.131,
           "mentions": 2,
-          "rate_per_10k": 132.45,
-          "growth_vs_28d": 56.483,
+          "rate_per_10k": 130.72,
+          "growth_vs_28d": 10.807,
           "independent_source_families": 1,
           "quality": "EXPLORATORY",
           "evidence_urls": [
-            "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUUhiemgtVTZCenNmenF6QkpJdXZfVDJhdVd3X0oySVlZTHZDbk1fQkZiMUJHbVlYS3lUcUFFTnQtUXEzZlhza05QMkdYVTYtQ1huQk81WHYxczMxVlN3SXUwcVpxYXltSDNtRVFYZURJalNOS2hwcDN6ZjVOWkRoTFdJMkdaNGpBaDdYV2E5ZHR4QVlEWG5kWk50ZlkyLTlreXNHdGFSR0FjME5pOXpjdDNPaGw0NTA3OFpYNjNNbkNBLUJjVXdNcTBWTXo?oc=5",
-            "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVmFfbTYwYXdNcWdxOTRaS2RpRU9yRkVCdUFaazhpakRaVkxucUNGNk1UeHZFNDdUZG15ZWx1YUZDU1lWZEdWWDd6X1QxQ0pmT3dTOEhmeFljMXFIRkY1R1VJUUp4UHNTT1V2X0QyT2Z2SDBZWFhHNXhLQThXdVFtVkVqTWNLSk5zUm9aMFRTbFZkOEp4dDk4cFBrMEx5NE01VkJzOXRrdDhDQjI4bWYtbU81X0g5TGpkVV96RmlUVUR1OE9kQktiQUlhWC1tNDBkaTBXX1RzQQ?oc=5"
+            "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3g1dkxmYVZjRy1YaFM5TDY0SVZscGpPeHJITk11Yjg3bGxaMXk1TnFXSmZLc21MbW4ySXBIWG41SlpvYkxaNmt6bVJJWDdQWDdEMWM2NC0xUDhlZkM2dU9weDh2QkpnVHUxQng1OFVXTERhV2QwcXVUSHRRUVBlMEo1OEh5Vkd3bnZxODFmY1c1YXdZb0x3eEM4U09RYlFIRlliTGNBY0c?oc=5",
+            "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTll2VGRCMnI3UTJZV1lwbGk4NFVlRVJCU19MOS1WaERhbUp5S2RiaVpUcUJNRVBVMDF2RXcxWnhZaXpNTy1GamZKOXE2d2REazJZUGpwMjRSSVY0bFRHOUJlbGFqSmJlS1d2aTRmaHIxcWkxeTkxRmhKS3dkUVBUY2p1MGM?oc=5"
+          ]
+        },
+        {
+          "term": "fall premiere",
+          "score": 10.131,
+          "mentions": 2,
+          "rate_per_10k": 130.72,
+          "growth_vs_28d": 130.719,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdkcxM3hsckVXcHU4bmxGcG5KdEE3VFB0NWZSVlpkQmdlUlBnblZTeTlTODlsUm5JQTFYR0VmN0p1RzY5WnZPYWJhUlZXSWlKTGxjOTRGaVpZbmE5bG5JaTluRmFLbjdDOTB4Q2xoanV1ajhRdFB3NzRLejBZWWF0TmtOZUlLSEtJOFpEZThMelVvSTEzMURkQ25QUVU0NnpyckZTaGNmdlR5OXhnazAtZ2ZmN3ctYlB0ZWNUbDRIZTVVdnhqMnFfN1VBX0ZwRHhoNXJOZDRNUQ?oc=5",
+            "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOS0yVEhvSnVjb3RROVlFd083MkZ1YmVmWU45NWFlUVFzU3dRbFZfN3VaY2wxYllEZ1hMQlRLNGxOa0JqWE91bTJvdm5xUS1teV81V2RKMmN4YXZxUDJkdU54enZsLXlkQ1FPSjdteEZvMS13Y09faGxWSzkxV0lfVHkxZ0NKWGM0aHRrVHVwVTVDTUU3SHVUS1EweUF5WFpYc3cyUDBfQQ?oc=5"
+          ]
+        },
+        {
+          "term": "final season",
+          "score": 10.131,
+          "mentions": 2,
+          "rate_per_10k": 130.72,
+          "growth_vs_28d": 17.423,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1Wc0J3YTM3MU5PRUIxS2JMUk9tVTNYMWhTZFhnWk9pMDdmZS1hTVVPR0wtVGtwcjJiU1I3QmRQVHdXWHpiMHIwdk41YW83RjhuT0hjc3lUc3ZSUk9CQ0RFeE83NTJuZHA0VmFrTjNBbzRXd0pWY2VwRXBUX1otN0RWVFlPOTEtQ0lxOFM3VXFJNC1VVUs4aUFHVnc5Zw?oc=5",
+            "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTRKNGFOcm8tVFBtakMzMGx0UmdxcnFjd2FVMll5WU1tU1FZWDNxbWJrSGlYYWpaY2M4UmFWNGJ2bFVpU2ZndE8xams3QmFYcG1HdEx6cGk5TjFhWXdvblBKZURVT3FOQUx3MzQtMnljNVM0cmpCSzBhUDUwbzBVNTdEekEtVzYwbXhONzgzOXQ3bk1PQlVhTw?oc=5"
+          ]
+        },
+        {
+          "term": "firefly wedding",
+          "score": 10.131,
+          "mentions": 2,
+          "rate_per_10k": 130.72,
+          "growth_vs_28d": 10.17,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemg3TUs2elI3RUlzNWtfOTFkRG9RRTJvNm5UbzVCcmZOc25SelVvaFA3blJuY1hzblNvZWpjMkNzU1pPc0VqWVRnc001alFGMGRzYnUwa3ZHajJad21Gdkl0eDZfdW1Pc2VsRk55VWExaktQcmd2TDhiazAxR0J4SzFYZU1XcEx3cjNuMU04TjJGYTNQM19DcTdmXzBDNHFFZXc?oc=5",
+            "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUxVdjFZWlpTYk9MeDJId1RsTWxEY1U4T1pnMnBUVHVZZWFhSlJTbWp3eXZlNU1LX2NXRlMtdzRGNGJzUU1LVHBHaHZnWHRaRFhHMVlYaTR2ay1LcnNRY1pWVllMTENhZ1RPSHhmSnVsQ2NWSEFQSktHcEFBeVdDVXZGNlhuZEM1dW5RVGlsRWV1UHN4R2Q4MXdfcWw2eGtF?oc=5"
+          ]
+        },
+        {
+          "term": "game-key cards",
+          "score": 10.131,
+          "mentions": 2,
+          "rate_per_10k": 130.72,
+          "growth_vs_28d": 7.624,
+          "independent_source_families": 1,
+          "quality": "EXPLORATORY",
+          "evidence_urls": [
+            "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR1RwUFNWYWpHdENyQnpqaERpZF9aMi1lZmp3dFE1MkJsZkc0UnFjcW5VMFR5ME9jcXp1S21lOUdnNHNsY0FpTUpKQ3lMeFZ4VTVOMnRYTDNfaGtpczdrWXFpZlZZV2xwMmMycHoyQjNYbHhnZU5HaUVTMTZjdllhZ2hmTFZkZXJYZnZhUW16Uk9rQzNka1lFenpXQm1PamFfWFc0dkk2RVlqQzgzelRQaE9qeWhnZmJCdTZWeXZtblZ1dw?oc=5",
+            "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOc3VLZnJ2ck5LQkxQOFRoQmpXOV9XaDczT2ZNMGRlNnUtazlnazRWT29GbXkwWVhkX3BJMHJDZThsaXJONFRSeGlRTUdxSVBmZnBFdUoxZDZFQjg5eWpFVzkxMUJPRzJva21QS3NuWmZmTHMyQjhzdDJWZHZuN29YNnZHdDd2OGw1RFRaTDRLczZHUUwxRlhZUWpkaUNyQlhxVDQxQkZrUmRhVFcwSDFIVlRUYUhLREZwZkRYaXFMVURKWk1DcjFTZTNEMnBzT2JyVlhkeDU3NEo?oc=5"
           ]
         }
       ]
